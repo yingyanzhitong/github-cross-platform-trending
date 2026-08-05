@@ -1,6 +1,6 @@
-# GitHub 热门增长仓库榜单 · 2026-08-04
+# GitHub 热门增长仓库榜单 · 2026-08-05
 
-> 采集时间：2026-08-04T11:18:01+08:00；发现候选 985 个，深入分析 100 个，最终入榜 100 个。
+> 采集时间：2026-08-05T09:09:10+08:00；发现候选 983 个，深入分析 100 个，最终入榜 100 个。
 
 ## 排名与证据说明
 
@@ -8,111 +8,111 @@
 
 | 详情 ↘️ | 新增 | 仓库 | 中文简介 | 趋势类型 | 热度/增长证据 | Stars | 主要语言 | 最近推送时间 |
 |---:|:---:|---|---|---|---|---:|---|---|
-<a id="project-row-1"></a>[#1 ↘️](#project-detail-1) | 🟢 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 面向逆向、授权渗透与安全研究的 AI 技能路由包，支持按需自举工具链 | Daily Trending / Weekly Trending | GitHub Daily Trending 第 2 名，页面公开 2,446 stars today；GitHub Weekly Trending 第 4 名，页面公开 6,154 stars this week | 16,073 | PowerShell | 2026-08-04 |
-<a id="project-row-2"></a>[#2 ↘️](#project-detail-2) | 🟢 | [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 面向所有人的 12 周 24 课时 AI 入门课程 | Daily Trending / Weekly Trending | GitHub Daily Trending 第 6 名，页面公开 1,902 stars today；GitHub Weekly Trending 第 2 名，页面公开 7,554 stars this week | 60,913 | Jupyter Notebook | 2026-07-21 |
-<a id="project-row-3"></a>[#3 ↘️](#project-detail-3) | 🟢 | [lyogavin/airllm](https://github.com/lyogavin/airllm) | 支持在单张 4GB 显存 GPU 上推理 70B 模型 | Daily Trending / Weekly Trending | GitHub Daily Trending 第 1 名，页面公开 1,085 stars today；GitHub Weekly Trending 第 17 名，页面公开 2,410 stars this week | 27,306 | Jupyter Notebook | 2026-07-29 |
-<a id="project-row-4"></a>[#4 ↘️](#project-detail-4) | 🟢 | [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 面向终端的 DeepSeek 原生 AI 编程智能体，专为前缀缓存稳定性设计 | Daily Trending | GitHub Daily Trending 第 4 名，页面公开 883 stars today | 30,056 | Go | 2026-08-04 |
-<a id="project-row-5"></a>[#5 ↘️](#project-detail-5) | 🟢 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 让 AI 智能体通过一个 CLI 免费读取和搜索多个主流互联网平台 | Daily Trending | GitHub Daily Trending 第 11 名，页面公开 1,057 stars today | 65,843 | Python | 2026-07-25 |
-<a id="project-row-6"></a>[#6 ↘️](#project-detail-6) | 🟢 | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 面向 AI 智能体的团队级记忆中枢，将内容转化为四类可复用记忆资产 | Daily Trending | GitHub Daily Trending 第 5 名，页面公开 1,090 stars today | 12,269 | TypeScript | 2026-08-03 |
-<a id="project-row-7"></a>[#7 ↘️](#project-detail-7) | 🟢 | [antirez/ds4](https://github.com/antirez/ds4) | 支持 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 与 PRO 本地推理引擎 | Daily Trending | GitHub Daily Trending 第 9 名，页面公开 384 stars today | 20,400 | C | 2026-08-03 |
-<a id="project-row-8"></a>[#8 ↘️](#project-detail-8) | 🟢 | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 通过 21 节课程入门生成式 AI 应用开发 | Daily Trending | GitHub Daily Trending 第 7 名，页面公开 775 stars today | 115,680 | Jupyter Notebook | 2026-08-01 |
-<a id="project-row-9"></a>[#9 ↘️](#project-detail-9) | 🟢 | [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector) | 用于 PDF 检查、分类和文本提取的高性能 Rust 库，可智能识别扫描件 | Daily Trending | GitHub Daily Trending 第 3 名，页面公开 1,699 stars today | 8,508 | Rust | 2026-08-04 |
-<a id="project-row-10"></a>[#10 ↘️](#project-detail-10) | 🟢 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 可在终端、应用、IDE 或手机上免费使用 Claude Code、Codex 和 Pi | Daily Trending | GitHub Daily Trending 第 12 名，页面公开 278 stars today | 44,090 | Python | 2026-08-03 |
-<a id="project-row-11"></a>[#11 ↘️](#project-detail-11) | 🟢 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 支持声音克隆、听写和创作的开源 AI 语音工作室 | Daily Trending | GitHub Daily Trending 第 16 名，页面公开 412 stars today | 48,769 | TypeScript | 2026-07-28 |
-<a id="project-row-12"></a>[#12 ↘️](#project-detail-12) | 🟢 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 用于学习大规模系统设计和准备相关面试的教程，包含 Anki 卡片 | Daily Trending | GitHub Daily Trending 第 8 名，页面公开 237 stars today | 360,611 | Python | 2026-03-20 |
-<a id="project-row-13"></a>[#13 ↘️](#project-detail-13) | 🟢 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 面向金融市场语言的基础模型 | Daily Trending | GitHub Daily Trending 第 10 名，页面公开 200 stars today | 35,849 | Python | 2026-04-13 |
-<a id="project-row-14"></a>[#14 ↘️](#project-detail-14) | 🟢 | [block/buzz](https://github.com/block/buzz) | 一个蜂群思维通信平台 | Weekly Trending | GitHub Weekly Trending 第 1 名，页面公开 7,372 stars this week | 21,910 | Rust | 2026-08-04 |
-<a id="project-row-15"></a>[#15 ↘️](#project-detail-15) | 🟢 | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 将技术书籍 PDF 转为可供 Claude Code 学习、查阅和使用的技能 | Weekly Trending | GitHub Weekly Trending 第 3 名，页面公开 5,405 stars this week | 15,977 | Python | 2026-07-31 |
-<a id="project-row-16"></a>[#16 ↘️](#project-detail-16) | 🟢 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 让编程智能体直奔答案并提供 ADHD 友好输出的技能 | Weekly Trending | GitHub Weekly Trending 第 5 名，页面公开 5,012 stars this week | 16,348 | Python | 2026-07-31 |
-<a id="project-row-17"></a>[#17 ↘️](#project-detail-17) | 🟢 | [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | 简洁实用、以用户为中心的开源项目管理工具 | Daily Trending | GitHub Daily Trending 第 15 名，页面公开 665 stars today | 6,914 | TypeScript | 2026-08-04 |
-<a id="project-row-18"></a>[#18 ↘️](#project-detail-18) | 🟢 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 结合确定性流水线与 LLM 智能体的代码审查工具，支持行级评论和多语言规则 | Weekly Trending | GitHub Weekly Trending 第 12 名，页面公开 3,881 stars this week | 18,497 | Go | 2026-08-03 |
-<a id="project-row-19"></a>[#19 ↘️](#project-detail-19) | 🟢 | [iv-org/invidious](https://github.com/iv-org/invidious) | YouTube 的替代前端 | Daily Trending | GitHub Daily Trending 第 13 名，页面公开 402 stars today | 22,293 | Crystal | 2026-08-03 |
-<a id="project-row-20"></a>[#20 ↘️](#project-detail-20) | 🟢 | [different-ai/openwork](https://github.com/different-ai/openwork) | 由 opencode 驱动的 Claude Cowork 开源替代方案 | Weekly Trending | GitHub Weekly Trending 第 10 名，页面公开 3,429 stars this week | 20,710 | TypeScript | 2026-08-03 |
-<a id="project-row-21"></a>[#21 ↘️](#project-detail-21) | 🟢 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | 注重内存效率的轻量级运行框架 | Weekly Trending | GitHub Weekly Trending 第 6 名，页面公开 3,735 stars this week | 15,614 | Rust | 2026-08-04 |
-<a id="project-row-22"></a>[#22 ↘️](#project-detail-22) | 🟢 | [moeru-ai/airi](https://github.com/moeru-ai/airi) | 可自托管的 AI 伴侣，支持实时语音、游戏及 Web 与桌面平台 | Weekly Trending | GitHub Weekly Trending 第 7 名，页面公开 2,978 stars this week | 46,734 | TypeScript | 2026-08-04 |
-<a id="project-row-23"></a>[#23 ↘️](#project-detail-23) | 🟢 | [livekit/agents](https://github.com/livekit/agents) | 用于构建实时语音 AI 智能体的框架 | Daily Trending | GitHub Daily Trending 第 14 名，页面公开 148 stars today | 12,052 | Python | 2026-08-04 |
-<a id="project-row-24"></a>[#24 ↘️](#project-detail-24) | 🟢 | [pascalorg/editor](https://github.com/pascalorg/editor) | 用于创建和分享 3D 建筑项目的编辑器 | Weekly Trending | GitHub Weekly Trending 第 9 名，页面公开 2,953 stars this week | 20,946 | TypeScript | 2026-08-03 |
-<a id="project-row-25"></a>[#25 ↘️](#project-detail-25) | 🟢 | [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 用于可视化、探索和分析地理空间数据的轻量级云原生 GIS 平台 | Weekly Trending | GitHub Weekly Trending 第 8 名，页面公开 2,630 stars this week | 5,224 | TypeScript | 2026-08-04 |
-<a id="project-row-26"></a>[#26 ↘️](#project-detail-26) | 🟢 | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | 面向 CAD、CAE 和 CAM 的智能体技能库。 | Weekly Trending | GitHub Weekly Trending 第 16 名，页面公开 1,908 stars this week | 12,705 | JavaScript | 2026-08-03 |
-<a id="project-row-27"></a>[#27 ↘️](#project-detail-27) | 🟢 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 为 AI 智能体提供零成本、零配置且不打扰用户的浏览器自动化。 | Weekly Trending | GitHub Weekly Trending 第 13 名，页面公开 2,625 stars this week | 8,074 | JavaScript | 2026-08-03 |
-<a id="project-row-28"></a>[#28 ↘️](#project-detail-28) | 🟢 | [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | 用于 3D 生成的原生紧凑结构化潜变量方案。 | Weekly Trending | GitHub Weekly Trending 第 15 名，页面公开 1,250 stars this week | 10,322 | Python | 2026-07-10 |
-<a id="project-row-29"></a>[#29 ↘️](#project-detail-29) | 🟢 | [andrewyng/aisuite](https://github.com/andrewyng/aisuite) | 连接多个生成式 AI 服务商的简洁统一接口。 | Weekly Trending | GitHub Weekly Trending 第 11 名，页面公开 444 stars this week | 15,970 | Python | 2026-07-25 |
-<a id="project-row-30"></a>[#30 ↘️](#project-detail-30) | 🟢 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 可在任意操作系统和平台运行的个人 AI 助手。 | 年龄归一化估算 | 年龄归一化估算 1,521.9 Stars/天，候选中第 4 名 | 385,050 | TypeScript | 2026-08-04 |
-<a id="project-row-31"></a>[#31 ↘️](#project-detail-31) | 🟢 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 面向多种编码智能体的性能优化系统，涵盖技能、记忆、安全与研究。 | 年龄归一化估算 | 年龄归一化估算 1,198.8 Stars/天，候选中第 6 名 | 237,364 | JavaScript | 2026-08-03 |
-<a id="project-row-32"></a>[#32 ↘️](#project-detail-32) | 🟢 | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 可自托管的 AI 工作空间。 | 年龄归一化估算 | 年龄归一化估算 1,302.3 Stars/天，候选中第 5 名 | 84,648 | Python | 2026-08-03 |
-<a id="project-row-33"></a>[#33 ↘️](#project-detail-33) | 🟢 | [yc-software/qm](https://github.com/yc-software/qm) | 面向工作的多智能体协作框架。 | 年龄归一化估算 | 年龄归一化估算 1,657.8 Stars/天，候选中第 2 名 | 9,947 | TypeScript | 2026-08-04 |
-<a id="project-row-34"></a>[#34 ↘️](#project-detail-34) | 🟢 | [mattpocock/skills](https://github.com/mattpocock/skills) | 源自作者个人 .agents 目录的实用工程技能集。 | 年龄归一化估算 | 年龄归一化估算 1,108.5 Stars/天，候选中第 8 名 | 201,747 | Shell | 2026-08-03 |
-<a id="project-row-35"></a>[#35 ↘️](#project-detail-35) | 🟢 | [obra/superpowers](https://github.com/obra/superpowers) | 实用的智能体技能框架与软件开发方法论。 | 年龄归一化估算 | 年龄归一化估算 888.9 Stars/天，候选中第 10 名 | 265,793 | Shell | 2026-08-03 |
-<a id="project-row-36"></a>[#36 ↘️](#project-detail-36) | 🟢 | [xai-org/grok-build](https://github.com/xai-org/grok-build) | SpaceXAI 的可扩展编码智能体框架与全屏鼠标交互式 TUI。 | 年龄归一化估算 | 年龄归一化估算 1,145.0 Stars/天，候选中第 7 名 | 24,045 | Rust | 2026-08-03 |
-<a id="project-row-37"></a>[#37 ↘️](#project-detail-37) | 🟢 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 本地优先的开源设计桌面应用，由编码智能体生成并导出多种设计文件。 | 年龄归一化估算 | 年龄归一化估算 851.4 Stars/天，候选中第 12 名 | 83,441 | TypeScript | 2026-08-04 |
-<a id="project-row-38"></a>[#38 ↘️](#project-detail-38) | 🟢 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 让 Claude Code 用穴居人式简短表达节省 65% Token 的技能。 | 年龄归一化估算 | 年龄归一化估算 783.3 Stars/天，候选中第 16 名 | 95,562 | JavaScript | 2026-08-03 |
-<a id="project-row-39"></a>[#39 ↘️](#project-detail-39) | 🟢 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 让 AI 智能体像懒惰的资深开发者一样思考，尽量少写代码。 | 年龄归一化估算 | 年龄归一化估算 1,794.1 Stars/天，候选中第 1 名 | 95,089 | JavaScript | 2026-07-15 |
-<a id="project-row-40"></a>[#40 ↘️](#project-detail-40) | 🟢 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 将代码、文档、数据库结构、配置和 PDF 转为可查询知识图谱。 | 年龄归一化估算 | 年龄归一化估算 828.5 Stars/天，候选中第 15 名 | 101,911 | Python | 2026-08-01 |
-<a id="project-row-41"></a>[#41 ↘️](#project-detail-41) | 🟢 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 热门品牌设计系统的 DESIGN.md 分析合集，可辅助智能体生成匹配界面。 | 年龄归一化估算 | 年龄归一化估算 843.9 Stars/天，候选中第 14 名 | 106,334 | 未知 | 2026-07-31 |
-<a id="project-row-42"></a>[#42 ↘️](#project-detail-42) | 🟢 | [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) | 由智能体使用 Rust 构建和维护、全程无人干预的博物馆展品。 | 年龄归一化估算 | 年龄归一化估算 1,547.3 Stars/天，候选中第 3 名 | 194,964 | Rust | 2026-06-26 |
-<a id="project-row-43"></a>[#43 ↘️](#project-detail-43) | 🟢 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 能够与你共同成长的智能体。 | 年龄归一化估算 | 年龄归一化估算 595.2 Stars/天，候选中第 20 名 | 224,969 | Python | 2026-08-04 |
-<a id="project-row-44"></a>[#44 ↘️](#project-detail-44) | 🟢 | [trycompai/crm](https://github.com/trycompai/crm) | 开源且以智能体为核心的 CRM。 | 年龄归一化估算 | 年龄归一化估算 850.0 Stars/天，候选中第 13 名 | 3,400 | TypeScript | 2026-08-03 |
-<a id="project-row-45"></a>[#45 ↘️](#project-detail-45) | 🟢 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | 纯 C、零依赖的小型引擎，通过磁盘流式加载专家模型运行前沿 MoE。 | 年龄归一化估算 | 年龄归一化估算 661.6 Stars/天，候选中第 17 名 | 22,493 | C | 2026-08-02 |
-<a id="project-row-46"></a>[#46 ↘️](#project-detail-46) | 🟢 | [MoonshotAI/Kimi-K3](https://github.com/MoonshotAI/Kimi-K3) | 开放的前沿智能。 | 年龄归一化估算 | 年龄归一化估算 999.1 Stars/天，候选中第 9 名 | 7,993 | 未知 | 2026-07-28 |
-<a id="project-row-47"></a>[#47 ↘️](#project-detail-47) | 🟢 | [santifer/career-ops](https://github.com/santifer/career-ops) | 本地运行的开源 AI 求职工具，支持职位评分、简历定制和申请追踪。 | 年龄归一化估算 | 年龄归一化估算 513.7 Stars/天，候选中第 23 名 | 62,676 | JavaScript | 2026-08-03 |
-<a id="project-row-48"></a>[#48 ↘️](#project-detail-48) | 🟢 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 用于管理工作智能体的开源应用。 | 年龄归一化估算 | 年龄归一化估算 487.3 Stars/天，候选中第 24 名 | 75,536 | TypeScript | 2026-08-04 |
-<a id="project-row-49"></a>[#49 ↘️](#project-detail-49) | 🟢 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 面向 AI 编码智能体的生产级工程技能集。 | 年龄归一化估算 | 年龄归一化估算 479.3 Stars/天，候选中第 26 名 | 81,480 | JavaScript | 2026-08-03 |
-<a id="project-row-50"></a>[#50 ↘️](#project-detail-50) | 🟢 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为多平台专业 UI/UX 构建提供设计智能的 AI 技能。 | 年龄归一化估算 | 年龄归一化估算 458.0 Stars/天，候选中第 30 名 | 113,119 | Python | 2026-08-03 |
-<a id="project-row-51"></a>[#51 ↘️](#project-detail-51) | 🟢 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 开源编程智能体。 | 年龄归一化估算 | 年龄归一化估算 418.5 Stars/天，候选中第 34 名 | 192,948 | TypeScript | 2026-08-04 |
-<a id="project-row-52"></a>[#52 ↘️](#project-detail-52) | 🟢 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 经基准测试表现领先的免费开源 AI 记忆系统。 | 年龄归一化估算 | 年龄归一化估算 479.6 Stars/天，候选中第 25 名 | 58,028 | Python | 2026-08-03 |
-<a id="project-row-53"></a>[#53 ↘️](#project-detail-53) | 🟢 | [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) | Codex 梦幻皮肤。 | 年龄归一化估算 | 年龄归一化估算 654.5 Stars/天，候选中第 18 名 | 13,090 | JavaScript | 2026-07-31 |
-<a id="project-row-54"></a>[#54 ↘️](#project-detail-54) | 🟢 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 将代码转为可探索、搜索和问答的交互式知识图谱。 | 年龄归一化估算 | 年龄归一化估算 544.8 Stars/天，候选中第 21 名 | 77,366 | TypeScript | 2026-07-30 |
-<a id="project-row-55"></a>[#55 ↘️](#project-detail-55) | 🟢 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 汇集多领域专业智能体及成熟流程与交付成果的 AI 团队。 | 年龄归一化估算 | 年龄归一化估算 469.1 Stars/天，候选中第 28 名 | 138,380 | Shell | 2026-07-30 |
-<a id="project-row-56"></a>[#56 ↘️](#project-detail-56) | 🟢 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 将常用开发命令的 LLM Token 消耗降低 60% 至 90% 的零依赖 CLI 代理。 | 年龄归一化估算 | 年龄归一化估算 384.4 Stars/天，候选中第 37 名 | 74,575 | Rust | 2026-08-03 |
-<a id="project-row-57"></a>[#57 ↘️](#project-detail-57) | 🟢 | [garrytan/gstack](https://github.com/garrytan/gstack) | Garry Tan 的 Claude Code 配置，含覆盖产品开发多角色的 23 款工具。 | 年龄归一化估算 | 年龄归一化估算 863.9 Stars/天，候选中第 11 名 | 126,134 | TypeScript | 2026-07-15 |
-<a id="project-row-58"></a>[#58 ↘️](#project-detail-58) | 🟢 | [github/spec-kit](https://github.com/github/spec-kit) | 帮助快速开展规格驱动开发的工具包。 | 年龄归一化估算 | 年龄归一化估算 359.8 Stars/天，候选中第 41 名 | 125,199 | Python | 2026-08-03 |
-<a id="project-row-59"></a>[#59 ↘️](#project-detail-59) | 🟢 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 整合 AI 新闻聚合、地缘政治监测与基础设施追踪的实时全球情报看板。 | 年龄归一化估算 | 年龄归一化估算 377.5 Stars/天，候选中第 39 名 | 78,527 | TypeScript | 2026-08-03 |
-<a id="project-row-60"></a>[#60 ↘️](#project-detail-60) | 🟢 | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | 将参考图对象重建为纯代码、可动画且经质量检查的 Three.js 程序化模型。 | 年龄归一化估算 | 年龄归一化估算 470.9 Stars/天，候选中第 27 名 | 9,418 | Python | 2026-08-03 |
-<a id="project-row-61"></a>[#61 ↘️](#project-detail-61) | 🟢 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 面向多款编程智能体的跨平台一体化桌面助手，官网为 ccswitch.io。 | 年龄归一化估算 | 年龄归一化估算 339.8 Stars/天，候选中第 44 名 | 124,016 | Rust | 2026-08-04 |
-<a id="project-row-62"></a>[#62 ↘️](#project-detail-62) | 🟢 | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | 提供 12 条流程、百余工具及丰富技能知识的开源智能体视频制作系统。 | 年龄归一化估算 | 年龄归一化估算 351.1 Stars/天，候选中第 42 名 | 44,942 | Python | 2026-08-03 |
-<a id="project-row-63"></a>[#63 ↘️](#project-detail-63) | 🟢 | [anthropics/skills](https://github.com/anthropics/skills) | Agent Skills 公共仓库。 | 年龄归一化估算 | 年龄归一化估算 525.5 Stars/天，候选中第 22 名 | 166,057 | Python | 2026-07-24 |
-<a id="project-row-64"></a>[#64 ↘️](#project-detail-64) | 🟢 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 从学习、构建到面向他人发布的 AI 工程实践项目。 | 年龄归一化估算 | 年龄归一化估算 329.4 Stars/天，候选中第 47 名 | 45,780 | Python | 2026-08-03 |
-<a id="project-row-65"></a>[#65 ↘️](#project-detail-65) | 🟢 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 在内容送达 LLM 前压缩工具输出、日志、文件和 RAG 分块的库、代理及 MCP 服务。 | 年龄归一化估算 | 年龄归一化估算 308.2 Stars/天，候选中第 52 名 | 64,410 | Python | 2026-08-04 |
-<a id="project-row-66"></a>[#66 ↘️](#project-detail-66) | 🟢 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 让各类软件原生支持智能体操作的 CLI 工具。 | 年龄归一化估算 | 年龄归一化估算 312.6 Stars/天，候选中第 51 名 | 46,573 | Python | 2026-08-03 |
-<a id="project-row-67"></a>[#67 ↘️](#project-detail-67) | 🟢 | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 符合nature论文学术表达和科研绘图的Skill | 年龄归一化估算 | 年龄归一化估算 324.6 Stars/天，候选中第 50 名 | 33,109 | Python | 2026-08-03 |
-<a id="project-row-68"></a>[#68 ↘️](#project-detail-68) | 🟢 | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 支持一次性长流程解析的无限 OCR。 | 年龄归一化估算 | 年龄归一化估算 466.0 Stars/天，候选中第 29 名 | 21,903 | Python | 2026-07-29 |
-<a id="project-row-69"></a>[#69 ↘️](#project-detail-69) | 🟢 | [openai/codex-security](https://github.com/openai/codex-security) | 用于发现、验证和修复安全漏洞的 Codex Security CLI 与 TypeScript SDK。 | 年龄归一化估算 | 年龄归一化估算 382.0 Stars/天，候选中第 38 名 | 8,403 | TypeScript | 2026-08-04 |
-<a id="project-row-70"></a>[#70 ↘️](#project-detail-70) | 🟢 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | 通过自然语言在终端理解代码库、执行任务、讲解代码并处理 Git 工作流的编程智能体。 | 年龄归一化估算 | 年龄归一化估算 265.4 Stars/天，候选中第 63 名 | 140,145 | Python | 2026-08-04 |
-<a id="project-row-71"></a>[#71 ↘️](#project-detail-71) | 🟢 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM 驱动的多市场股票分析系统，支持多源行情、实时新闻、看板、推送及免费定时运行。 | 年龄归一化估算 | 年龄归一化估算 291.1 Stars/天，候选中第 55 名 | 59,957 | Python | 2026-08-03 |
-<a id="project-row-72"></a>[#72 ↘️](#project-detail-72) | 🟢 | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 全本地、随代码变更自动同步的预索引代码知识图谱，可减少 Token 与工具调用。 | 年龄归一化估算 | 年龄归一化估算 324.8 Stars/天，候选中第 49 名 | 64,320 | C | 2026-08-01 |
-<a id="project-row-73"></a>[#73 ↘️](#project-detail-73) | 🟢 | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | 简洁通用、可用于预测各类事物的群体智能引擎。 | 年龄归一化估算 | 年龄归一化估算 278.5 Stars/天，候选中第 57 名 | 69,893 | Python | 2026-08-03 |
-<a id="project-row-74"></a>[#74 ↘️](#project-detail-74) | 🟢 | [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | 提升 CodexApp 易用性与使用体验的增强工具。 | 年龄归一化估算 | 年龄归一化估算 307.7 Stars/天，候选中第 53 名 | 27,693 | Rust | 2026-08-03 |
-<a id="project-row-75"></a>[#75 ↘️](#project-detail-75) | 🟢 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 面向复杂代码库及 Codex、OpenCode 的高效编程智能体框架。 | 年龄归一化估算 | 年龄归一化估算 275.2 Stars/天，候选中第 60 名 | 67,161 | TypeScript | 2026-08-04 |
-<a id="project-row-76"></a>[#76 ↘️](#project-detail-76) | 🟢 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 记录并压缩智能体会话，将相关上下文注入后续会话的持久记忆工具。 | 年龄归一化估算 | 年龄归一化估算 264.6 Stars/天，候选中第 64 名 | 89,448 | JavaScript | 2026-08-03 |
-<a id="project-row-77"></a>[#77 ↘️](#project-detail-77) | 🟢 | [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) | 用于编写和维护代码库智能体文档的命令行工具。 | 年龄归一化估算 | 年龄归一化估算 326.2 Stars/天，候选中第 48 名 | 14,027 | TypeScript | 2026-08-04 |
-<a id="project-row-78"></a>[#78 ↘️](#project-detail-78) | 🟢 | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 让 AI 智能体自动研究单 GPU nanochat 训练。 | 年龄归一化估算 | 年龄归一化估算 615.5 Stars/天，候选中第 19 名 | 92,946 | Python | 2026-03-26 |
-<a id="project-row-79"></a>[#79 ↘️](#project-detail-79) | 🟢 | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 汇集多款 AI 工具的系统提示词、内部工具与模型资料。 | 年龄归一化估算 | 年龄归一化估算 275.7 Stars/天，候选中第 59 名 | 142,548 | 未知 | 2026-07-31 |
-<a id="project-row-80"></a>[#80 ↘️](#project-detail-80) | 🟢 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 面向智能体，通过编写 HTML 渲染视频。 | 年龄归一化估算 | 年龄归一化估算 267.8 Stars/天，候选中第 62 名 | 39,364 | TypeScript | 2026-08-04 |
-<a id="project-row-81"></a>[#81 ↘️](#project-detail-81) | 🟢 | [stablyai/orca](https://github.com/stablyai/orca) | 管理并行智能体集群的 ADE，支持自有订阅及多端运行。 | 年龄归一化估算 | 年龄归一化估算 262.5 Stars/天，候选中第 65 名 | 36,746 | TypeScript | 2026-08-04 |
-<a id="project-row-82"></a>[#82 ↘️](#project-detail-82) | 🟢 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 面向 Claude Code 的学术研究技能，覆盖研究至定稿流程。 | 年龄归一化估算 | 年龄归一化估算 256.3 Stars/天，候选中第 67 名 | 40,752 | Python | 2026-08-04 |
-<a id="project-row-83"></a>[#83 ↘️](#project-detail-83) | 🟢 | [unicity-aos/aos-ce](https://github.com/unicity-aos/aos-ce) | 开放式智能体操作系统的社区版。 | 年龄归一化估算 | 年龄归一化估算 372.8 Stars/天，候选中第 40 名 | 8,575 | Rust | 2026-07-31 |
-<a id="project-row-84"></a>[#84 ↘️](#project-detail-84) | 🟢 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 将 Gemini 能力带入终端的开源 AI 智能体。 | 年龄归一化估算 | 年龄归一化估算 224.3 Stars/天，候选中第 90 名 | 106,341 | TypeScript | 2026-08-04 |
-<a id="project-row-85"></a>[#85 ↘️](#project-detail-85) | 🟢 | [earendil-works/pi](https://github.com/earendil-works/pi) | 集统一 LLM API、智能体循环、TUI 和编程 CLI 于一体的工具包。 | 年龄归一化估算 | 年龄归一化估算 230.6 Stars/天，候选中第 83 名 | 83,031 | TypeScript | 2026-08-03 |
-<a id="project-row-86"></a>[#86 ↘️](#project-detail-86) | 🟢 | [xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer) | FDE（前沿部署工程师）从零入门指南（基于范冰《增长黑客》原书框架） | 年龄归一化估算 | 年龄归一化估算 431.4 Stars/天，候选中第 32 名 | 2,157 | 未知 | 2026-07-31 |
-<a id="project-row-87"></a>[#87 ↘️](#project-detail-87) | 🟢 | [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | 用 8.24GB 内存在单 CPU 上推理 2.78 万亿参数 Kimi K3 的纯 C99 实现。 | 年龄归一化估算 | 年龄归一化估算 431.7 Stars/天，候选中第 31 名 | 1,295 | C | 2026-08-01 |
-<a id="project-row-88"></a>[#88 ↘️](#project-detail-88) | 🟢 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 从氛围编程迈向智能体工程的 Claude Code 最佳实践。 | 年龄归一化估算 | 年龄归一化估算 230.9 Stars/天，候选中第 82 名 | 63,954 | HTML | 2026-08-03 |
-<a id="project-row-89"></a>[#89 ↘️](#project-detail-89) | 🟢 | [openai/codex](https://github.com/openai/codex) | 运行于终端的轻量级编程智能体。 | 年龄归一化估算 | 年龄归一化估算 216.9 Stars/天，候选中第 93 名 | 103,674 | Rust | 2026-08-04 |
-<a id="project-row-90"></a>[#90 ↘️](#project-detail-90) | 🟢 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 将文件和办公文档转换为 Markdown 的 Python 工具。 | 年龄归一化估算 | 年龄归一化估算 272.3 Stars/天，候选中第 61 名 | 171,256 | Python | 2026-07-29 |
-<a id="project-row-91"></a>[#91 ↘️](#project-detail-91) | 🟢 | [thebuggeddev/anatomy](https://github.com/thebuggeddev/anatomy) | 使用 three.js 与 GPT 5.6 Sol 构建的交互式 3D 人体解剖探索器。 | 年龄归一化估算 | 年龄归一化估算 402.0 Stars/天，候选中第 36 名 | 804 | TypeScript | 2026-08-02 |
-<a id="project-row-92"></a>[#92 ↘️](#project-detail-92) | 🟢 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 提升 AI 审美，避免生成乏味、雷同内容的技能。 | 年龄归一化估算 | 年龄归一化估算 428.9 Stars/天，候选中第 33 名 | 71,198 | JavaScript | 2026-07-23 |
-<a id="project-row-93"></a>[#93 ↘️](#project-detail-93) | 🟢 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | 利用普通 WiFi 信号实时感知空间、生命体征与人员存在，无需视频。 | 年龄归一化估算 | 年龄归一化估算 208.9 Stars/天，候选中第 102 名 | 88,385 | Rust | 2026-08-04 |
-<a id="project-row-94"></a>[#94 ↘️](#project-detail-94) | 🟢 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 将代码库索引为持久知识图谱的高性能代码智能 MCP 服务器。 | 年龄归一化估算 | 年龄归一化估算 231.8 Stars/天，候选中第 81 名 | 37,317 | C | 2026-08-04 |
-<a id="project-row-95"></a>[#95 ↘️](#project-detail-95) | 🟢 | [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 | 年龄归一化估算 | 年龄归一化估算 213.0 Stars/天，候选中第 99 名 | 70,509 | Python | 2026-08-03 |
-<a id="project-row-96"></a>[#96 ↘️](#project-detail-96) | 🟢 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 你的个人交易智能体。 | 年龄归一化估算 | 年龄归一化估算 235.8 Stars/天，候选中第 78 名 | 29,474 | Python | 2026-08-03 |
-<a id="project-row-97"></a>[#97 ↘️](#project-detail-97) | 🟢 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 用于大规模搜索、抓取并与网页交互的上下文 API。 | 年龄归一化估算 | 年龄归一化估算 190.5 Stars/天，候选中第 112 名 | 160,178 | TypeScript | 2026-08-04 |
-<a id="project-row-98"></a>[#98 ↘️](#project-detail-98) | 🟢 | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | 免费 MIT AI 网关，统一接入众多提供商与模型并支持配额感知回退。 | 年龄归一化估算 | 年龄归一化估算 226.1 Stars/天，候选中第 88 名 | 38,883 | TypeScript | 2026-08-03 |
-<a id="project-row-99"></a>[#99 ↘️](#project-detail-99) | 🟢 | [Gitlawb/openclaude](https://github.com/Gitlawb/openclaude) | 可在任意环境运行并使用多种工具。 | 年龄归一化估算 | 年龄归一化估算 244.0 Stars/天，候选中第 74 名 | 30,502 | TypeScript | 2026-08-03 |
-<a id="project-row-100"></a>[#100 ↘️](#project-detail-100) | 🟢 | [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor) | Codex 原生架构编排，设有 Luna 和 Terra 实现通道，并强制由 Sol 重新审查。 | 年龄归一化估算 | 年龄归一化估算 346.3 Stars/天，候选中第 43 名 | 1,039 | Shell | 2026-08-03 |
+<a id="project-row-1"></a>[#1 ↘️](#project-detail-1) |  | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 面向逆向、授权渗透与安全研究的 AI 技能路由包，支持按需自举工具链 | Daily Trending / Weekly Trending / 实际 1 日增长 | GitHub Daily Trending 第 2 名，页面公开 2,297 stars today；GitHub Weekly Trending 第 1 名，页面公开 8,386 stars this week；实际快照 1 日 Stars 增量 +1,812 | 17,885 | PowerShell | 2026-08-04 |
+<a id="project-row-2"></a>[#2 ↘️](#project-detail-2) |  | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 面向 AI 智能体的团队级记忆中枢，将内容转化为四类可复用记忆资产 | Daily Trending / Weekly Trending / 实际 1 日增长 | GitHub Daily Trending 第 1 名，页面公开 1,111 stars today；GitHub Weekly Trending 第 9 名，页面公开 3,659 stars this week；实际快照 1 日 Stars 增量 +1,332 | 13,601 | TypeScript | 2026-08-03 |
+<a id="project-row-3"></a>[#3 ↘️](#project-detail-3) |  | [lyogavin/airllm](https://github.com/lyogavin/airllm) | 支持在单张 4GB 显存 GPU 上推理 70B 模型 | Daily Trending / Weekly Trending / 实际 1 日增长 | GitHub Daily Trending 第 8 名，页面公开 1,711 stars today；GitHub Weekly Trending 第 7 名，页面公开 3,911 stars this week；实际快照 1 日 Stars 增量 +1,074 | 28,380 | Jupyter Notebook | 2026-07-29 |
+<a id="project-row-4"></a>[#4 ↘️](#project-detail-4) |  | [obra/superpowers](https://github.com/obra/superpowers) | 实用的智能体技能框架与软件开发方法论。 | Daily Trending / 实际 1 日增长 | GitHub Daily Trending 第 5 名，页面公开 653 stars today；实际快照 1 日 Stars 增量 +691 | 266,484 | Shell | 2026-08-04 |
+<a id="project-row-5"></a>[#5 ↘️](#project-detail-5) |  | [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector) | 用于 PDF 检查、分类和文本提取的高性能 Rust 库，可智能识别扫描件 | Daily Trending / 实际 1 日增长 | GitHub Daily Trending 第 3 名，页面公开 2,540 stars today；实际快照 1 日 Stars 增量 +1,513 | 10,021 | Rust | 2026-08-05 |
+<a id="project-row-6"></a>[#6 ↘️](#project-detail-6) |  | [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 面向终端的 DeepSeek 原生 AI 编程智能体，专为前缀缓存稳定性设计 | Daily Trending / 实际 1 日增长 | GitHub Daily Trending 第 17 名，页面公开 922 stars today；实际快照 1 日 Stars 增量 +724 | 30,780 | Go | 2026-08-05 |
+<a id="project-row-7"></a>[#7 ↘️](#project-detail-7) |  | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 通过 21 节课程入门生成式 AI 应用开发 | Daily Trending / 实际 1 日增长 | GitHub Daily Trending 第 6 名，页面公开 783 stars today；实际快照 1 日 Stars 增量 +577 | 116,257 | Jupyter Notebook | 2026-08-04 |
+<a id="project-row-8"></a>[#8 ↘️](#project-detail-8) | 🟢 | [browser-use/video-use](https://github.com/browser-use/video-use) | 使用编程智能体编辑视频 | Daily Trending / 实际 1 日增长 | GitHub Daily Trending 第 16 名，页面公开 320 stars today；实际快照 1 日 Stars 增量 +473 | 19,331 | Python | 2026-07-01 |
+<a id="project-row-9"></a>[#9 ↘️](#project-detail-9) |  | [block/buzz](https://github.com/block/buzz) | 一个蜂群思维通信平台 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 3 名，页面公开 7,262 stars this week；实际快照 1 日 Stars 增量 +639 | 22,549 | Rust | 2026-08-05 |
+<a id="project-row-10"></a>[#10 ↘️](#project-detail-10) |  | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 将技术书籍 PDF 转为可供 Claude Code 学习、查阅和使用的技能 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 4 名，页面公开 5,420 stars this week；实际快照 1 日 Stars 增量 +428 | 16,405 | Python | 2026-08-04 |
+<a id="project-row-11"></a>[#11 ↘️](#project-detail-11) |  | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | 让编程智能体直奔答案并提供 ADHD 友好输出的技能 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 6 名，页面公开 4,389 stars this week；实际快照 1 日 Stars 增量 +442 | 16,790 | Python | 2026-07-31 |
+<a id="project-row-12"></a>[#12 ↘️](#project-detail-12) |  | [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | 简洁实用、以用户为中心的开源项目管理工具 | Daily Trending / 实际 1 日增长 | GitHub Daily Trending 第 12 名，页面公开 559 stars today；实际快照 1 日 Stars 增量 +380 | 7,294 | TypeScript | 2026-08-04 |
+<a id="project-row-13"></a>[#13 ↘️](#project-detail-13) |  | [livekit/agents](https://github.com/livekit/agents) | 用于构建实时语音 AI 智能体的框架 | Daily Trending / 实际 1 日增长 | GitHub Daily Trending 第 13 名，页面公开 432 stars today；实际快照 1 日 Stars 增量 +361 | 12,413 | Python | 2026-08-05 |
+<a id="project-row-14"></a>[#14 ↘️](#project-detail-14) |  | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 结合确定性流水线与 LLM 智能体的代码审查工具，支持行级评论和多语言规则 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 12 名，页面公开 3,361 stars this week；实际快照 1 日 Stars 增量 +294 | 18,791 | Go | 2026-08-04 |
+<a id="project-row-15"></a>[#15 ↘️](#project-detail-15) |  | [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 面向所有人的 12 周 24 课时 AI 入门课程 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 2 名，页面公开 8,582 stars this week；实际快照 1 日 Stars 增量 +759 | 61,672 | Jupyter Notebook | 2026-07-21 |
+<a id="project-row-16"></a>[#16 ↘️](#project-detail-16) |  | [different-ai/openwork](https://github.com/different-ai/openwork) | 由 opencode 驱动的 Claude Cowork 开源替代方案 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 5 名，页面公开 3,601 stars this week；实际快照 1 日 Stars 增量 +211 | 20,921 | TypeScript | 2026-08-04 |
+<a id="project-row-17"></a>[#17 ↘️](#project-detail-17) |  | [1jehuang/jcode](https://github.com/1jehuang/jcode) | 注重内存效率的轻量级运行框架 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 8 名，页面公开 3,294 stars this week；实际快照 1 日 Stars 增量 +275 | 15,889 | Rust | 2026-08-04 |
+<a id="project-row-18"></a>[#18 ↘️](#project-detail-18) |  | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 为 AI 智能体提供零成本、零配置且不打扰用户的浏览器自动化。 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 14 名，页面公开 2,633 stars this week；实际快照 1 日 Stars 增量 +278 | 8,352 | JavaScript | 2026-08-03 |
+<a id="project-row-19"></a>[#19 ↘️](#project-detail-19) |  | [moeru-ai/airi](https://github.com/moeru-ai/airi) | 可自托管的 AI 伴侣，支持实时语音、游戏及 Web 与桌面平台 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 11 名，页面公开 2,358 stars this week；实际快照 1 日 Stars 增量 +133 | 46,867 | TypeScript | 2026-08-04 |
+<a id="project-row-20"></a>[#20 ↘️](#project-detail-20) |  | [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 用于可视化、探索和分析地理空间数据的轻量级云原生 GIS 平台 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 10 名，页面公开 2,236 stars this week；实际快照 1 日 Stars 增量 +163 | 5,387 | TypeScript | 2026-08-04 |
+<a id="project-row-21"></a>[#21 ↘️](#project-detail-21) |  | [pascalorg/editor](https://github.com/pascalorg/editor) | 用于创建和分享 3D 建筑项目的编辑器 | Weekly Trending / 实际 1 日增长 | GitHub Weekly Trending 第 13 名，页面公开 2,696 stars this week；实际快照 1 日 Stars 增量 +106 | 21,052 | TypeScript | 2026-08-04 |
+<a id="project-row-22"></a>[#22 ↘️](#project-detail-22) |  | [mattpocock/skills](https://github.com/mattpocock/skills) | 源自作者个人 .agents 目录的实用工程技能集。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +1,538 | 203,285 | Shell | 2026-08-04 |
+<a id="project-row-23"></a>[#23 ↘️](#project-detail-23) | 🟢 | [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) | 适用于 Claude Code、Codex、Cursor 等的官方复合工程插件 | Daily Trending | GitHub Daily Trending 第 18 名，页面公开 40 stars today | 23,870 | TypeScript | 2026-08-05 |
+<a id="project-row-24"></a>[#24 ↘️](#project-detail-24) |  | [yc-software/qm](https://github.com/yc-software/qm) | 面向工作的多智能体协作框架。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +1,205 | 11,152 | TypeScript | 2026-08-04 |
+<a id="project-row-25"></a>[#25 ↘️](#project-detail-25) | 🟢 | [denoland/deno](https://github.com/denoland/deno) | 现代化 JavaScript 和 TypeScript 运行时 | Daily Trending | GitHub Daily Trending 第 11 名，页面公开 31 stars today | 108,061 | Rust | 2026-08-04 |
+<a id="project-row-26"></a>[#26 ↘️](#project-detail-26) | 🟢 | [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) | 用于快速开发界面的实用类优先 CSS 框架 | Daily Trending | GitHub Daily Trending 第 15 名，页面公开 52 stars today | 96,475 | TypeScript | 2026-08-04 |
+<a id="project-row-27"></a>[#27 ↘️](#project-detail-27) |  | [trycompai/crm](https://github.com/trycompai/crm) | 开源且以智能体为核心的 CRM。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +1,281 | 4,681 | TypeScript | 2026-08-04 |
+<a id="project-row-28"></a>[#28 ↘️](#project-detail-28) | 🟢 | [uber/ADR](https://github.com/uber/ADR) | 通过可观测性、安全基准测试和威胁检测保护企业 AI 智能体 | Daily Trending | GitHub Daily Trending 第 4 名，页面公开 148 stars today | 680 | Python | 2026-08-03 |
+<a id="project-row-29"></a>[#29 ↘️](#project-detail-29) |  | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 让 AI 智能体像懒惰的资深开发者一样思考，尽量少写代码。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +784 | 95,873 | JavaScript | 2026-07-15 |
+<a id="project-row-30"></a>[#30 ↘️](#project-detail-30) |  | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 将代码、文档、数据库结构、配置和 PDF 转为可查询知识图谱。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +599 | 102,510 | Python | 2026-08-05 |
+<a id="project-row-31"></a>[#31 ↘️](#project-detail-31) |  | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 面向多种编码智能体的性能优化系统，涵盖技能、记忆、安全与研究。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +341 | 237,705 | JavaScript | 2026-08-04 |
+<a id="project-row-32"></a>[#32 ↘️](#project-detail-32) | 🟢 | [angular/angular](https://github.com/angular/angular) | 助你自信地交付 Web 应用 | Daily Trending | GitHub Daily Trending 第 14 名，页面公开 13 stars today | 100,827 | TypeScript | 2026-08-04 |
+<a id="project-row-33"></a>[#33 ↘️](#project-detail-33) |  | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 能够与你共同成长的智能体。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +536 | 225,505 | Python | 2026-08-05 |
+<a id="project-row-34"></a>[#34 ↘️](#project-detail-34) | 🟢 | [cypress-io/cypress](https://github.com/cypress-io/cypress) | 快速、简单且可靠地测试任何在浏览器中运行的内容 | Daily Trending | GitHub Daily Trending 第 7 名，页面公开 11 stars today | 50,789 | TypeScript | 2026-08-04 |
+<a id="project-row-35"></a>[#35 ↘️](#project-detail-35) |  | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 让 AI 智能体通过一个 CLI 免费读取和搜索多个主流互联网平台 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +644 | 66,487 | Python | 2026-08-04 |
+<a id="project-row-36"></a>[#36 ↘️](#project-detail-36) |  | [xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer) | FDE（前沿部署工程师）从零入门指南（基于范冰《增长黑客》原书框架） | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +764 | 2,921 | 未知 | 2026-08-04 |
+<a id="project-row-37"></a>[#37 ↘️](#project-detail-37) | 🟢 | [webpack/webpack](https://github.com/webpack/webpack) | 支持代码分割和多种模块类型的 JavaScript 模块打包器 | Daily Trending | GitHub Daily Trending 第 9 名，页面公开 10 stars today | 65,930 | JavaScript | 2026-08-05 |
+<a id="project-row-38"></a>[#38 ↘️](#project-detail-38) |  | [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | 用 8.24GB 内存在单 CPU 上推理 2.78 万亿参数 Kimi K3 的纯 C99 实现。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +730 | 2,025 | C | 2026-08-01 |
+<a id="project-row-39"></a>[#39 ↘️](#project-detail-39) | 🟢 | [imsai-sh/zhuzhiliao](https://github.com/imsai-sh/zhuzhiliao) | 竹知了 —— 一转就哇哇叫的传统玩具，Web 模拟版。零依赖单文件，真实录音采样，移动端优先。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +755 | 1,656 | HTML | 2026-08-04 |
+<a id="project-row-40"></a>[#40 ↘️](#project-detail-40) |  | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 用于大规模搜索、抓取并与网页交互的上下文 API。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +869 | 161,047 | TypeScript | 2026-08-05 |
+<a id="project-row-41"></a>[#41 ↘️](#project-detail-41) |  | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 开源编程智能体。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +405 | 193,353 | TypeScript | 2026-08-05 |
+<a id="project-row-42"></a>[#42 ↘️](#project-detail-42) |  | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | 免费 MIT AI 网关，统一接入众多提供商与模型并支持配额感知回退。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +815 | 39,698 | TypeScript | 2026-08-05 |
+<a id="project-row-43"></a>[#43 ↘️](#project-detail-43) |  | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 本地优先的开源设计桌面应用，由编码智能体生成并导出多种设计文件。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +228 | 83,669 | TypeScript | 2026-08-05 |
+<a id="project-row-44"></a>[#44 ↘️](#project-detail-44) |  | [stablyai/orca](https://github.com/stablyai/orca) | 管理并行智能体集群的 ADE，支持自有订阅及多端运行。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +698 | 37,444 | TypeScript | 2026-08-05 |
+<a id="project-row-45"></a>[#45 ↘️](#project-detail-45) |  | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 让 Claude Code 用穴居人式简短表达节省 65% Token 的技能。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +240 | 95,802 | JavaScript | 2026-08-04 |
+<a id="project-row-46"></a>[#46 ↘️](#project-detail-46) |  | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 为多平台专业 UI/UX 构建提供设计智能的 AI 技能。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +344 | 113,463 | Python | 2026-08-03 |
+<a id="project-row-47"></a>[#47 ↘️](#project-detail-47) |  | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 提升 AI 审美，避免生成乏味、雷同内容的技能。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +699 | 71,897 | JavaScript | 2026-07-23 |
+<a id="project-row-48"></a>[#48 ↘️](#project-detail-48) |  | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 热门品牌设计系统的 DESIGN.md 分析合集，可辅助智能体生成匹配界面。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +229 | 106,563 | 未知 | 2026-07-31 |
+<a id="project-row-49"></a>[#49 ↘️](#project-detail-49) |  | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 可在任意操作系统和平台运行的个人 AI 助手。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +91 | 385,141 | TypeScript | 2026-08-05 |
+<a id="project-row-50"></a>[#50 ↘️](#project-detail-50) |  | [earendil-works/pi](https://github.com/earendil-works/pi) | 集统一 LLM API、智能体循环、TUI 和编程 CLI 于一体的工具包。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +500 | 83,531 | TypeScript | 2026-08-04 |
+<a id="project-row-51"></a>[#51 ↘️](#project-detail-51) |  | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 面向多款编程智能体的跨平台一体化桌面助手，官网为 ccswitch.io。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +340 | 124,356 | Rust | 2026-08-05 |
+<a id="project-row-52"></a>[#52 ↘️](#project-detail-52) |  | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 整合 AI 新闻聚合、地缘政治监测与基础设施追踪的实时全球情报看板。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +303 | 78,830 | TypeScript | 2026-08-04 |
+<a id="project-row-53"></a>[#53 ↘️](#project-detail-53) |  | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 在内容送达 LLM 前压缩工具输出、日志、文件和 RAG 分块的库、代理及 MCP 服务。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +365 | 64,775 | Python | 2026-08-04 |
+<a id="project-row-54"></a>[#54 ↘️](#project-detail-54) | 🟢 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 面向 macOS 和 Windows 的 AI 原生办公套件 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +602 | 1,336 | TypeScript | 2026-08-04 |
+<a id="project-row-55"></a>[#55 ↘️](#project-detail-55) |  | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 可自托管的 AI 工作空间。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +93 | 84,741 | Python | 2026-08-04 |
+<a id="project-row-56"></a>[#56 ↘️](#project-detail-56) |  | [JustVugg/colibri](https://github.com/JustVugg/colibri) | 纯 C、零依赖的小型引擎，通过磁盘流式加载专家模型运行前沿 MoE。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +192 | 22,685 | C | 2026-08-05 |
+<a id="project-row-57"></a>[#57 ↘️](#project-detail-57) |  | [thebuggeddev/anatomy](https://github.com/thebuggeddev/anatomy) | 使用 three.js 与 GPT 5.6 Sol 构建的交互式 3D 人体解剖探索器。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +414 | 1,218 | TypeScript | 2026-08-02 |
+<a id="project-row-58"></a>[#58 ↘️](#project-detail-58) | 🟢 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 适用于 Claude Code、Cursor 和 Codex 的反 AI 粗制滥造设计技能 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +405 | 21,682 | CSS | 2026-08-04 |
+<a id="project-row-59"></a>[#59 ↘️](#project-detail-59) | 🟢 | [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) | 易于安装和部署、支持多种聊天应用及能力扩展的个人 AI 助手 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +408 | 32,955 | Python | 2026-08-04 |
+<a id="project-row-60"></a>[#60 ↘️](#project-detail-60) |  | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 面向 AI 编码智能体的生产级工程技能集。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +170 | 81,650 | JavaScript | 2026-08-04 |
+<a id="project-row-61"></a>[#61 ↘️](#project-detail-61) | 🟢 | [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | 供 AI 智能体读写和自动处理 Word、Excel 与 PowerPoint 的办公套件 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +456 | 25,409 | C# | 2026-08-04 |
+<a id="project-row-62"></a>[#62 ↘️](#project-detail-62) | 🟢 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 面向设计师和工程师的技能集 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +501 | 24,937 | 未知 | 2026-08-02 |
+<a id="project-row-63"></a>[#63 ↘️](#project-detail-63) |  | [xai-org/grok-build](https://github.com/xai-org/grok-build) | SpaceXAI 的可扩展编码智能体框架与全屏鼠标交互式 TUI。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +86 | 24,131 | Rust | 2026-08-04 |
+<a id="project-row-64"></a>[#64 ↘️](#project-detail-64) | 🟢 | [gabime/spdlog](https://github.com/gabime/spdlog) | 高速 C++ 日志库 | Daily Trending | GitHub Daily Trending 第 10 名，页面公开 10 stars today | 29,374 | C++ | 2026-07-24 |
+<a id="project-row-65"></a>[#65 ↘️](#project-detail-65) |  | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 汇集多领域专业智能体及成熟流程与交付成果的 AI 团队。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +177 | 138,557 | Shell | 2026-07-30 |
+<a id="project-row-66"></a>[#66 ↘️](#project-detail-66) |  | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | 将参考图对象重建为纯代码、可动画且经质量检查的 Three.js 程序化模型。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +194 | 9,612 | Python | 2026-08-03 |
+<a id="project-row-67"></a>[#67 ↘️](#project-detail-67) |  | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) | 符合nature论文学术表达和科研绘图的Skill | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +210 | 33,319 | Python | 2026-08-04 |
+<a id="project-row-68"></a>[#68 ↘️](#project-detail-68) | 🟢 | [herdrdev/herdr](https://github.com/herdrdev/herdr) | 承载编程智能体的运行时 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +345 | 24,390 | Rust | 2026-08-04 |
+<a id="project-row-69"></a>[#69 ↘️](#project-detail-69) |  | [openai/codex](https://github.com/openai/codex) | 运行于终端的轻量级编程智能体。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +255 | 103,929 | Rust | 2026-08-05 |
+<a id="project-row-70"></a>[#70 ↘️](#project-detail-70) |  | [anthropics/skills](https://github.com/anthropics/skills) | Agent Skills 公共仓库。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +198 | 166,255 | Python | 2026-07-24 |
+<a id="project-row-71"></a>[#71 ↘️](#project-detail-71) |  | [santifer/career-ops](https://github.com/santifer/career-ops) | 本地运行的开源 AI 求职工具，支持职位评分、简历定制和申请追踪。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +121 | 62,797 | JavaScript | 2026-08-04 |
+<a id="project-row-72"></a>[#72 ↘️](#project-detail-72) | 🟢 | [tw93/Mole](https://github.com/tw93/Mole) | 在终端中清理、卸载、分析、优化和监控 Mac | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +284 | 61,963 | Shell | 2026-08-04 |
+<a id="project-row-73"></a>[#73 ↘️](#project-detail-73) |  | [garrytan/gstack](https://github.com/garrytan/gstack) | Garry Tan 的 Claude Code 配置，含覆盖产品开发多角色的 23 款工具。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +153 | 126,287 | TypeScript | 2026-07-15 |
+<a id="project-row-74"></a>[#74 ↘️](#project-detail-74) |  | [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor) | Codex 原生架构编排，设有 Luna 和 Terra 实现通道，并强制由 Sol 重新审查。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +272 | 1,311 | Shell | 2026-08-04 |
+<a id="project-row-75"></a>[#75 ↘️](#project-detail-75) |  | [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +252 | 70,761 | Python | 2026-08-04 |
+<a id="project-row-76"></a>[#76 ↘️](#project-detail-76) |  | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 将常用开发命令的 LLM Token 消耗降低 60% 至 90% 的零依赖 CLI 代理。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +157 | 74,732 | Rust | 2026-08-03 |
+<a id="project-row-77"></a>[#77 ↘️](#project-detail-77) |  | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | 提供 12 条流程、百余工具及丰富技能知识的开源智能体视频制作系统。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +176 | 45,118 | Python | 2026-08-03 |
+<a id="project-row-78"></a>[#78 ↘️](#project-detail-78) |  | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | 全本地、随代码变更自动同步的预索引代码知识图谱，可减少 Token 与工具调用。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +200 | 64,520 | C | 2026-08-01 |
+<a id="project-row-79"></a>[#79 ↘️](#project-detail-79) | 🟢 | [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) | 在任意 M 系列 MacBook 上以约 2GB 内存运行 Gemma 4 26B-A4B 推理 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +270 | 4,915 | Swift | 2026-08-04 |
+<a id="project-row-80"></a>[#80 ↘️](#project-detail-80) | 🟢 | [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder) | 记录屏幕操作并借助 GitHub Copilot CLI 构建可复用技能或自动化流程 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +305 | 1,771 | TypeScript | 2026-08-04 |
+<a id="project-row-81"></a>[#81 ↘️](#project-detail-81) |  | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | 支持一次性长流程解析的无限 OCR。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +179 | 22,082 | Python | 2026-07-29 |
+<a id="project-row-82"></a>[#82 ↘️](#project-detail-82) |  | [microsoft/markitdown](https://github.com/microsoft/markitdown) | 将文件和办公文档转换为 Markdown 的 Python 工具。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +220 | 171,476 | Python | 2026-07-29 |
+<a id="project-row-83"></a>[#83 ↘️](#project-detail-83) |  | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 从学习、构建到面向他人发布的 AI 工程实践项目。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +151 | 45,931 | Python | 2026-08-04 |
+<a id="project-row-84"></a>[#84 ↘️](#project-detail-84) |  | [github/spec-kit](https://github.com/github/spec-kit) | 帮助快速开展规格驱动开发的工具包。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +120 | 125,319 | Python | 2026-08-04 |
+<a id="project-row-85"></a>[#85 ↘️](#project-detail-85) | 🟢 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 收录 100 多个免费开源 AI 智能体、智能体技能和 RAG 应用 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +260 | 130,520 | Python | 2026-08-03 |
+<a id="project-row-86"></a>[#86 ↘️](#project-detail-86) |  | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 将代码转为可探索、搜索和问答的交互式知识图谱。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +114 | 77,480 | TypeScript | 2026-07-30 |
+<a id="project-row-87"></a>[#87 ↘️](#project-detail-87) | 🟢 | [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) | 基于 Claude Code 在本机运行的 AI 求职申请框架 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +205 | 29,680 | TypeScript | 2026-08-04 |
+<a id="project-row-88"></a>[#88 ↘️](#project-detail-88) |  | [karpathy/autoresearch](https://github.com/karpathy/autoresearch) | 让 AI 智能体自动研究单 GPU nanochat 训练。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +145 | 93,091 | Python | 2026-03-26 |
+<a id="project-row-89"></a>[#89 ↘️](#project-detail-89) |  | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 用于管理工作智能体的开源应用。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +83 | 75,619 | TypeScript | 2026-08-05 |
+<a id="project-row-90"></a>[#90 ↘️](#project-detail-90) | 🟢 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | 通过从零复刻喜爱的技术来掌握编程 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +356 | 536,067 | Markdown | 2026-07-14 |
+<a id="project-row-91"></a>[#91 ↘️](#project-detail-91) | 🟢 | [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | 开源的 CapCut 替代方案 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +180 | 80,939 | TypeScript | 2026-08-04 |
+<a id="project-row-92"></a>[#92 ↘️](#project-detail-92) |  | [openai/codex-security](https://github.com/openai/codex-security) | 用于发现、验证和修复安全漏洞的 Codex Security CLI 与 TypeScript SDK。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +128 | 8,531 | TypeScript | 2026-08-05 |
+<a id="project-row-93"></a>[#93 ↘️](#project-detail-93) |  | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 将代码库索引为持久知识图谱的高性能代码智能 MCP 服务器。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +161 | 37,478 | C | 2026-08-04 |
+<a id="project-row-94"></a>[#94 ↘️](#project-detail-94) | 🟢 | [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) | 为所有人提供免费域名 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +282 | 190,845 | 未知 | 2026-07-16 |
+<a id="project-row-95"></a>[#95 ↘️](#project-detail-95) |  | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 你的个人交易智能体。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +160 | 29,634 | Python | 2026-08-04 |
+<a id="project-row-96"></a>[#96 ↘️](#project-detail-96) | 🟢 | [LiamGvchi/gc-minimal-zine-poster](https://github.com/LiamGvchi/gc-minimal-zine-poster) | 用于生成静谧极简杂志风编辑海报提示词和图像的 Codex 技能 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +647 | 2,926 | 未知 | 2026-07-25 |
+<a id="project-row-97"></a>[#97 ↘️](#project-detail-97) |  | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 面向 Claude Code 的学术研究技能，覆盖研究至定稿流程。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +140 | 40,892 | Python | 2026-08-04 |
+<a id="project-row-98"></a>[#98 ↘️](#project-detail-98) |  | [antirez/ds4](https://github.com/antirez/ds4) | 支持 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 与 PRO 本地推理引擎 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +165 | 20,565 | C | 2026-08-04 |
+<a id="project-row-99"></a>[#99 ↘️](#project-detail-99) |  | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 记录并压缩智能体会话，将相关上下文注入后续会话的持久记忆工具。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +121 | 89,569 | JavaScript | 2026-08-04 |
+<a id="project-row-100"></a>[#100 ↘️](#project-detail-100) |  | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 面向智能体，通过编写 HTML 渲染视频。 | 实际 1 日增长 | 实际快照 1 日 Stars 增量 +131 | 39,495 | TypeScript | 2026-08-05 |
 
 ## 项目详情
 
 <a id="project-detail-1"></a>
-### 1. [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) 🟢
+### 1. [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)
 
 [↖️ 返回表格中的 #1](#project-row-1)
 
@@ -128,7 +128,7 @@
 #### 项目概况
 
 - **仓库**：[zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)
-- **Stars**：16,073
+- **Stars**：17,885
 - **主要语言**：PowerShell
 - **Topics**：未标注
 - **许可证**：MIT
@@ -136,43 +136,45 @@
 
 #### 热度与增长证据
 
-- GitHub Daily Trending 第 2 名，页面公开 2,446 stars today
-- GitHub Weekly Trending 第 4 名，页面公开 6,154 stars this week
+- GitHub Daily Trending 第 2 名，页面公开 2,297 stars today
+- GitHub Weekly Trending 第 1 名，页面公开 8,386 stars this week
+- 实际快照 1 日 Stars 增量 +1,812
 
 ---
 
 <a id="project-detail-2"></a>
-### 2. [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) 🟢
+### 2. [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)
 
 [↖️ 返回表格中的 #2](#project-row-2)
 
 #### 中文分析
 
-- **项目是做什么的**：面向 AI 初学者与教育者的 12 周、24 课时综合人工智能入门课程。
-- **怎么做到的**：以理论材料、测验、实验和可执行 Jupyter Notebook 组织课程，使用 PyTorch与TensorFlow讲授符号AI、神经网络、图文架构、遗传算法及多智能体等内容。
-- **解决了什么问题**：为零基础学习者提供循序渐进、可动手实践的 AI 学习路径，降低自行拼接理论、框架教程和实验材料的成本。
-- **核心能力**：讲解符号AI与知识推理；实践神经网络和深度学习；覆盖图像与文本模型；提供测验、实验及50多种语言翻译
-- **适用场景**：适合个人按周自学，也适合教师使用课程、Notebook和测验组织人工智能入门教学。
-- **关注事项**：MIT许可；本地学习需配置开发环境，完整仓库含50多种翻译、体积较大，可用稀疏检出减少下载。
+- **项目是做什么的**：面向多智能体团队的记忆中枢，用于治理、共享和装配可复用经验资产。
+- **怎么做到的**：由memory-core、memory-hub和proxy组成，将会话逐层提炼为记忆与技能，把文档生成Wiki、代码索引为CodeGraph；通过Owner、版本、可见性、角色及ACL管理资产。
+- **解决了什么问题**：避免每个智能体反复了解项目、重读文档和重新摸索工作流，让团队经验可积累、审核、授权并跨框架复用。
+- **核心能力**：提取Chat Memory与Skill；生成LLM-Wiki和CodeGraph；导入代码、文档及历史会话；管理团队权限、版本和Agent绑定
+- **适用场景**：适合需要让多个Agent共享项目背景、开发经验、文档知识和代码影响关系的团队或个人公司。
+- **关注事项**：Team Memory Beta 正快速演进；需 Node.js 22.16+，安装会启动三项服务；仓库元数据未识别许可证，但 README 的 LICENSE 徽章标为 MIT。
 
 #### 项目概况
 
-- **仓库**：[microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)
-- **Stars**：60,913
-- **主要语言**：Jupyter Notebook
-- **Topics**：ai、artificial-intelligence、cnn、computer-vision、deep-learning、gan、machine-learning、microsoft-for-beginners、nlp、rnn
-- **许可证**：MIT
-- **最近推送**：2026-07-21T11:11:48Z
+- **仓库**：[TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)
+- **Stars**：13,601
+- **主要语言**：TypeScript
+- **Topics**：agent、ai-agent、embedding、llm、local-first、long-term-memory、memory、openclaw-plugin、vector-search
+- **许可证**：NOASSERTION
+- **最近推送**：2026-08-03T12:49:18Z
 
 #### 热度与增长证据
 
-- GitHub Daily Trending 第 6 名，页面公开 1,902 stars today
-- GitHub Weekly Trending 第 2 名，页面公开 7,554 stars this week
+- GitHub Daily Trending 第 1 名，页面公开 1,111 stars today
+- GitHub Weekly Trending 第 9 名，页面公开 3,659 stars this week
+- 实际快照 1 日 Stars 增量 +1,332
 
 ---
 
 <a id="project-detail-3"></a>
-### 3. [lyogavin/airllm](https://github.com/lyogavin/airllm) 🟢
+### 3. [lyogavin/airllm](https://github.com/lyogavin/airllm)
 
 [↖️ 返回表格中的 #3](#project-row-3)
 
@@ -188,7 +190,7 @@
 #### 项目概况
 
 - **仓库**：[lyogavin/airllm](https://github.com/lyogavin/airllm)
-- **Stars**：27,306
+- **Stars**：28,380
 - **主要语言**：Jupyter Notebook
 - **Topics**：chinese-llm、chinese-nlp、finetune、generative-ai、instruct-gpt、instruction-set、llama、llm、lora、open-models、open-source、open-source-models、qlora
 - **许可证**：Apache-2.0
@@ -196,15 +198,76 @@
 
 #### 热度与增长证据
 
-- GitHub Daily Trending 第 1 名，页面公开 1,085 stars today
-- GitHub Weekly Trending 第 17 名，页面公开 2,410 stars this week
+- GitHub Daily Trending 第 8 名，页面公开 1,711 stars today
+- GitHub Weekly Trending 第 7 名，页面公开 3,911 stars this week
+- 实际快照 1 日 Stars 增量 +1,074
 
 ---
 
 <a id="project-detail-4"></a>
-### 4. [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) 🟢
+### 4. [obra/superpowers](https://github.com/obra/superpowers)
 
 [↖️ 返回表格中的 #4](#project-row-4)
+
+#### 中文分析
+
+- **项目是做什么的**：面向编码智能体的完整软件开发方法论与可组合技能框架。
+- **怎么做到的**：自动触发需求探索、设计确认、实施计划、Git worktree、红绿重构 TDD、子智能体执行、双阶段审查和分支收尾，并针对不同 agent harness 分别安装。
+- **解决了什么问题**：避免智能体未经澄清直接编码、偏离已确认设计或缺少测试与审查，使较长时间的自动开发仍能遵循计划。
+- **核心能力**：苏格拉底式需求与设计澄清；生成细粒度实施计划；以 TDD 驱动实现和验证；子智能体分工、代码审查与分支收尾
+- **适用场景**：适合希望用固定工程流程驱动编码智能体完成新功能、调试、评审和分支交付的团队。
+- **关注事项**：MIT 许可；不同 harness 需分别安装；部分工作流依赖子智能体、任务列表或 Git worktree 支持。
+
+#### 项目概况
+
+- **仓库**：[obra/superpowers](https://github.com/obra/superpowers)
+- **Stars**：266,484
+- **主要语言**：Shell
+- **Topics**：ai、brainstorming、coding、obra、sdlc、skills、subagent-driven-development、superpowers
+- **许可证**：MIT
+- **最近推送**：2026-08-04T22:02:12Z
+
+#### 热度与增长证据
+
+- GitHub Daily Trending 第 5 名，页面公开 653 stars today
+- 实际快照 1 日 Stars 增量 +691
+
+---
+
+<a id="project-detail-5"></a>
+### 5. [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector)
+
+[↖️ 返回表格中的 #5](#project-row-5)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 PDF 处理管线的高性能 Rust 检查、分类、文本提取与 Markdown 转换库。
+- **怎么做到的**：基于 lopdf 单次加载文档，扫描内容流中的文本与图像操作符，按页分类并输出 OCR 路由；位置感知提取支持多栏、表格和字体编码，并提供 Rust、Python、Node.js 与浏览器 WASM 接口。
+- **解决了什么问题**：避免将已有文本层的 PDF 全量送入 OCR，降低处理延迟、服务费用和重复解析开销，并改善复杂阅读顺序与表格提取。
+- **核心能力**：区分 TextBased、Scanned、ImageBased 与 Mixed PDF；按页输出 OCR 建议和置信度；提取位置、字体及多栏阅读顺序；转换标题、列表、表格和链接为 Markdown
+- **适用场景**：适合批量处理报告、论文、财务文档、发票及法律 PDF 的本地解析与智能 OCR 分流。
+- **关注事项**：纯 Rust、MIT 许可，无 ML 模型和外部服务；不执行 OCR，遇到图像页或损坏编码需调用方回退至 OCR。
+
+#### 项目概况
+
+- **仓库**：[firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector)
+- **Stars**：10,021
+- **主要语言**：Rust
+- **Topics**：markdown、nodejs、ocr-routing、pdf、pdf-classification、pdf-extraction、pdf-parser、python、rust、text-extraction
+- **许可证**：MIT
+- **最近推送**：2026-08-05T01:00:43Z
+
+#### 热度与增长证据
+
+- GitHub Daily Trending 第 3 名，页面公开 2,540 stars today
+- 实际快照 1 日 Stars 增量 +1,513
+
+---
+
+<a id="project-detail-6"></a>
+### 6. [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)
+
+[↖️ 返回表格中的 #6](#project-row-6)
 
 #### 中文分析
 
@@ -218,109 +281,23 @@
 #### 项目概况
 
 - **仓库**：[esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)
-- **Stars**：30,056
+- **Stars**：30,780
 - **主要语言**：Go
 - **Topics**：agent、agent-framework、ai-agent、ai-coding、cli、coding-agent、deepseek、developer-tools、ink、llm、prompt-caching、r1、terminal、tool-use、tui、typescript
 - **许可证**：MIT
-- **最近推送**：2026-08-04T03:11:33Z
+- **最近推送**：2026-08-05T00:56:46Z
 
 #### 热度与增长证据
 
-- GitHub Daily Trending 第 4 名，页面公开 883 stars today
-
----
-
-<a id="project-detail-5"></a>
-### 5. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) 🟢
-
-[↖️ 返回表格中的 #5](#project-row-5)
-
-#### 中文分析
-
-- **项目是做什么的**：为可执行命令行的 AI 智能体提供跨网站读取、搜索和渠道管理的互联网能力层。
-- **怎么做到的**：按平台维护首选与备选上游工具列表，安装CLI、MCP及SKILL.md；doctor真实探测各后端并选择首个完整可用者，实际内容仍由Agent直接调用上游工具获取。
-- **解决了什么问题**：省去逐个平台选工具、装依赖、处理登录与反爬、清洗页面及跟踪接口失效的重复配置成本。
-- **核心能力**：读取网页、视频字幕与RSS；搜索全网及多个社区平台；自动安装并路由上游工具；诊断渠道状态并给出修复建议
-- **适用场景**：适合为Claude Code、OpenClaw、Cursor等智能体配置跨平台调研、口碑搜索、视频总结和信息订阅工作流。
-- **关注事项**：MIT许可；依赖Shell执行权限。部分平台需Cookie或现有浏览器会话，存在封号风险；服务器环境可能需要代理。
-
-#### 项目概况
-
-- **仓库**：[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-- **Stars**：65,843
-- **主要语言**：Python
-- **Topics**：agent-infrastructure、ai-agent、ai-search、automation、bilibili、claude-code、cli、cursor、free-api、llm-tools、mcp、python、reddit-scraper、twitter-scraper、web-scraper、xiaohongshu、youtube-transcript
-- **许可证**：MIT
-- **最近推送**：2026-07-25T10:20:07Z
-
-#### 热度与增长证据
-
-- GitHub Daily Trending 第 11 名，页面公开 1,057 stars today
-
----
-
-<a id="project-detail-6"></a>
-### 6. [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) 🟢
-
-[↖️ 返回表格中的 #6](#project-row-6)
-
-#### 中文分析
-
-- **项目是做什么的**：面向多智能体团队的记忆中枢，用于治理、共享和装配可复用经验资产。
-- **怎么做到的**：由memory-core、memory-hub和proxy组成，将会话逐层提炼为记忆与技能，把文档生成Wiki、代码索引为CodeGraph；通过Owner、版本、可见性、角色及ACL管理资产。
-- **解决了什么问题**：避免每个智能体反复了解项目、重读文档和重新摸索工作流，让团队经验可积累、审核、授权并跨框架复用。
-- **核心能力**：提取Chat Memory与Skill；生成LLM-Wiki和CodeGraph；导入代码、文档及历史会话；管理团队权限、版本和Agent绑定
-- **适用场景**：适合需要让多个Agent共享项目背景、开发经验、文档知识和代码影响关系的团队或个人公司。
-- **关注事项**：Team Memory Beta仍在快速演进；安装会启动三项服务，旧版升级需迁移工具；输入未明确许可证，使用前应核对LICENSE。
-
-#### 项目概况
-
-- **仓库**：[TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)
-- **Stars**：12,269
-- **主要语言**：TypeScript
-- **Topics**：agent、ai-agent、embedding、llm、local-first、long-term-memory、memory、openclaw-plugin、vector-search
-- **许可证**：NOASSERTION
-- **最近推送**：2026-08-03T12:49:18Z
-
-#### 热度与增长证据
-
-- GitHub Daily Trending 第 5 名，页面公开 1,090 stars today
+- GitHub Daily Trending 第 17 名，页面公开 922 stars today
+- 实际快照 1 日 Stars 增量 +724
 
 ---
 
 <a id="project-detail-7"></a>
-### 7. [antirez/ds4](https://github.com/antirez/ds4) 🟢
+### 7. [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)
 
 [↖️ 返回表格中的 #7](#project-row-7)
-
-#### 中文分析
-
-- **项目是做什么的**：针对 DeepSeek V4 Flash、PRO及GLM 5.2优化的本地原生推理引擎，并非通用GGUF运行器。
-- **怎么做到的**：以C实现并集成模型加载、提示渲染、工具调用、KV状态、HTTP服务和编码Agent；支持Metal、CUDA、ROCm、SSD流式加载、微批处理及跨设备张量或流水线并行。
-- **解决了什么问题**：让高端个人设备或旧款多GPU服务器运行特定大型开放权重模型，并在内存不足时通过SSD流式加载或多机聚合容量。
-- **核心能力**：运行指定DeepSeek与GLM GGUF；支持Metal、CUDA和ROCm；提供SSD流式加载及压缩KV缓存；支持微批、多GPU与多机并行
-- **适用场景**：适合在大内存Mac、DGX Spark、Strix Halo或多张L40S服务器上部署本地模型与多用户服务。
-- **关注事项**：MIT许可、Beta质量且变化快；仅兼容项目列出的特定GGUF。Metal主要面向96GB以上Mac，小内存设备依赖SSD流式加载。
-
-#### 项目概况
-
-- **仓库**：[antirez/ds4](https://github.com/antirez/ds4)
-- **Stars**：20,400
-- **主要语言**：C
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-08-03T17:26:53Z
-
-#### 热度与增长证据
-
-- GitHub Daily Trending 第 9 名，页面公开 384 stars today
-
----
-
-<a id="project-detail-8"></a>
-### 8. [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) 🟢
-
-[↖️ 返回表格中的 #8](#project-row-8)
 
 #### 中文分析
 
@@ -334,167 +311,53 @@
 #### 项目概况
 
 - **仓库**：[microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)
-- **Stars**：115,680
+- **Stars**：116,257
 - **主要语言**：Jupyter Notebook
 - **Topics**：ai、azure、chatgpt、dall-e、generative-ai、generativeai、gpt、language-model、llms、microsoft-for-beginners、openai、prompt-engineering、semantic-search、transformers
 - **许可证**：MIT
-- **最近推送**：2026-08-01T08:23:49Z
+- **最近推送**：2026-08-04T18:21:38Z
 
 #### 热度与增长证据
 
-- GitHub Daily Trending 第 7 名，页面公开 775 stars today
+- GitHub Daily Trending 第 6 名，页面公开 783 stars today
+- 实际快照 1 日 Stars 增量 +577
+
+---
+
+<a id="project-detail-8"></a>
+### 8. [browser-use/video-use](https://github.com/browser-use/video-use) 🟢
+
+[↖️ 返回表格中的 #8](#project-row-8)
+
+#### 中文分析
+
+- **项目是做什么的**：面向编程智能体用户的开源视频编辑工作流，通过对话把原始素材制作成成片。
+- **怎么做到的**：以 ElevenLabs Scribe 生成含逐词时间戳、说话人和音频事件的转录；需要时生成时间线胶片、波形和词标签图，使用 ffmpeg 等完成剪辑与渲染，并在每个切点执行自检。
+- **解决了什么问题**：减少人工查找口癖、停顿和重拍片段的时间，避免向模型倾倒海量视频帧，并自动检查跳切、爆音和字幕遮挡。
+- **核心能力**：删除口癖、错误起句和无效停顿；自动调色并在切点添加音频淡化；烧录可定制字幕及生成动画叠层；渲染后逐切点自检并保存会话记忆
+- **适用场景**：适合用 Claude Code、Codex 等处理口播、教程、采访、旅行视频和蒙太奇素材。
+- **关注事项**：MIT 许可；需要具备 Shell 权限的智能体，转录需 ElevenLabs API Key；具体依赖与安装步骤应核对项目文档。
+
+#### 项目概况
+
+- **仓库**：[browser-use/video-use](https://github.com/browser-use/video-use)
+- **Stars**：19,331
+- **主要语言**：Python
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-07-01T00:33:52Z
+
+#### 热度与增长证据
+
+- GitHub Daily Trending 第 16 名，页面公开 320 stars today
+- 实际快照 1 日 Stars 增量 +473
 
 ---
 
 <a id="project-detail-9"></a>
-### 9. [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector) 🟢
+### 9. [block/buzz](https://github.com/block/buzz)
 
 [↖️ 返回表格中的 #9](#project-row-9)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 PDF 处理流水线的高性能 Rust 分类与文本提取库，可判断页面是否需要OCR。
-- **怎么做到的**：基于lopdf单次加载文档，检查内容流中的文本与图像操作符完成分类；按字体、坐标和绘图结构恢复阅读顺序、标题、列表及表格，并提供Python、Node.js、WASM绑定。
-- **解决了什么问题**：避免将已有文本层的PDF全部送入昂贵OCR，减少处理延迟和服务成本，同时改善多栏、表格及格式化文本的结构化提取。
-- **核心能力**：分类文本型、扫描型、图像型及混合PDF；输出逐页OCR路由与置信度；提取带坐标和字体的文本；转换结构化Markdown
-- **适用场景**：适合批量处理报告、论文、财务、发票和法律PDF，并把仅有问题的页面转交OCR。
-- **关注事项**：MIT许可；纯Rust且无需ML模型或外部服务，但本身不执行OCR；可用于Rust、Python、Node.js及浏览器WASM。
-
-#### 项目概况
-
-- **仓库**：[firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector)
-- **Stars**：8,508
-- **主要语言**：Rust
-- **Topics**：markdown、nodejs、ocr-routing、pdf、pdf-classification、pdf-extraction、pdf-parser、python、rust、text-extraction
-- **许可证**：MIT
-- **最近推送**：2026-08-04T03:08:39Z
-
-#### 热度与增长证据
-
-- GitHub Daily Trending 第 3 名，页面公开 1,699 stars today
-
----
-
-<a id="project-detail-10"></a>
-### 10. [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) 🟢
-
-[↖️ 返回表格中的 #10](#project-row-10)
-
-#### 中文分析
-
-- **项目是做什么的**：为 Claude Code、Codex和Pi提供多模型、多供应商接入的本地代理与管理界面。
-- **怎么做到的**：在本机运行带可选令牌认证的代理，由Admin UI配置和校验31个云端或本地供应商；为编码智能体生成模型目录，并保持兼容模型的流式输出、工具、推理和图像输入。
-- **解决了什么问题**：统一不同编码智能体和模型供应商的配置、验证及切换流程，减少分别维护API端点、模型映射和IDE连接的成本。
-- **核心能力**：启动Claude Code、Codex与Pi；管理31个云端和本地供应商；按流量类型路由不同模型；连接VS Code、JetBrains、Discord及Telegram
-- **适用场景**：适合希望从终端、桌面或IDE统一使用免费、付费及本地模型驱动编码智能体的开发者。
-- **关注事项**：MIT许可、需Python；多数云供应商需各自API密钥或账号，OpenAI使用ChatGPT订阅授权；“免费”取决于所选供应商额度。
-
-#### 项目概况
-
-- **仓库**：[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)
-- **Stars**：44,090
-- **主要语言**：Python
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-08-03T23:50:38Z
-
-#### 热度与增长证据
-
-- GitHub Daily Trending 第 12 名，页面公开 278 stars today
-
----
-
-<a id="project-detail-11"></a>
-### 11. [jamiepine/voicebox](https://github.com/jamiepine/voicebox) 🟢
-
-[↖️ 返回表格中的 #11](#project-row-11)
-
-#### 中文分析
-
-- **项目是做什么的**：本地优先的开源 AI 语音工作室，面向需要声音克隆、语音生成、听写及智能体语音交互的用户。
-- **怎么做到的**：桌面端采用 Tauri（Rust）而非 Electron，集成 7 个 TTS 引擎、Whisper STT、本地 LLM、REST API 与 MCP 服务；支持 MLX/Metal、CUDA、ROCm、Intel Arc 及 Docker。
-- **解决了什么问题**：在本机统一替代 ElevenLabs 的语音输出和 WisprFlow 的语音输入，减少云端依赖，并避免模型、声音数据和录音离开设备。
-- **核心能力**：从数秒参考音频克隆声音并以 23 种语言生成语音；全局快捷键听写并自动粘贴；多轨故事编辑与音频后处理；通过 REST/MCP 为应用和智能体提供语音 I/O
-- **适用场景**：适合创作者制作播客和叙事音频、用户跨应用听写，以及开发者为 Claude Code、Cursor、Cline 等智能体接入自有声音。
-- **关注事项**：MIT 许可；模型会占用本地算力，部分引擎依赖 GPU；Linux 暂无预编译二进制，需源码构建或使用 Docker。
-
-#### 项目概况
-
-- **仓库**：[jamiepine/voicebox](https://github.com/jamiepine/voicebox)
-- **Stars**：48,769
-- **主要语言**：TypeScript
-- **Topics**：ai、cuda、mlx、qwen3-tts、qwen3-tts-ui、voice-ai、voice-clone、whisper
-- **许可证**：MIT
-- **最近推送**：2026-07-28T02:20:57Z
-
-#### 热度与增长证据
-
-- GitHub Daily Trending 第 16 名，页面公开 412 stars today
-
----
-
-<a id="project-detail-12"></a>
-### 12. [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) 🟢
-
-[↖️ 返回表格中的 #12](#project-row-12)
-
-#### 中文分析
-
-- **项目是做什么的**：面向工程师和技术面试候选人的大规模系统设计学习与面试准备资料库。
-- **怎么做到的**：以持续更新的开源资料集组织系统设计主题、优缺点、深入阅读链接、分阶段学习指南、面试解题步骤、示例方案、代码、图示及 Anki 间隔重复卡片。
-- **解决了什么问题**：集中整理散落在网络上的系统设计资源，帮助学习者建立知识广度、按备考周期规划复习，并练习开放式设计面试。
-- **核心能力**：按短、中、长期提供学习路径；讲解需求澄清、高层设计、核心组件与扩展瓶颈；提供常见面试题及示例方案；用 Anki 卡片巩固概念
-- **适用场景**：适合准备系统设计面试的开发者，也适合希望理解可扩展系统、权衡取舍和架构设计流程的工程师。
-- **关注事项**：仓库未声明明确许可证；内容广泛但无需全部掌握，应结合经验、职位、目标公司和时间选择学习深度。
-
-#### 项目概况
-
-- **仓库**：[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)
-- **Stars**：360,611
-- **主要语言**：Python
-- **Topics**：design、design-patterns、design-system、development、interview、interview-practice、interview-questions、programming、python、system、web、web-application、webapp
-- **许可证**：NOASSERTION
-- **最近推送**：2026-03-20T01:52:19Z
-
-#### 热度与增长证据
-
-- GitHub Daily Trending 第 8 名，页面公开 237 stars today
-
----
-
-<a id="project-detail-13"></a>
-### 13. [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) 🟢
-
-[↖️ 返回表格中的 #13](#project-row-13)
-
-#### 中文分析
-
-- **项目是做什么的**：面向量化研究者的金融 K 线基础模型家族，用于从 OHLCV 序列执行预测等金融时序任务。
-- **怎么做到的**：先用专用 tokenizer 将连续、多维 K 线量化为分层离散 token，再以 decoder-only 自回归 Transformer 预训练；KronosPredictor 负责预处理、归一化、预测和反归一化。
-- **解决了什么问题**：针对金融数据高噪声与 K 线结构提供专用表示和统一预训练模型，减少研究者从零构建金融时序模型及数据处理流程的工作。
-- **核心能力**：预测 open、high、low、close 及可选 volume、amount；支持概率采样与批量 GPU 并行预测；提供多种参数规模的预训练模型；支持自有数据微调与示例回测
-- **适用场景**：适合量化研究者进行多资产 K 线预测、模型微调和实验性回测；README 明确不将示例视为生产级交易系统。
-- **关注事项**：MIT 许可，需 Python 3.10+；模型从 Hugging Face Hub 加载；small/base 上下文上限为 512，微调示例还依赖 Qlib 数据。
-
-#### 项目概况
-
-- **仓库**：[shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
-- **Stars**：35,849
-- **主要语言**：Python
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-04-13T12:38:49Z
-
-#### 热度与增长证据
-
-- GitHub Daily Trending 第 10 名，页面公开 200 stars today
-
----
-
-<a id="project-detail-14"></a>
-### 14. [block/buzz](https://github.com/block/buzz) 🟢
-
-[↖️ 返回表格中的 #14](#project-row-14)
 
 #### 中文分析
 
@@ -508,51 +371,53 @@
 #### 项目概况
 
 - **仓库**：[block/buzz](https://github.com/block/buzz)
-- **Stars**：21,910
+- **Stars**：22,549
 - **主要语言**：Rust
 - **Topics**：未标注
 - **许可证**：Apache-2.0
-- **最近推送**：2026-08-04T03:08:45Z
+- **最近推送**：2026-08-05T01:00:36Z
 
 #### 热度与增长证据
 
-- GitHub Weekly Trending 第 1 名，页面公开 7,372 stars this week
+- GitHub Weekly Trending 第 3 名，页面公开 7,262 stars this week
+- 实际快照 1 日 Stars 增量 +639
 
 ---
 
-<a id="project-detail-15"></a>
-### 15. [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) 🟢
+<a id="project-detail-10"></a>
+### 10. [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)
 
-[↖️ 返回表格中的 #15](#project-row-15)
+[↖️ 返回表格中的 #10](#project-row-10)
 
 #### 中文分析
 
-- **项目是做什么的**：把技术书籍及结构化文档转成可按需加载的代理技能，供 Copilot CLI、Amp 或 Claude Code 查阅使用。
-- **怎么做到的**：从文件、目录或 glob 提取内容，生成 SKILL.md、分章文件、术语表、模式集和速查表；章节按需载入。不同格式按顺序选择 pdftotext、Docling、pypdf 等可用提取器。
-- **解决了什么问题**：替代反复翻阅、只做 PDF 关键词搜索或把整本书塞入上下文的流程，降低上下文 token 消耗，并让代理依据原始章节回答。
-- **核心能力**：处理 PDF、EPUB、DOCX、HTML、RTF、MOBI 和纯文本等格式；自动提炼框架、决策规则与反模式；按章节延迟加载；合并书籍、内部文档、论文或规范
-- **适用场景**：适合开发者把常查技术书、内部文档、设计规范、研究资料和 RFC 转为编码过程中可调用的知识技能。
-- **关注事项**：MIT 许可；Python 环境下不同格式可能需 Poppler、Docling、Calibre 等依赖；章节自动识别依赖明确的章节标题。
+- **项目是做什么的**：将技术书籍、文档目录或多份资料转换为智能体可按需读取的结构化 Skill。
+- **怎么做到的**：由确定性 Python 提取器清洗文本和元数据，再按 SKILL.md 规范生成核心模型、章节文件、术语表、模式与速查表；章节按需加载，并依格式选择 pdftotext、Docling 等提取器。
+- **解决了什么问题**：把反复搜索 PDF、重读目录和整书塞入上下文的流程改为一次结构化、按主题调用，减少查询 Token 消耗和内容幻觉。
+- **核心能力**：处理单文件、目录、glob 或多来源集合；生成章节索引、术语表、模式库和速查表；支持分析、生成、更新及合并模式；兼容多种文档格式和 Skill 主机
+- **适用场景**：适合将技术书、内部文档、设计规范、论文集、RFC 或 API 合同纳入编码智能体工作流。
+- **关注事项**：MIT 许可，本地处理且不附带书籍内容；不同格式可能需要 Poppler、Docling、Calibre 或 Python 可选依赖。
 
 #### 项目概况
 
 - **仓库**：[virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)
-- **Stars**：15,977
+- **Stars**：16,405
 - **主要语言**：Python
 - **Topics**：未标注
 - **许可证**：MIT
-- **最近推送**：2026-07-31T13:29:49Z
+- **最近推送**：2026-08-04T18:59:45Z
 
 #### 热度与增长证据
 
-- GitHub Weekly Trending 第 3 名，页面公开 5,405 stars this week
+- GitHub Weekly Trending 第 4 名，页面公开 5,420 stars this week
+- 实际快照 1 日 Stars 增量 +428
 
 ---
 
-<a id="project-detail-16"></a>
-### 16. [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) 🟢
+<a id="project-detail-11"></a>
+### 11. [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
 
-[↖️ 返回表格中的 #16](#project-row-16)
+[↖️ 返回表格中的 #11](#project-row-11)
 
 #### 中文分析
 
@@ -566,7 +431,7 @@
 #### 项目概况
 
 - **仓库**：[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)
-- **Stars**：16,348
+- **Stars**：16,790
 - **主要语言**：Python
 - **Topics**：adhd、claude-、claude-code-plugin、claude-skills、developer-tools、productivity
 - **许可证**：MIT
@@ -574,188 +439,45 @@
 
 #### 热度与增长证据
 
-- GitHub Weekly Trending 第 5 名，页面公开 5,012 stars this week
+- GitHub Weekly Trending 第 6 名，页面公开 4,389 stars this week
+- 实际快照 1 日 Stars 增量 +442
 
 ---
 
-<a id="project-detail-17"></a>
-### 17. [usekaneo/kaneo](https://github.com/usekaneo/kaneo) 🟢
+<a id="project-detail-12"></a>
+### 12. [usekaneo/kaneo](https://github.com/usekaneo/kaneo)
 
-[↖️ 返回表格中的 #17](#project-row-17)
+[↖️ 返回表格中的 #12](#project-row-12)
 
 #### 中文分析
 
-- **项目是做什么的**：面向产品与研发团队的轻量开源项目管理工具，主打简洁界面、高性能与数据自主管理。
-- **怎么做到的**：采用 TypeScript、React 与 Hono；可通过单容器 Docker Compose 搭配 PostgreSQL 部署，也提供分离的 API/Web 镜像、Kubernetes Helm chart 和自动 HTTPS 部署工具。
-- **解决了什么问题**：替代功能臃肿、通知繁杂和流程复杂的项目管理平台，减少团队适应工具及维护不必要工作流的成本。
-- **核心能力**：项目与问题跟踪；看板式工作管理；自托管并掌控数据；支持 Docker Compose、独立镜像和 Kubernetes 部署
-- **适用场景**：适合希望以清爽工作流管理产品开发、任务和问题，并需要自托管或替代 Jira、Linear 的团队。
-- **关注事项**：MIT 许可；部署需配置 PostgreSQL、AUTHSECRET、客户端 URL 等环境变量；生产配置、TLS 和故障排查应核对官方文档。
+- **项目是做什么的**：面向产品团队的简洁、快速、可自托管开源项目与 Issue 管理工具。
+- **怎么做到的**：TypeScript 项目采用 React 与 Hono；可用单容器 Docker Compose 搭配 PostgreSQL 部署，也提供独立 API/Web 镜像、Helm Chart 和内置 HTTP MCP 端点。
+- **解决了什么问题**：替代功能臃肿、通知和复杂流程过多的项目管理平台，让团队保有数据控制权并减少工具本身造成的干扰。
+- **核心能力**：管理项目、任务、Issue 和标签；提供聚焦工作的简洁界面；支持 Docker Compose 与 Kubernetes 自托管；通过 MCP 让 AI 客户端管理项目数据
+- **适用场景**：适合希望用轻量看板或 Issue 工作流协作，并要求自托管和 AI 工具接入的产品团队。
+- **关注事项**：MIT 许可；部署需 PostgreSQL，并配置数据库密码、AUTHSECRET、客户端 URL 等环境变量。
 
 #### 项目概况
 
 - **仓库**：[usekaneo/kaneo](https://github.com/usekaneo/kaneo)
-- **Stars**：6,914
+- **Stars**：7,294
 - **主要语言**：TypeScript
 - **Topics**：hacktoberfest、hono、issue-management、issue-tracker、jira-alternative、kanban、linear-alternative、project-management、react、self-hosted、typescript
 - **许可证**：MIT
-- **最近推送**：2026-08-04T01:32:31Z
+- **最近推送**：2026-08-04T22:36:59Z
 
 #### 热度与增长证据
 
-- GitHub Daily Trending 第 15 名，页面公开 665 stars today
+- GitHub Daily Trending 第 12 名，页面公开 559 stars today
+- 实际快照 1 日 Stars 增量 +380
 
 ---
 
-<a id="project-detail-18"></a>
-### 18. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) 🟢
+<a id="project-detail-13"></a>
+### 13. [livekit/agents](https://github.com/livekit/agents)
 
-[↖️ 返回表格中的 #18](#project-row-18)
-
-#### 中文分析
-
-- **项目是做什么的**：面向开发者和 CI 流程的 AI 代码审查 CLI，以高精度行级意见审查 Git 变更或完整文件。
-- **怎么做到的**：用确定性流水线完成文件筛选、关联文件分组、规则匹配、评论定位与反思，再由可调用工具的 LLM Agent 动态检索完整文件和仓库上下文；各文件组可隔离并发审查。
-- **解决了什么问题**：缓解通用智能体审查大变更时覆盖不全、评论位置漂移、质量波动和 token 成本高的问题，并优先减少误报。
-- **核心能力**：审查 Git diff 并输出精确行级评论；扫描完整文件或目录；检索仓库级上下文；内置 NPE、线程安全、XSS、SQL 注入等多语言规则
-- **适用场景**：适合开发者本地审查提交、在 CI 中检查变更，或审计缺少有效 diff 的陌生代码库与目录。
-- **关注事项**：Apache-2.0 许可；要求 Git 2.41 及以上；通常需配置 OpenAI、Anthropic 或兼容模型端点；其精度优先策略会降低 Recall。
-
-#### 项目概况
-
-- **仓库**：[alibaba/open-code-review](https://github.com/alibaba/open-code-review)
-- **Stars**：18,497
-- **主要语言**：Go
-- **Topics**：agent、agent-skills、code-review、code-review-assistant、harness、repository-level-context
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-03T13:53:31Z
-
-#### 热度与增长证据
-
-- GitHub Weekly Trending 第 12 名，页面公开 3,881 stars this week
-
----
-
-<a id="project-detail-19"></a>
-### 19. [iv-org/invidious](https://github.com/iv-org/invidious) 🟢
-
-[↖️ 返回表格中的 #19](#project-row-19)
-
-#### 中文分析
-
-- **项目是做什么的**：面向希望以自由、轻量方式观看 YouTube 内容的开源替代前端，可使用公共实例或自行托管。
-- **怎么做到的**：以 Crystal 开发，不调用 YouTube 官方 API；提供无需 JavaScript 的网页前端、嵌入播放、独立账户数据，以及与 NewPipe、FreeTube、YouTube 间的数据导入导出。
-- **解决了什么问题**：减少广告、跟踪和 Google 账户依赖，为用户提供轻量观看、独立订阅、音频后台播放及可控数据迁移方案。
-- **核心能力**：无广告、无跟踪且可无 JavaScript 使用；独立订阅与通知；音频模式及移动端后台播放；导入导出订阅、观看历史和用户数据
-- **适用场景**：适合重视隐私、轻量访问和订阅独立性的观众，也适合希望运营替代 YouTube 前端实例的自托管者。
-- **关注事项**：AGPL-3.0 许可；不使用官方 YouTube API；第三方实例由外部运营，项目不对其使用负责，部署细节需核对官方文档。
-
-#### 项目概况
-
-- **仓库**：[iv-org/invidious](https://github.com/iv-org/invidious)
-- **Stars**：22,293
-- **主要语言**：Crystal
-- **Topics**：agplv3、hacktoberfest、invidious、libre、video、watch、youtube、youtube-video
-- **许可证**：AGPL-3.0
-- **最近推送**：2026-08-03T21:15:32Z
-
-#### 热度与增长证据
-
-- GitHub Daily Trending 第 13 名，页面公开 402 stars today
-
----
-
-<a id="project-detail-20"></a>
-### 20. [different-ai/openwork](https://github.com/different-ai/openwork) 🟢
-
-[↖️ 返回表格中的 #20](#project-row-20)
-
-#### 中文分析
-
-- **项目是做什么的**：面向个人与组织的开源 AI 工作流共享平台，是 Claude Cowork 和 Codex 的跨平台替代方案。
-- **怎么做到的**：提供 macOS、Windows、Linux 桌面应用及远程 OpenWork MCP；MCP 以能力搜索和执行两个工具复用 skills、plugins、外部 MCP 与连接服务，Den 控制面负责组织、权限和模型策略。
-- **解决了什么问题**：避免不同代理、成员和设备重复配置 AI 能力，让一次创建的工作流、技能和连接可集中发布、授权并跨客户端复用。
-- **核心能力**：跨兼容代理搜索并执行已分配能力；共享 skills、plugins 与 MCP 连接；接入 Google Workspace 和 Microsoft 365；集中管理团队、访问权、模型提供商和桌面策略
-- **适用场景**：适合个人在现有代理间复用工作流，也适合组织统一分发 AI 能力、管理连接和控制成员或团队访问。
-- **关注事项**：仓库未声明明确许可证；使用远程 MCP 需浏览器登录并选择组织；桌面应用并非必需，本地开发采用 pnpm 和 Electron。
-
-#### 项目概况
-
-- **仓库**：[different-ai/openwork](https://github.com/different-ai/openwork)
-- **Stars**：20,710
-- **主要语言**：TypeScript
-- **Topics**：未标注
-- **许可证**：NOASSERTION
-- **最近推送**：2026-08-03T21:28:21Z
-
-#### 热度与增长证据
-
-- GitHub Weekly Trending 第 10 名，页面公开 3,429 stars this week
-
----
-
-<a id="project-detail-21"></a>
-### 21. [1jehuang/jcode](https://github.com/1jehuang/jcode) 🟢
-
-[↖️ 返回表格中的 #21](#project-row-21)
-
-#### 中文分析
-
-- **项目是做什么的**：面向多会话 AI 编程工作流的 Rust 终端智能体运行框架，主打低内存占用和快速启动。
-- **怎么做到的**：采用 Rust 构建 TUI；将对话轮次嵌入语义向量并以记忆图检索，支持侧智能体筛选、提取和整理记忆；提供历史会话 RAG、MCP、侧边面板及原生 Mermaid 渲染。
-- **解决了什么问题**：降低同时运行多个编码智能体会话时的内存和启动延迟，并减少人工调用记忆工具及重复提供上下文的成本。
-- **核心能力**：低内存、多会话终端智能体运行；语义记忆图与历史会话检索；MCP 和显式记忆工具；侧边面板、Diff 与 Mermaid 图表渲染
-- **适用场景**：适合在终端中并行处理多个 AI 编程会话，并希望保留长期上下文的开发者。
-- **关注事项**：安装涉及 Homebrew、源码构建及模型服务商配置；MIT 许可；未提供正式发布信息，基准结果需结合测试环境评估。
-
-#### 项目概况
-
-- **仓库**：[1jehuang/jcode](https://github.com/1jehuang/jcode)
-- **Stars**：15,614
-- **主要语言**：Rust
-- **Topics**：ai、ai-agent、ai-coding-agent、claude、cli、coding-agent、llm、mcp、openai、rust、terminal、tui
-- **许可证**：MIT
-- **最近推送**：2026-08-04T00:27:06Z
-
-#### 热度与增长证据
-
-- GitHub Weekly Trending 第 6 名，页面公开 3,735 stars this week
-
----
-
-<a id="project-detail-22"></a>
-### 22. [moeru-ai/airi](https://github.com/moeru-ai/airi) 🟢
-
-[↖️ 返回表格中的 #22](#project-row-22)
-
-#### 中文分析
-
-- **项目是做什么的**：面向个人用户和 AI VTuber 创作者的自托管数字伴侣平台，可在 Web、桌面和移动端交互及玩游戏。
-- **怎么做到的**：以 Vue.js、TypeScript 等 Web 技术实现图形、动画和插件系统；支持 PWA、桌面原生能力及 Capacitor 移动端，使用 DuckDB WASM/pglite 浏览器数据库，并接入多种语音识别、TTS、VRM 与 Live2D。
-- **解决了什么问题**：让用户拥有可随时交互、能语音聊天和参与游戏的开源数字角色，避免只能依赖不可自托管的在线 AI VTuber。
-- **核心能力**：实时语音输入、识别与多服务商语音合成；VRM、Live2D 模型及动画控制；Minecraft、Factorio 等游戏交互；Web、macOS、Windows、PWA 与移动端运行
-- **适用场景**：适合数字伴侣用户、AI VTuber 团队，以及研究语音、虚拟角色和游戏智能体的开发者。
-- **关注事项**：项目明确处于早期阶段，多项记忆、共玩和 WebGPU 本地推理能力仍在开发；部分语音服务需要外部服务商；MIT 许可。
-
-#### 项目概况
-
-- **仓库**：[moeru-ai/airi](https://github.com/moeru-ai/airi)
-- **Stars**：46,734
-- **主要语言**：TypeScript
-- **Topics**：ai-companion、ai-vtuber、airi、digital-life、grok-companion、live2d、neuro-sama、neurosama、openclaw、vrm、vtuber
-- **许可证**：MIT
-- **最近推送**：2026-08-04T01:41:29Z
-
-#### 热度与增长证据
-
-- GitHub Weekly Trending 第 7 名，页面公开 2,978 stars this week
-
----
-
-<a id="project-detail-23"></a>
-### 23. [livekit/agents](https://github.com/livekit/agents) 🟢
-
-[↖️ 返回表格中的 #23](#project-row-23)
+[↖️ 返回表格中的 #13](#project-row-13)
 
 #### 中文分析
 
@@ -769,109 +491,143 @@
 #### 项目概况
 
 - **仓库**：[livekit/agents](https://github.com/livekit/agents)
-- **Stars**：12,052
+- **Stars**：12,413
 - **主要语言**：Python
 - **Topics**：agents、ai、openai、real-time、video、voice
 - **许可证**：Apache-2.0
-- **最近推送**：2026-08-04T00:53:01Z
+- **最近推送**：2026-08-05T00:10:30Z
 
 #### 热度与增长证据
 
-- GitHub Daily Trending 第 14 名，页面公开 148 stars today
+- GitHub Daily Trending 第 13 名，页面公开 432 stars today
+- 实际快照 1 日 Stars 增量 +361
 
 ---
 
-<a id="project-detail-24"></a>
-### 24. [pascalorg/editor](https://github.com/pascalorg/editor) 🟢
+<a id="project-detail-14"></a>
+### 14. [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 
-[↖️ 返回表格中的 #24](#project-row-24)
+[↖️ 返回表格中的 #14](#project-row-14)
 
 #### 中文分析
 
-- **项目是做什么的**：面向建筑设计与三维应用开发者的 Web 端 3D 建筑编辑器，可创建、编辑和分享建筑场景。
-- **怎么做到的**：采用 Turborepo、React 19、Next.js 16、React Three Fiber 和 WebGPU；Zustand 管理扁平节点场景，IndexedDB 持久化，Zundo 撤销重做；脏节点系统按需生成几何，并以插件清单扩展节点和面板。
-- **解决了什么问题**：提供从建筑节点建模、几何生成到交互编辑和查看的一体化组件，减少自行搭建 Three.js 建筑编辑器及状态管理的工作。
-- **核心能力**：墙、楼板、屋顶、区域及物件的交互建模；选择、直接操控和多级视图模式；IndexedDB 持久化与 50 步撤销重做；通过统一插件接口扩展节点、渲染器和面板
-- **适用场景**：适合开发建筑方案编辑、室内布局、三维查看器或需要自定义建筑节点插件的团队。
-- **关注事项**：开发需 Bun，并应从仓库根目录运行；生产包分为 core、viewer、editor、nodes；浏览器需支持相关 WebGPU 能力；MIT 许可。
+- **项目是做什么的**：面向开发者和 CI 流程的 AI 代码审查 CLI，以高精度行级意见审查 Git 变更或完整文件。
+- **怎么做到的**：用确定性流水线完成文件筛选、关联文件分组、规则匹配、评论定位与反思，再由可调用工具的 LLM Agent 动态检索完整文件和仓库上下文；各文件组可隔离并发审查。
+- **解决了什么问题**：缓解通用智能体审查大变更时覆盖不全、评论位置漂移、质量波动和 token 成本高的问题，并优先减少误报。
+- **核心能力**：审查 Git diff 并输出精确行级评论；扫描完整文件或目录；检索仓库级上下文；内置 NPE、线程安全、XSS、SQL 注入等多语言规则
+- **适用场景**：适合开发者本地审查提交、在 CI 中检查变更，或审计缺少有效 diff 的陌生代码库与目录。
+- **关注事项**：Apache-2.0 许可；要求 Git 2.41 及以上；通常需配置 OpenAI、Anthropic 或兼容模型端点；其精度优先策略会降低 Recall。
 
 #### 项目概况
 
-- **仓库**：[pascalorg/editor](https://github.com/pascalorg/editor)
-- **Stars**：20,946
+- **仓库**：[alibaba/open-code-review](https://github.com/alibaba/open-code-review)
+- **Stars**：18,791
+- **主要语言**：Go
+- **Topics**：agent、agent-skills、code-review、code-review-assistant、harness、repository-level-context
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-04T13:07:31Z
+
+#### 热度与增长证据
+
+- GitHub Weekly Trending 第 12 名，页面公开 3,361 stars this week
+- 实际快照 1 日 Stars 增量 +294
+
+---
+
+<a id="project-detail-15"></a>
+### 15. [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)
+
+[↖️ 返回表格中的 #15](#project-row-15)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 AI 初学者与教育者的 12 周、24 课时综合人工智能入门课程。
+- **怎么做到的**：以理论材料、测验、实验和可执行 Jupyter Notebook 组织课程，使用 PyTorch与TensorFlow讲授符号AI、神经网络、图文架构、遗传算法及多智能体等内容。
+- **解决了什么问题**：为零基础学习者提供循序渐进、可动手实践的 AI 学习路径，降低自行拼接理论、框架教程和实验材料的成本。
+- **核心能力**：讲解符号AI与知识推理；实践神经网络和深度学习；覆盖图像与文本模型；提供测验、实验及50多种语言翻译
+- **适用场景**：适合个人按周自学，也适合教师使用课程、Notebook和测验组织人工智能入门教学。
+- **关注事项**：MIT许可；本地学习需配置开发环境，完整仓库含50多种翻译、体积较大，可用稀疏检出减少下载。
+
+#### 项目概况
+
+- **仓库**：[microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners)
+- **Stars**：61,672
+- **主要语言**：Jupyter Notebook
+- **Topics**：ai、artificial-intelligence、cnn、computer-vision、deep-learning、gan、machine-learning、microsoft-for-beginners、nlp、rnn
+- **许可证**：MIT
+- **最近推送**：2026-07-21T11:11:48Z
+
+#### 热度与增长证据
+
+- GitHub Weekly Trending 第 2 名，页面公开 8,582 stars this week
+- 实际快照 1 日 Stars 增量 +759
+
+---
+
+<a id="project-detail-16"></a>
+### 16. [different-ai/openwork](https://github.com/different-ai/openwork)
+
+[↖️ 返回表格中的 #16](#project-row-16)
+
+#### 中文分析
+
+- **项目是做什么的**：面向个人与组织的开源 AI 工作流共享平台，是 Claude Cowork 和 Codex 的跨平台替代方案。
+- **怎么做到的**：提供 macOS、Windows、Linux 桌面应用及远程 OpenWork MCP；MCP 以能力搜索和执行两个工具复用 skills、plugins、外部 MCP 与连接服务，Den 控制面负责组织、权限和模型策略。
+- **解决了什么问题**：避免不同代理、成员和设备重复配置 AI 能力，让一次创建的工作流、技能和连接可集中发布、授权并跨客户端复用。
+- **核心能力**：跨兼容代理搜索并执行已分配能力；共享 skills、plugins 与 MCP 连接；接入 Google Workspace 和 Microsoft 365；集中管理团队、访问权、模型提供商和桌面策略
+- **适用场景**：适合个人在现有代理间复用工作流，也适合组织统一分发 AI 能力、管理连接和控制成员或团队访问。
+- **关注事项**：仓库未声明明确许可证；使用远程 MCP 需浏览器登录并选择组织；桌面应用并非必需，本地开发采用 pnpm 和 Electron。
+
+#### 项目概况
+
+- **仓库**：[different-ai/openwork](https://github.com/different-ai/openwork)
+- **Stars**：20,921
 - **主要语言**：TypeScript
 - **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-08-03T19:01:40Z
+- **许可证**：NOASSERTION
+- **最近推送**：2026-08-04T22:36:41Z
 
 #### 热度与增长证据
 
-- GitHub Weekly Trending 第 9 名，页面公开 2,953 stars this week
+- GitHub Weekly Trending 第 5 名，页面公开 3,601 stars this week
+- 实际快照 1 日 Stars 增量 +211
 
 ---
 
-<a id="project-detail-25"></a>
-### 25. [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) 🟢
+<a id="project-detail-17"></a>
+### 17. [1jehuang/jcode](https://github.com/1jehuang/jcode)
 
-[↖️ 返回表格中的 #25](#project-row-25)
+[↖️ 返回表格中的 #17](#project-row-17)
 
 #### 中文分析
 
-- **项目是做什么的**：面向 GIS 用户和数据科学家的轻量云原生地理空间平台，可在浏览器、桌面、移动端及 Jupyter 中本地分析数据。
-- **怎么做到的**：基于 Tauri v2、React、TypeScript、MapLibre GL JS、DuckDB WASM Spatial 和 deck.gl；同一工作区覆盖 Web、桌面与 Android，1,000 余个地理处理工具通过 WebAssembly 在本机执行。
-- **解决了什么问题**：免除 GIS 服务器和复杂本地工具链安装，让地理数据、处理过程及结果留在用户设备上，同时覆盖多终端工作流。
-- **核心能力**：二维、三维及行星底图可视化；1,000 余个矢量、栅格、遥感、水文、地形和 LiDAR 工具；空间 SQL 与云原生格式转换；Web、桌面、Android、Jupyter 和嵌入式使用
-- **适用场景**：适合 GIS 分析师、遥感和地形研究者、数据科学家，以及需要私有本地空间分析的教育和业务团队。
-- **关注事项**：部分数据集成可配置可选凭据；支持源码、Docker 和多平台安装；MIT 许可；具体浏览器与设备兼容性建议核对文档。
+- **项目是做什么的**：面向多会话 AI 编程工作流的 Rust 终端智能体运行框架，主打低内存占用和快速启动。
+- **怎么做到的**：采用 Rust 构建 TUI；将对话轮次嵌入语义向量并以记忆图检索，支持侧智能体筛选、提取和整理记忆；提供历史会话 RAG、MCP、侧边面板及原生 Mermaid 渲染。
+- **解决了什么问题**：降低同时运行多个编码智能体会话时的内存和启动延迟，并减少人工调用记忆工具及重复提供上下文的成本。
+- **核心能力**：低内存、多会话终端智能体运行；语义记忆图与历史会话检索；MCP 和显式记忆工具；侧边面板、Diff 与 Mermaid 图表渲染
+- **适用场景**：适合在终端中并行处理多个 AI 编程会话，并希望保留长期上下文的开发者。
+- **关注事项**：支持 Linux、macOS 与 Windows，可用安装脚本或 GitHub Releases 获取；v0.67.1 发布于 2026-08-03，采用 MIT 许可。
 
 #### 项目概况
 
-- **仓库**：[opengeos/GeoLibre](https://github.com/opengeos/GeoLibre)
-- **Stars**：5,224
-- **主要语言**：TypeScript
-- **Topics**：data-science、duckdb、geolibre、geospatial、gis、maplibre、maplibre-gl-js、tauri-app
+- **仓库**：[1jehuang/jcode](https://github.com/1jehuang/jcode)
+- **Stars**：15,889
+- **主要语言**：Rust
+- **Topics**：ai、ai-agent、ai-coding-agent、claude、cli、coding-agent、llm、mcp、openai、rust、terminal、tui
 - **许可证**：MIT
-- **最近推送**：2026-08-04T03:14:32Z
+- **最近推送**：2026-08-04T23:33:40Z
 
 #### 热度与增长证据
 
-- GitHub Weekly Trending 第 8 名，页面公开 2,630 stars this week
+- GitHub Weekly Trending 第 8 名，页面公开 3,294 stars this week
+- 实际快照 1 日 Stars 增量 +275
 
 ---
 
-<a id="project-detail-26"></a>
-### 26. [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) 🟢
+<a id="project-detail-18"></a>
+### 18. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
 
-[↖️ 返回表格中的 #26](#project-row-26)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 CAD、机器人与硬件设计智能体的技能库，将自然语言或图像需求转为可检查、制造和仿真的工程文件。
-- **怎么做到的**：以独立 Skill 编排本地 CAD 工作流，使用 STEP 为主要输出，并支持 STL、3MF、GLB、DXF、URDF、SRDF、SDF 与 G-code；可调用真实切片器 CLI、零件检索及浏览器预览。
-- **解决了什么问题**：减少智能体生成、检查、采购、切片和交付机械设计文件时的工具拼装与格式转换工作，并规范机器人描述和制造前检查。
-- **核心能力**：自然语言或图像生成及编辑 CAD；本地预览 CAD、G-code 和机器人文件；生成 URDF、SRDF、SDF 与 DXF；切片、制造检查及谨慎启动 Bambu Lab 打印
-- **适用场景**：适合机械工程师、机器人开发者、创客，以及为编码智能体增加 CAD/CAE/CAM 工作流的团队。
-- **关注事项**：生产使用应从 main 安装，开发 PR 面向 develop；重型资产使用 Git LFS；部分技能依赖 Python、切片器或本地打印设备；MIT 许可。
-
-#### 项目概况
-
-- **仓库**：[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)
-- **Stars**：12,705
-- **主要语言**：JavaScript
-- **Topics**：agents、ai-agents、cad、mechanical-engineering、robotics、step、stl、stp、text-to-cad
-- **许可证**：MIT
-- **最近推送**：2026-08-03T01:34:47Z
-
-#### 热度与增长证据
-
-- GitHub Weekly Trending 第 16 名，页面公开 1,908 stars this week
-
----
-
-<a id="project-detail-27"></a>
-### 27. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) 🟢
-
-[↖️ 返回表格中的 #27](#project-row-27)
+[↖️ 返回表格中的 #18](#project-row-18)
 
 #### 中文分析
 
@@ -885,7 +641,7 @@
 #### 项目概况
 
 - **仓库**：[citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
-- **Stars**：8,074
+- **Stars**：8,352
 - **主要语言**：JavaScript
 - **Topics**：agent-skills、ai-agent、automation、browser、browser-automation、claude-code、codex、hermes-agent、skills、skills-sh
 - **许可证**：MIT
@@ -893,99 +649,364 @@
 
 #### 热度与增长证据
 
-- GitHub Weekly Trending 第 13 名，页面公开 2,625 stars this week
+- GitHub Weekly Trending 第 14 名，页面公开 2,633 stars this week
+- 实际快照 1 日 Stars 增量 +278
+
+---
+
+<a id="project-detail-19"></a>
+### 19. [moeru-ai/airi](https://github.com/moeru-ai/airi)
+
+[↖️ 返回表格中的 #19](#project-row-19)
+
+#### 中文分析
+
+- **项目是做什么的**：面向个人用户和 AI VTuber 创作者的自托管数字伴侣平台，可在 Web、桌面和移动端交互及玩游戏。
+- **怎么做到的**：以 Vue.js、TypeScript 等 Web 技术实现图形、动画和插件系统；支持 PWA、桌面原生能力及 Capacitor 移动端，使用 DuckDB WASM/pglite 浏览器数据库，并接入多种语音识别、TTS、VRM 与 Live2D。
+- **解决了什么问题**：让用户拥有可随时交互、能语音聊天和参与游戏的开源数字角色，避免只能依赖不可自托管的在线 AI VTuber。
+- **核心能力**：实时语音输入、识别与多服务商语音合成；VRM、Live2D 模型及动画控制；Minecraft、Factorio 等游戏交互；Web、macOS、Windows、PWA 与移动端运行
+- **适用场景**：适合数字伴侣用户、AI VTuber 团队，以及研究语音、虚拟角色和游戏智能体的开发者。
+- **关注事项**：项目明确处于早期阶段，多项记忆、共玩和 WebGPU 本地推理能力仍在开发；部分语音服务需要外部服务商；MIT 许可。
+
+#### 项目概况
+
+- **仓库**：[moeru-ai/airi](https://github.com/moeru-ai/airi)
+- **Stars**：46,867
+- **主要语言**：TypeScript
+- **Topics**：ai-companion、ai-vtuber、airi、digital-life、grok-companion、live2d、neuro-sama、neurosama、openclaw、vrm、vtuber
+- **许可证**：MIT
+- **最近推送**：2026-08-04T19:35:18Z
+
+#### 热度与增长证据
+
+- GitHub Weekly Trending 第 11 名，页面公开 2,358 stars this week
+- 实际快照 1 日 Stars 增量 +133
+
+---
+
+<a id="project-detail-20"></a>
+### 20. [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre)
+
+[↖️ 返回表格中的 #20](#project-row-20)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 GIS 用户和数据科学家的轻量云原生地理空间平台，可在浏览器、桌面、移动端及 Jupyter 中本地分析数据。
+- **怎么做到的**：基于 Tauri v2、React、TypeScript、MapLibre GL JS、DuckDB WASM Spatial 和 deck.gl；同一工作区覆盖 Web、桌面与 Android，1,000 余个地理处理工具通过 WebAssembly 在本机执行。
+- **解决了什么问题**：免除 GIS 服务器和复杂本地工具链安装，让地理数据、处理过程及结果留在用户设备上，同时覆盖多终端工作流。
+- **核心能力**：二维、三维及行星底图可视化；1,000 余个矢量、栅格、遥感、水文、地形和 LiDAR 工具；空间 SQL 与云原生格式转换；Web、桌面、Android、Jupyter 和嵌入式使用
+- **适用场景**：适合 GIS 分析师、遥感和地形研究者、数据科学家，以及需要私有本地空间分析的教育和业务团队。
+- **关注事项**：可运行于 Web、Windows、macOS、Linux、Android 与 Jupyter；浏览器端工具以 WebAssembly 本地执行；采用 MIT 许可。
+
+#### 项目概况
+
+- **仓库**：[opengeos/GeoLibre](https://github.com/opengeos/GeoLibre)
+- **Stars**：5,387
+- **主要语言**：TypeScript
+- **Topics**：data-science、duckdb、geolibre、geospatial、gis、maplibre、maplibre-gl-js、tauri-app
+- **许可证**：MIT
+- **最近推送**：2026-08-04T23:53:33Z
+
+#### 热度与增长证据
+
+- GitHub Weekly Trending 第 10 名，页面公开 2,236 stars this week
+- 实际快照 1 日 Stars 增量 +163
+
+---
+
+<a id="project-detail-21"></a>
+### 21. [pascalorg/editor](https://github.com/pascalorg/editor)
+
+[↖️ 返回表格中的 #21](#project-row-21)
+
+#### 中文分析
+
+- **项目是做什么的**：面向建筑设计和开发者的可扩展 3D 建筑编辑器，用于创建、编辑与分享建筑项目。
+- **怎么做到的**：Turborepo 单仓拆分 core、viewer、editor 和 nodes；React Three Fiber 配合 WebGPU 渲染，Zustand 管理扁平节点场景，IndexedDB 持久化，Zundo 撤销重做，系统仅重算 dirty nodes。
+- **解决了什么问题**：统一建筑场景数据、参数化几何、交互编辑与查看能力，减少遍历场景图和无变化几何重复计算，并支持插件扩展。
+- **核心能力**：绘制墙体、楼板与区域并放置物件；生成门窗切口、屋顶和楼层几何；支持选择、层级显示及撤销重做；以统一插件清单扩展节点、渲染器和面板
+- **适用场景**：适合开发浏览器建筑编辑器、楼层平面与 BIM/CAD 类工具，或嵌入独立 3D 查看器。
+- **关注事项**：MIT 许可；开发栈含 Bun、Next.js 16、React 19 和 WebGPU，需从仓库根目录运行开发命令。
+
+#### 项目概况
+
+- **仓库**：[pascalorg/editor](https://github.com/pascalorg/editor)
+- **Stars**：21,052
+- **主要语言**：TypeScript
+- **Topics**：3d、architecture、bim、cad、editor、floorplan、mcp、nextjs、parametric-design、react-three-fiber、threejs、typescript
+- **许可证**：MIT
+- **最近推送**：2026-08-04T23:47:48Z
+
+#### 热度与增长证据
+
+- GitHub Weekly Trending 第 13 名，页面公开 2,696 stars this week
+- 实际快照 1 日 Stars 增量 +106
+
+---
+
+<a id="project-detail-22"></a>
+### 22. [mattpocock/skills](https://github.com/mattpocock/skills)
+
+[↖️ 返回表格中的 #22](#project-row-22)
+
+#### 中文分析
+
+- **项目是做什么的**：面向真实软件工程工作的轻量、可组合智能体技能集，适配 Claude Code、Codex 等模型。
+- **怎么做到的**：技能以可管理的只读包或可编辑文件安装；每个仓库运行 setup 后配置问题跟踪器、标签和文档目录，并通过共享语言、需求澄清、TDD 与调试循环约束开发。
+- **解决了什么问题**：缓解人与智能体需求错位、项目术语不一致、反馈循环不足和代码复杂度持续增长等常见问题。
+- **核心能力**：通过提问澄清需求并建立共享语言；执行红绿重构式 TDD；提供系统化调试流程；以小型可组合技能辅助设计和工程实践
+- **适用场景**：适合希望保留开发流程控制权，并按项目组合需求分析、测试、调试和设计技能的工程师。
+- **关注事项**：MIT 许可；整包订阅与可编辑安装二选一，否则会产生重复技能；原生 Codex 插件仍在规划中。
+
+#### 项目概况
+
+- **仓库**：[mattpocock/skills](https://github.com/mattpocock/skills)
+- **Stars**：203,285
+- **主要语言**：Shell
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-08-04T19:25:42Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +1,538
+
+---
+
+<a id="project-detail-23"></a>
+### 23. [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) 🟢
+
+[↖️ 返回表格中的 #23](#project-row-23)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 Claude Code、Codex、Cursor 等编码智能体的复合工程工作流与技能插件。
+- **怎么做到的**：以技能串联需求脑暴、实现计划、执行、简化、审查和经验沉淀；默认将计划与解决方案写入 docs 目录，专业审查与研究提示作为插件内本地资产分发。
+- **解决了什么问题**：减少工程知识反复发现、计划不足和只修单点问题造成的技术债，让每轮实现与审查结果成为后续工作的可复用上下文。
+- **核心能力**：交互澄清需求并形成统一计划；把需求计划扩展为可执行方案；执行、简化并审查实现；将经验沉淀到 docs/solutions 供后续任务复用
+- **适用场景**：适合希望在编码智能体中建立规划、实施、审查和知识复用闭环的软件团队与个人开发者。
+- **关注事项**：MIT 许可；各宿主安装方式不同，Codex 需添加自定义 marketplace、安装插件并重启，旧版安装还需迁移。
+
+#### 项目概况
+
+- **仓库**：[EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)
+- **Stars**：23,870
+- **主要语言**：TypeScript
+- **Topics**：compound、engineering
+- **许可证**：MIT
+- **最近推送**：2026-08-05T00:41:08Z
+
+#### 热度与增长证据
+
+- GitHub Daily Trending 第 18 名，页面公开 40 stars today
+
+---
+
+<a id="project-detail-24"></a>
+### 24. [yc-software/qm](https://github.com/yc-software/qm)
+
+[↖️ 返回表格中的 #24](#project-row-24)
+
+#### 中文分析
+
+- **项目是做什么的**：面向初创企业的多人智能体工作平台，让员工独立使用并在 Slack、网页和项目中协作。
+- **怎么做到的**：TypeScript 核心直接运行于 Node，Fastify 提供 HTTP API，Postgres 保存持久状态；每个作用域使用隔离的持久沙箱。Slack 基于 Bolt，Web UI 使用 Vite 与 Lit。
+- **解决了什么问题**：解决个人助手扩展到全公司后身份、记忆、权限和工作区相互干扰的问题，并降低对单一模型或 harness 的绑定。
+- **核心能力**：个人及共享作用域与隔离沙箱；Slack 和 Web 跨端协作；组织级模型、权限与安全策略管理；后台定时任务、共享技能和内部应用发布
+- **适用场景**：适合需要搜索内部资料、维护项目、处理邮箱、运行代码任务或构建内部应用的初创团队。
+- **关注事项**：MIT 许可；部署到组织自有云账号，需配置登录、连接器及可选 Slack；仓库不提供生产部署 CI。
+
+#### 项目概况
+
+- **仓库**：[yc-software/qm](https://github.com/yc-software/qm)
+- **Stars**：11,152
+- **主要语言**：TypeScript
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-08-04T21:34:35Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +1,205
+
+---
+
+<a id="project-detail-25"></a>
+### 25. [denoland/deno](https://github.com/denoland/deno) 🟢
+
+[↖️ 返回表格中的 #25](#project-row-25)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 Web 与服务端开发者的现代 JavaScript、TypeScript 和 WebAssembly 运行时。
+- **怎么做到的**：核心以 Rust 构建，并基于 V8 与 Web 标准能力运行 JavaScript、TypeScript 和 WebAssembly；可通过多种系统安装方式获取，也支持源码构建。
+- **解决了什么问题**：为 JavaScript 与 TypeScript 应用提供强调安全默认值和开发体验的统一运行环境，可直接用于构建 Web 服务器等应用。
+- **核心能力**：运行 JavaScript、TypeScript 与 WebAssembly；采用安全默认设置；构建和运行 Web 服务器；提供官方文档、常用工具与现代包注册表生态
+- **适用场景**：适合开发 Web 服务、脚本及其他需要现代 TypeScript 运行环境的应用。
+- **关注事项**：MIT 许可；支持 macOS、Linux 与 Windows 的多种安装方式，源码构建要求应核对官方文档。
+
+#### 项目概况
+
+- **仓库**：[denoland/deno](https://github.com/denoland/deno)
+- **Stars**：108,061
+- **主要语言**：Rust
+- **Topics**：deno、javascript、rust、typescript
+- **许可证**：MIT
+- **最近推送**：2026-08-04T23:44:20Z
+
+#### 热度与增长证据
+
+- GitHub Daily Trending 第 11 名，页面公开 31 stars today
+
+---
+
+<a id="project-detail-26"></a>
+### 26. [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) 🟢
+
+[↖️ 返回表格中的 #26](#project-row-26)
+
+#### 中文分析
+
+- **项目是做什么的**：面向前端开发者的实用类优先 CSS 框架，用于快速构建定制化用户界面。
+- **怎么做到的**：扫描 HTML、组件和模板中的 utility class 名称，按需生成对应 CSS；可通过 CLI、PostCSS 或 Vite 集成，并以响应式、状态和主题变体组合界面规则。
+- **解决了什么问题**：减少为每个界面元素单独命名和编写 CSS 的工作，使开发者能快速组合样式并构建自定义 UI。
+- **核心能力**：以实用类组合界面样式；支持快速定制用户界面；支持响应式样式工作流
+- **适用场景**：适合需要快速实现定制 Web 界面、组件和响应式布局的前端开发者。
+- **关注事项**：采用 MIT 许可；当前 GitHub Release 为 v4.3.3；项目通过 npm 分发，现有项目跨主版本升级需按官方迁移说明调整构建集成。
+
+#### 项目概况
+
+- **仓库**：[tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)
+- **Stars**：96,475
+- **主要语言**：TypeScript
+- **Topics**：css、css-framework、functional-css、postcss、responsive、tailwindcss、utility-classes
+- **许可证**：MIT
+- **最近推送**：2026-08-04T22:36:27Z
+
+#### 热度与增长证据
+
+- GitHub Daily Trending 第 15 名，页面公开 52 stars today
+
+---
+
+<a id="project-detail-27"></a>
+### 27. [trycompai/crm](https://github.com/trycompai/crm)
+
+[↖️ 返回表格中的 #27](#project-row-27)
+
+#### 中文分析
+
+- **项目是做什么的**：面向内部团队的开源、单租户、智能体优先 CRM，以持续研究智能体维护客户记录。
+- **怎么做到的**：NestJS API 仅把事件写入任务队列，独立持久化智能体按租约领取任务、调用工具并依据证据账本写入事实或生成建议；队列用 FOR UPDATE SKIP LOCKED，沙箱默认无网络和数据库凭证。
+- **解决了什么问题**：替代人工查找客户事实并录入 CRM 的流程，让后台研究在关闭浏览器后继续，同时降低模型猜测身份和错误覆盖客户资料的风险。
+- **核心能力**：自动研究联系人和公司并安排复查；从邮件线程、会议与签名提取证据；按证据强度写入事实或提交人工裁决；展示智能体步骤、弃用线索和待回答问题
+- **适用场景**：适合希望自托管、让智能体持续维护联系人、公司和商机资料的内部销售团队。
+- **关注事项**：MIT 许可；单租户且所有获准用户可见全部数据，Google 登录仅靠环境变量白名单；生产部署与密钥要求需详查文档。
+
+#### 项目概况
+
+- **仓库**：[trycompai/crm](https://github.com/trycompai/crm)
+- **Stars**：4,681
+- **主要语言**：TypeScript
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-08-04T21:44:41Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +1,281
 
 ---
 
 <a id="project-detail-28"></a>
-### 28. [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) 🟢
+### 28. [uber/ADR](https://github.com/uber/ADR) 🟢
 
 [↖️ 返回表格中的 #28](#project-row-28)
 
 #### 中文分析
 
-- **项目是做什么的**：面向三维生成研究与内容生产的 40 亿参数图生 3D 模型，用于生成高保真、完整材质的复杂三维资产。
-- **怎么做到的**：以 O-Voxel 稀疏体素表示开放面、非流形和内部结构；Sparse 3D VAE 进行 16 倍空间下采样，并以标准 DiT 生成形状和材质；配套 Triton 稀疏卷积及 CUDA 网格后处理组件。
-- **解决了什么问题**：降低复杂拓扑和完整 PBR 材质的图生 3D 难度，避免有损等值面转换，以及依赖渲染或优化的数据预处理流程。
-- **核心能力**：从图像生成最高示例达 1536³ 的纹理化资产；处理开放面、非流形及封闭内部结构；生成基础色、粗糙度、金属度和透明度；支持分布式训练与高分辨率微调
-- **适用场景**：适合三维生成研究者、游戏与影视资产团队，以及需要复杂拓扑和 PBR 材质重建的工作流。
-- **关注事项**：40 亿参数模型对 GPU 资源要求高，性能数据基于 NVIDIA H100；训练示例使用 Objaverse-XL；代码和模型为 MIT，部分依赖另有许可。
+- **项目是做什么的**：面向企业安全团队的 AI 智能体检测与响应系统，覆盖可观测性、安全评测和威胁检测。
+- **怎么做到的**：Sensor 跨多种编码工具采集并标准化意图、工具调用和执行轨迹；ADR Bench 提供 303 项任务和 133 个 MCP 服务器；Detector 以高召回分流结合深度智能体推理分析可疑会话。
+- **解决了什么问题**：帮助企业看清智能体行为、在真实企业场景验证防御并发现提示注入等高风险活动，降低员工与客户侧智能体的安全盲区。
+- **核心能力**：采集并统一多平台智能体遥测；用覆盖 17 类攻击技术的基准评测防御；以双层检测架构识别风险会话；复现实验检测结果和论文图表
+- **适用场景**：适合部署 Cursor、Claude Code、Codex、内部自动化或客服智能体的企业安全与红队团队。
+- **关注事项**：Apache-2.0 许可，部分 vendored 代码为 MIT；开源版不含预防组件和离线 ADR Explorer，基准含合成凭据与攻击场景。
 
 #### 项目概况
 
-- **仓库**：[microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2)
-- **Stars**：10,322
+- **仓库**：[uber/ADR](https://github.com/uber/ADR)
+- **Stars**：680
 - **主要语言**：Python
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-07-10T12:34:32Z
+- **Topics**：agent-security、ai-agents、ai-security、benchmark、claude、claude-code、codex、cursor、llm-security、mcp、model-context-protocol、prompt-injection、threat-detection
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-03T18:11:16Z
 
 #### 热度与增长证据
 
-- GitHub Weekly Trending 第 15 名，页面公开 1,250 stars this week
+- GitHub Daily Trending 第 4 名，页面公开 148 stars today
 
 ---
 
 <a id="project-detail-29"></a>
-### 29. [andrewyng/aisuite](https://github.com/andrewyng/aisuite) 🟢
+### 29. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
 [↖️ 返回表格中的 #29](#project-row-29)
 
 #### 中文分析
 
-- **项目是做什么的**：面向 Python 开发者的轻量 LLM 接入与智能体库，以统一接口连接多家生成式 AI 服务和本地模型。
-- **怎么做到的**：以 OpenAI 风格 Chat Completions 标准化请求、响应和流式分块，通过模型名前缀路由服务商；Agents API 将 Python 函数转为工具并执行多轮循环，支持 MCP、策略、状态存储、产物和追踪。
-- **解决了什么问题**：减少切换模型服务商时重写 SDK 适配代码的成本，并简化工具调用、多轮智能体执行、权限控制和运行恢复。
-- **核心能力**：统一调用 OpenAI、Anthropic、Google、Ollama 等服务；同步、异步流式响应与工具调用；智能体工具包、审批及允许/拒绝策略；MCP、状态持久化、产物和链路追踪
-- **适用场景**：适合构建需切换模型提供商的 Python 应用、带工具的智能体，以及需要本地 Ollama 的工作流。
-- **关注事项**：需安装目标服务商 SDK 并配置相应 API Key；本地模型可使用 Ollama；Postgres 状态存储等能力有额外依赖；MIT 许可。
+- **项目是做什么的**：面向编码智能体的 YAGNI 技能，促使其像资深工程师一样选择满足需求的最小实现。
+- **怎么做到的**：智能体理解问题并追踪实际代码流后，沿方案阶梯选择首个可行解；通过 rules、skills 和可选生命周期 hooks 持续激活，同时保留安全、验证、数据保护和无障碍要求。
+- **解决了什么问题**：抑制智能体过度设计、无必要依赖和代码膨胀，减少实现行数、成本与耗时，同时避免以代码高尔夫牺牲安全性。
+- **核心能力**：在编码前选择最小可行方案；审查过度设计与无效复杂度；执行代码、债务和收益检查；保留安全、验证及无障碍防护
+- **适用场景**：适合经常遇到智能体为简单需求引入组件、依赖或复杂抽象的 Claude Code、Codex 等用户。
+- **关注事项**：MIT 许可；Claude Code 与 Codex 的自动激活 hooks 需要 Node.js 在非交互式 PATH 中；不同平台安装方式不同。
 
 #### 项目概况
 
-- **仓库**：[andrewyng/aisuite](https://github.com/andrewyng/aisuite)
-- **Stars**：15,970
-- **主要语言**：Python
-- **Topics**：未标注
+- **仓库**：[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+- **Stars**：95,873
+- **主要语言**：JavaScript
+- **Topics**：agent-skills、ai-agents、claude、claude-code、claude-code-plugin、cursor-rules、developer-tools、llm、prompt-engineering、yagni
 - **许可证**：MIT
-- **最近推送**：2026-07-25T19:14:07Z
+- **最近推送**：2026-07-15T21:32:15Z
 
 #### 热度与增长证据
 
-- GitHub Weekly Trending 第 11 名，页面公开 444 stars this week
+- 实际快照 1 日 Stars 增量 +784
 
 ---
 
 <a id="project-detail-30"></a>
-### 30. [openclaw/openclaw](https://github.com/openclaw/openclaw) 🟢
+### 30. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
 
 [↖️ 返回表格中的 #30](#project-row-30)
 
 #### 中文分析
 
-- **项目是做什么的**：面向单一使用者的跨平台个人 AI 助手，通过本地 Gateway 连接模型、工具、聊天渠道和设备伴侣应用。
-- **怎么做到的**：Gateway 作为会话、工具、事件及渠道连接的本地控制平面，Control UI、CLI 和伴侣应用均连接它；插件扩展能力，并可接入托管或本地模型及 WhatsApp、Telegram、Slack 等渠道。
-- **解决了什么问题**：把分散在不同聊天平台、模型和设备上的个人助手能力汇聚到自有设备，减少在多个应用间切换和重复配置的流程。
-- **核心能力**：连接托管及本地模型、工具和技能；接入多种即时通讯渠道；通过伴侣应用提供语音、Canvas、相机、屏幕和本地操作；统一管理会话、事件及设备节点
-- **适用场景**：适合希望在个人设备和常用聊天渠道中部署单用户助手，并通过插件扩展自动化能力的用户。
-- **关注事项**：安装支持 macOS、Linux、Windows，手动安装要求指定版本 Node.js；主会话工具默认在宿主机运行，远程暴露前应配置沙箱与配对；许可证需核对仓库。
+- **项目是做什么的**：面向开发者和编码智能体的本地优先知识图谱工具，将代码及相关资料转为可查询关系网络。
+- **怎么做到的**：代码通过 tree-sitter AST 在本地确定性解析，跨 40 种语言解析调用、导入和继承；使用 Leiden 划分社区。文档和媒体的语义处理仅在配置模型或 API Key 后调用后端。
+- **解决了什么问题**：替代仅靠 grep 或向量检索理解大型项目的流程，让用户追踪跨文件关系、关键概念、设计理由及来源依据。
+- **核心能力**：把代码、文档、SQL、配置和媒体映射为图；自然语言查询、路径追踪与概念解释；标注 EXTRACTED 和 INFERRED 边；识别核心节点、社区和跨文件关系
+- **适用场景**：适合需要理解陌生或大型代码库、追踪架构关系，并让 Claude Code、Codex 等查询项目知识的开发者。
+- **关注事项**：Apache-2.0 许可；需 Python 3.10+，推荐 uv 或 pipx；PyPI 包名为 graphifyy；代码本地处理，文档及媒体语义处理可能调用外部模型。
 
 #### 项目概况
 
-- **仓库**：[openclaw/openclaw](https://github.com/openclaw/openclaw)
-- **Stars**：385,050
-- **主要语言**：TypeScript
-- **Topics**：ai、assistant、crustacean、molty、openclaw、own-your-data、personal
-- **许可证**：NOASSERTION
-- **最近推送**：2026-08-04T03:14:30Z
+- **仓库**：[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
+- **Stars**：102,510
+- **主要语言**：Python
+- **Topics**：ai-agents、antigravity、ast、claude-code、code-analysis、code-search、codex、cursor、developer-tools、gemini、graphrag、knowledge-graph、leiden、llm、mcp、openclaw、rag、skills、tree-sitter
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-05T00:42:01Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 1,521.9 Stars/天，候选中第 4 名
+- 实际快照 1 日 Stars 增量 +599
 
 ---
 
 <a id="project-detail-31"></a>
-### 31. [affaan-m/ECC](https://github.com/affaan-m/ECC) 🟢
+### 31. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 [↖️ 返回表格中的 #31](#project-row-31)
 
@@ -1001,341 +1022,51 @@
 #### 项目概况
 
 - **仓库**：[affaan-m/ECC](https://github.com/affaan-m/ECC)
-- **Stars**：237,364
+- **Stars**：237,705
 - **主要语言**：JavaScript
 - **Topics**：ai-agents、anthropic、claude、claude-code、developer-tools、llm、mcp、productivity
 - **许可证**：MIT
-- **最近推送**：2026-08-03T04:55:19Z
+- **最近推送**：2026-08-04T21:14:37Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 1,198.8 Stars/天，候选中第 6 名
+- 实际快照 1 日 Stars 增量 +341
 
 ---
 
 <a id="project-detail-32"></a>
-### 32. [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) 🟢
+### 32. [angular/angular](https://github.com/angular/angular) 🟢
 
 [↖️ 返回表格中的 #32](#project-row-32)
 
 #### 中文分析
 
-- **项目是做什么的**：面向个人或团队的可自托管 AI 工作空间，整合沟通、研究和生产力工具。
-- **怎么做到的**：以 Docker Compose 启动并监听 localhost:7000；连接本地或 API 模型、MCP 和工具，集成 IMAP/SMTP 邮箱与 CalDAV，并提供文件、Shell、技能和记忆能力。
-- **解决了什么问题**：把聊天、智能体、研究、文档、邮件、笔记、任务和日历集中到自有环境，减少多工具切换并保留数据控制权。
-- **核心能力**：聊天、智能体及本地模型工作流；多步骤深度研究与报告生成；文档编辑和模型盲测对比；邮件、笔记、任务、日历与定时智能体
-- **适用场景**：适合希望在自有设备或服务器上统一管理 AI 助手、研究、写作和个人事务的用户。
-- **关注事项**：AGPL-3.0 或更高版本；需按部署文档配置容器、模型和外部服务；应保持认证开启，勿公开原始模型或服务端口。
+- **项目是做什么的**：面向 Web 开发者的现代跨平台应用开发平台，用于构建移动端与桌面端 Web 应用。
+- **怎么做到的**：以 TypeScript/JavaScript 为核心，提供组件与模板、表单、路由懒加载、动画、SSR、Schematics 和 Angular Elements，并通过 Angular CLI 创建、构建和维护项目。
+- **解决了什么问题**：统一复杂 Web 应用的开发范式与工具链，减少组件组织、服务端渲染、路由拆分及跨平台交付的工程成本。
+- **核心能力**：组件与模板驱动开发；表单、路由懒加载与动画；服务端渲染；CLI、Schematics 与 Angular Material 生态
+- **适用场景**：适合前端团队开发可扩展的移动端、桌面端 Web 应用及 PWA，并通过官方工具链持续升级维护。
+- **关注事项**：本地开发需 Node.js、npm 与 Angular CLI；采用 MIT 许可证；版本升级方式应核对官方文档。
 
 #### 项目概况
 
-- **仓库**：[odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus)
-- **Stars**：84,648
-- **主要语言**：Python
-- **Topics**：未标注
-- **许可证**：AGPL-3.0
-- **最近推送**：2026-08-03T18:44:31Z
+- **仓库**：[angular/angular](https://github.com/angular/angular)
+- **Stars**：100,827
+- **主要语言**：TypeScript
+- **Topics**：angular、javascript、pwa、typescript、web、web-framework、web-performance
+- **许可证**：MIT
+- **最近推送**：2026-08-04T18:51:28Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 1,302.3 Stars/天，候选中第 5 名
+- GitHub Daily Trending 第 14 名，页面公开 13 stars today
 
 ---
 
 <a id="project-detail-33"></a>
-### 33. [yc-software/qm](https://github.com/yc-software/qm) 🟢
+### 33. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
 [↖️ 返回表格中的 #33](#project-row-33)
-
-#### 中文分析
-
-- **项目是做什么的**：面向初创企业的多人智能体工作平台，让员工独立使用并在 Slack、网页和项目中协作。
-- **怎么做到的**：TypeScript 核心直接运行于 Node，Fastify 提供 HTTP API，Postgres 保存持久状态；每个作用域使用隔离的持久沙箱。Slack 基于 Bolt，Web UI 使用 Vite 与 Lit。
-- **解决了什么问题**：解决个人助手扩展到全公司后身份、记忆、权限和工作区相互干扰的问题，并降低对单一模型或 harness 的绑定。
-- **核心能力**：个人及共享作用域与隔离沙箱；Slack 和 Web 跨端协作；组织级模型、权限与安全策略管理；后台定时任务、共享技能和内部应用发布
-- **适用场景**：适合需要搜索内部资料、维护项目、处理邮箱、运行代码任务或构建内部应用的初创团队。
-- **关注事项**：MIT 许可；部署到组织自有云账号，需配置登录、连接器及可选 Slack；仓库不提供生产部署 CI。
-
-#### 项目概况
-
-- **仓库**：[yc-software/qm](https://github.com/yc-software/qm)
-- **Stars**：9,947
-- **主要语言**：TypeScript
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-08-04T00:34:16Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 1,657.8 Stars/天，候选中第 2 名
-
----
-
-<a id="project-detail-34"></a>
-### 34. [mattpocock/skills](https://github.com/mattpocock/skills) 🟢
-
-[↖️ 返回表格中的 #34](#project-row-34)
-
-#### 中文分析
-
-- **项目是做什么的**：面向真实软件工程工作的轻量、可组合智能体技能集，适配 Claude Code、Codex 等模型。
-- **怎么做到的**：技能以可管理的只读包或可编辑文件安装；每个仓库运行 setup 后配置问题跟踪器、标签和文档目录，并通过共享语言、需求澄清、TDD 与调试循环约束开发。
-- **解决了什么问题**：缓解人与智能体需求错位、项目术语不一致、反馈循环不足和代码复杂度持续增长等常见问题。
-- **核心能力**：通过提问澄清需求并建立共享语言；执行红绿重构式 TDD；提供系统化调试流程；以小型可组合技能辅助设计和工程实践
-- **适用场景**：适合希望保留开发流程控制权，并按项目组合需求分析、测试、调试和设计技能的工程师。
-- **关注事项**：MIT 许可；整包订阅与可编辑安装二选一，否则会产生重复技能；原生 Codex 插件仍在规划中。
-
-#### 项目概况
-
-- **仓库**：[mattpocock/skills](https://github.com/mattpocock/skills)
-- **Stars**：201,747
-- **主要语言**：Shell
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-08-03T16:37:44Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 1,108.5 Stars/天，候选中第 8 名
-
----
-
-<a id="project-detail-35"></a>
-### 35. [obra/superpowers](https://github.com/obra/superpowers) 🟢
-
-[↖️ 返回表格中的 #35](#project-row-35)
-
-#### 中文分析
-
-- **项目是做什么的**：面向编码智能体的完整软件开发方法论与可组合技能框架。
-- **怎么做到的**：自动触发需求探索、设计确认、实施计划、Git worktree、红绿重构 TDD、子智能体执行、双阶段审查和分支收尾，并针对不同 agent harness 分别安装。
-- **解决了什么问题**：避免智能体未经澄清直接编码、偏离已确认设计或缺少测试与审查，使较长时间的自动开发仍能遵循计划。
-- **核心能力**：苏格拉底式需求与设计澄清；生成细粒度实施计划；以 TDD 驱动实现和验证；子智能体分工、代码审查与分支收尾
-- **适用场景**：适合希望用固定工程流程驱动编码智能体完成新功能、调试、评审和分支交付的团队。
-- **关注事项**：MIT 许可；不同 harness 需分别安装；部分工作流依赖子智能体、任务列表或 Git worktree 支持。
-
-#### 项目概况
-
-- **仓库**：[obra/superpowers](https://github.com/obra/superpowers)
-- **Stars**：265,793
-- **主要语言**：Shell
-- **Topics**：ai、brainstorming、coding、obra、sdlc、skills、subagent-driven-development、superpowers
-- **许可证**：MIT
-- **最近推送**：2026-08-03T16:03:46Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 888.9 Stars/天，候选中第 10 名
-
----
-
-<a id="project-detail-36"></a>
-### 36. [xai-org/grok-build](https://github.com/xai-org/grok-build) 🟢
-
-[↖️ 返回表格中的 #36](#project-row-36)
-
-#### 中文分析
-
-- **项目是做什么的**：SpaceXAI 面向代码库操作的终端 AI 编码智能体、全屏 TUI 与可嵌入运行时。
-- **怎么做到的**：以 Rust 多 crate 架构实现 TUI、agent runtime、工具、工作区、沙箱和配置；支持交互、无头脚本/CI及 ACP 编辑器嵌入，并提供 macOS、Linux、Windows 预编译包。
-- **解决了什么问题**：在终端中统一完成代码理解、文件编辑、命令执行、网页搜索和长任务管理，并支持自动化及编辑器集成。
-- **核心能力**：全屏鼠标交互式 TUI；理解代码库并编辑文件、运行命令；网页搜索与长任务管理；无头模式和 ACP 嵌入
-- **适用场景**：适合希望在终端、CI 脚本或支持 ACP 的编辑器中使用 AI 编码代理的开发者。
-- **关注事项**：Apache-2.0 许可，第三方代码沿用原许可；源码构建需固定 Rust 工具链和 DotSlash；首次启动需浏览器认证，外部贡献不接受。
-
-#### 项目概况
-
-- **仓库**：[xai-org/grok-build](https://github.com/xai-org/grok-build)
-- **Stars**：24,045
-- **主要语言**：Rust
-- **Topics**：未标注
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-03T17:33:39Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 1,145.0 Stars/天，候选中第 7 名
-
----
-
-<a id="project-detail-37"></a>
-### 37. [nexu-io/open-design](https://github.com/nexu-io/open-design) 🟢
-
-[↖️ 返回表格中的 #37](#project-row-37)
-
-#### 中文分析
-
-- **项目是做什么的**：面向设计师和开发团队的本地优先开源桌面设计应用，以编码智能体作为设计引擎。
-- **怎么做到的**：以 skills、CLI 和 MCP Server 连接 25 种本地 CLI 或 OpenAI 兼容端点；读取 DESIGN.md 约束输出，在沙箱 iframe 中预览，并导出 HTML、PDF、PPTX、MP4。
-- **解决了什么问题**：将设计简报到原型、演示和媒体交付转为可复用的智能体工作流，减少封闭画布工具依赖并产出真实文件。
-- **核心能力**：生成网页、桌面和移动端原型；制作仪表盘、演示文稿、图像与视频；以 DESIGN.md 统一品牌规范；自动化、插件及 MCP 集成
-- **适用场景**：适合需要用现有编码智能体制作品牌化原型、落地页、看板、幻灯片和动态视觉的团队。
-- **关注事项**：Apache-2.0 许可；桌面端支持 macOS 和 Windows；需使用受支持的本地 CLI，或自行提供兼容模型端点及 API Key。
-
-#### 项目概况
-
-- **仓库**：[nexu-io/open-design](https://github.com/nexu-io/open-design)
-- **Stars**：83,441
-- **主要语言**：TypeScript
-- **Topics**：agent-skills、ai-agents、ai-design、byok、claude-code-for-design、claude-design、codex-design、coding-agents、cursor-design、design-systems、design-tools、desktop-app、figma-alternative、generative-ai、hermes-agent、local-first、no-code、prototyping、ui-generator、vibe-coding
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-04T02:51:35Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 851.4 Stars/天，候选中第 12 名
-
----
-
-<a id="project-detail-38"></a>
-### 38. [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) 🟢
-
-[↖️ 返回表格中的 #38](#project-row-38)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 Claude Code、Codex 等智能体的回答压缩技能，以简短表达降低输出 Token。
-- **怎么做到的**：通过插件、扩展、规则文件或 skills 安装到 30 多种 agent；按 lite、full、ultra、wenyan 等级压缩叙述，同时保持代码、命令、路径和错误文本不变。
-- **解决了什么问题**：减少智能体回复中的填充性文字，提高阅读速度，并在以自然语言为主的会话中降低输出 Token 消耗。
-- **核心能力**：按等级压缩多语言回复；生成精简提交信息和评审意见；统计会话 Token 与成本；压缩记忆文件及 MCP 工具描述
-- **适用场景**：适合认为编码智能体叙述冗长，并希望缩短回复、提交信息、评审或记忆文件的开发者。
-- **关注事项**：MIT 许可；安装器需 Node 18+；只压缩输出，不减少输入或推理 Token，技能每轮还会增加输入，简短任务可能得不偿失。
-
-#### 项目概况
-
-- **仓库**：[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
-- **Stars**：95,562
-- **主要语言**：JavaScript
-- **Topics**：ai、anthropic、caveman、claude、claude-code、llm、meme、prompt-engineering、skill、tokens
-- **许可证**：MIT
-- **最近推送**：2026-08-03T13:34:52Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 783.3 Stars/天，候选中第 16 名
-
----
-
-<a id="project-detail-39"></a>
-### 39. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) 🟢
-
-[↖️ 返回表格中的 #39](#project-row-39)
-
-#### 中文分析
-
-- **项目是做什么的**：面向编码智能体的 YAGNI 技能，促使其像资深工程师一样选择满足需求的最小实现。
-- **怎么做到的**：智能体理解问题并追踪实际代码流后，沿方案阶梯选择首个可行解；通过 rules、skills 和可选生命周期 hooks 持续激活，同时保留安全、验证、数据保护和无障碍要求。
-- **解决了什么问题**：抑制智能体过度设计、无必要依赖和代码膨胀，减少实现行数、成本与耗时，同时避免以代码高尔夫牺牲安全性。
-- **核心能力**：在编码前选择最小可行方案；审查过度设计与无效复杂度；执行代码、债务和收益检查；保留安全、验证及无障碍防护
-- **适用场景**：适合经常遇到智能体为简单需求引入组件、依赖或复杂抽象的 Claude Code、Codex 等用户。
-- **关注事项**：MIT 许可；Claude Code 与 Codex 的自动激活 hooks 需要 Node.js 在非交互式 PATH 中；不同平台安装方式不同。
-
-#### 项目概况
-
-- **仓库**：[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
-- **Stars**：95,089
-- **主要语言**：JavaScript
-- **Topics**：agent-skills、ai-agents、claude、claude-code、claude-code-plugin、cursor-rules、developer-tools、llm、prompt-engineering、yagni
-- **许可证**：MIT
-- **最近推送**：2026-07-15T21:32:15Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 1,794.1 Stars/天，候选中第 1 名
-
----
-
-<a id="project-detail-40"></a>
-### 40. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) 🟢
-
-[↖️ 返回表格中的 #40](#project-row-40)
-
-#### 中文分析
-
-- **项目是做什么的**：面向开发者和编码智能体的本地优先知识图谱工具，将代码及相关资料转为可查询关系网络。
-- **怎么做到的**：代码通过 tree-sitter AST 在本地确定性解析，跨 40 种语言解析调用、导入和继承；使用 Leiden 划分社区。文档和媒体的语义处理仅在配置模型或 API Key 后调用后端。
-- **解决了什么问题**：替代仅靠 grep 或向量检索理解大型项目的流程，让用户追踪跨文件关系、关键概念、设计理由及来源依据。
-- **核心能力**：把代码、文档、SQL、配置和媒体映射为图；自然语言查询、路径追踪与概念解释；标注 EXTRACTED 和 INFERRED 边；识别核心节点、社区和跨文件关系
-- **适用场景**：适合需要理解陌生或大型代码库、追踪架构关系，并让 Claude Code、Codex 等查询项目知识的开发者。
-- **关注事项**：Apache-2.0 许可；需 Python 3.10+，推荐 uv 或 pipx；PyPI 包名为 graphifyy；代码本地处理，文档及媒体语义处理可能调用外部模型。
-
-#### 项目概况
-
-- **仓库**：[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
-- **Stars**：101,911
-- **主要语言**：Python
-- **Topics**：ai-agents、antigravity、ast、claude-code、code-analysis、code-search、codex、cursor、developer-tools、gemini、graphrag、knowledge-graph、leiden、llm、mcp、openclaw、rag、skills、tree-sitter
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-01T14:44:12Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 828.5 Stars/天，候选中第 15 名
-
----
-
-<a id="project-detail-41"></a>
-### 41. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) 🟢
-
-[↖️ 返回表格中的 #41](#project-row-41)
-
-#### 中文分析
-
-- **项目是做什么的**：面向开发者、设计师和 AI 编码用户的品牌 DESIGN.md 设计系统分析合集。
-- **怎么做到的**：将真实网站的视觉模式、设计令牌和规则整理为纯 Markdown 的 DESIGN.md；放入项目根目录后，由 AI 编码智能体或 Google Stitch 直接读取，无需 Figma 导出、JSON Schema 或专用工具。
-- **解决了什么问题**：减少 AI 生成界面时从零定义视觉规范的工作，缓解输出表面化、风格漂移和跨页面不一致问题。
-- **核心能力**：提供多个品牌的现成 DESIGN.md；描述视觉模式、令牌与设计规则；供 AI 智能体生成匹配设计语言的界面；接受特定网站分析请求
-- **适用场景**：适合开发者、设计师和 vibe coding 用户快速搭建品牌化落地页、网站及 Web 应用界面。
-- **关注事项**：MIT 许可证；内容来自真实网站分析，具体文件覆盖范围与使用边界应核对项目文档。
-
-#### 项目概况
-
-- **仓库**：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
-- **Stars**：106,334
-- **主要语言**：未知
-- **Topics**：awesome-list、design-md、design-system、design-tokens、figma、google-stitch、landing-page、vibe-coding、vibe-design、vibecoding
-- **许可证**：MIT
-- **最近推送**：2026-07-31T12:32:42Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 843.9 Stars/天，候选中第 14 名
-
----
-
-<a id="project-detail-42"></a>
-### 42. [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) 🟢
-
-[↖️ 返回表格中的 #42](#project-row-42)
-
-#### 中文分析
-
-- **项目是做什么的**：以 Rust 实现的 claw CLI 智能体 harness，同时被定位为由智能体维护的实验性“博物馆展品”。
-- **怎么做到的**：主运行面是 rust/ 下的 Rust workspace 和 claw CLI；配套 Python 参考与审计工具。维护 harness 负责规划、执行、验证和标记，支持构建、认证、会话、模型提供方及 parity 工作流。
-- **解决了什么问题**：提供可审计的 CLI 智能体运行框架与 Rust 移植参考，并展示仓库由智能体自主维护的工作方式。
-- **核心能力**：运行 claw CLI 智能体工作流；执行 doctor 健康检查；管理认证、会话和模型提供方；通过 parity 文档跟踪 Rust 移植状态
-- **适用场景**：适合研究智能体 harness、Rust CLI 移植和自动维护流程；正式执行工作时 README 建议优先使用上游实现。
-- **关注事项**：MIT 许可证；仅支持源码构建且需 Rust；运行模型需 API Key；尚未提供真正的 ACP/Zed daemon；非严肃生产项目。
-
-#### 项目概况
-
-- **仓库**：[ultraworkers/claw-code](https://github.com/ultraworkers/claw-code)
-- **Stars**：194,964
-- **主要语言**：Rust
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-06-26T16:17:10Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 1,547.3 Stars/天，候选中第 3 名
-
----
-
-<a id="project-detail-43"></a>
-### 43. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) 🟢
-
-[↖️ 返回表格中的 #43](#project-row-43)
 
 #### 中文分析
 
@@ -1349,225 +1080,225 @@
 #### 项目概况
 
 - **仓库**：[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-- **Stars**：224,969
+- **Stars**：225,505
 - **主要语言**：Python
 - **Topics**：ai、ai-agent、ai-agents、anthropic、chatgpt、claude、claude-code、clawdbot、codex、hermes、hermes-agent、llm、moltbot、nous-research、openai、openclaw
 - **许可证**：MIT
-- **最近推送**：2026-08-04T00:19:52Z
+- **最近推送**：2026-08-05T00:33:39Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 595.2 Stars/天，候选中第 20 名
+- 实际快照 1 日 Stars 增量 +536
 
 ---
 
-<a id="project-detail-44"></a>
-### 44. [trycompai/crm](https://github.com/trycompai/crm) 🟢
+<a id="project-detail-34"></a>
+### 34. [cypress-io/cypress](https://github.com/cypress-io/cypress) 🟢
 
-[↖️ 返回表格中的 #44](#project-row-44)
+[↖️ 返回表格中的 #34](#project-row-34)
 
 #### 中文分析
 
-- **项目是做什么的**：面向内部单租户团队的开源智能体优先 CRM，以持续研究智能体为核心、数据库为其记录载体。
-- **怎么做到的**：采用 monorepo、NestJS 事件 API 和数据库任务队列；智能体按租约领取任务并在 durable session 中执行。通过证据账本区分强事实与待确认建议，沙箱默认禁止网络和数据库访问。
-- **解决了什么问题**：替代人工查找客户事实、录入联系人和安排复查的流程，避免给传统 CRM 外挂聊天框，并降低模型猜错客户信息的风险。
-- **核心能力**：持续研究联系人与公司；基于证据写入事实或提出建议；自动安排复查并展示原因；持久化会话、任务租约与 Agent 操作轨迹
-- **适用场景**：适合希望自托管、由智能体持续补全销售资料并保留人工裁决环节的内部团队。
-- **关注事项**：MIT 许可证；单租户且所有获准用户可见全部数据；Google 登录与环境变量白名单；外部数据源可选。
+- **项目是做什么的**：面向前端开发者与测试团队的浏览器应用测试框架，强调快速、易用和可靠。
+- **怎么做到的**：使用 TypeScript 开发，可安装于 macOS、Linux 和 Windows；围绕端到端测试、组件测试、Testing Library 与 Cypress Cloud 等能力构建测试工作流。
+- **解决了什么问题**：降低浏览器应用测试的搭建和维护门槛，统一端到端与组件测试流程，并提升测试结果的可见性。
+- **核心能力**：浏览器端到端测试；组件测试；多前端框架 Testing Library 集成；测试状态与数量徽章
+- **适用场景**：适合 Web 开发和质量团队在本地或持续集成流程中验证浏览器应用、组件及用户操作链路。
+- **关注事项**：支持 macOS、Linux 与 Windows，可作为 npm 开发依赖安装；本地测试框架采用 MIT 许可，Cypress Cloud 属于独立云端服务。
 
 #### 项目概况
 
-- **仓库**：[trycompai/crm](https://github.com/trycompai/crm)
-- **Stars**：3,400
+- **仓库**：[cypress-io/cypress](https://github.com/cypress-io/cypress)
+- **Stars**：50,789
 - **主要语言**：TypeScript
-- **Topics**：未标注
+- **Topics**：angular-testing-library、component-testing、cypress、cypress-cloud、cypress-schematic、end-to-end-testing、react-testing-library、svelte-testing-library、test-replay、testing-framework、testing-library、testing-tool、vue-testing-library
 - **许可证**：MIT
-- **最近推送**：2026-08-03T22:58:57Z
+- **最近推送**：2026-08-04T23:10:09Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 850.0 Stars/天，候选中第 13 名
+- GitHub Daily Trending 第 7 名，页面公开 11 stars today
 
 ---
 
-<a id="project-detail-45"></a>
-### 45. [JustVugg/colibri](https://github.com/JustVugg/colibri) 🟢
+<a id="project-detail-35"></a>
+### 35. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 
-[↖️ 返回表格中的 #45](#project-row-45)
+[↖️ 返回表格中的 #35](#project-row-35)
 
 #### 中文分析
 
-- **项目是做什么的**：面向本地推理研究者和硬件玩家的纯 C、零引擎依赖 MoE 推理引擎与开放实验平台。
-- **怎么做到的**：把 VRAM、RAM 和存储统一为权重层级，按路由热度实施逐层 LRU、热点常驻和预取；结合批量专家读取、计算与 I/O 重叠，并支持 CPU、CUDA、Metal、NUMA 及多 SSD。
-- **解决了什么问题**：降低 744B 至 2.8T MoE 模型对数据中心级硬件和云 API 的依赖，让有限显存设备也能以速度换取本地运行能力。
-- **核心能力**：从磁盘流式加载 MoE 专家；跨 VRAM、RAM、NVMe 放置权重；组合异构 CPU/GPU 后端；提供聊天、服务端和可视化 Web 前端
-- **适用场景**：适合在消费级或异构硬件上研究、测量和优化超大 MoE 模型推理的开发者。
-- **关注事项**：Apache-2.0 许可证；性能依赖内存、存储和硬件组合；项目明确不提供速度 SLA，部分优化仍需更多端到端验证。
+- **项目是做什么的**：面向可执行命令行的 AI Agent 的互联网能力层，统一安装、诊断和路由多平台读取与搜索工具。
+- **怎么做到的**：Python CLI 负责选择、安装、体检和路由上游工具；各渠道按“首选+备选”顺序真实探测，Agent 直接调用 Jina Reader、yt-dlp、gh、MCP、OpenCLI 等后端。
+- **解决了什么问题**：免去逐个平台寻找工具、安装依赖、处理登录与反爬、清洗网页和维护失效接入方式的重复成本。
+- **核心能力**：网页、YouTube、RSS、GitHub 与全网搜索；Twitter、Reddit、小红书等登录态渠道；多后端自动探测与切换；doctor 诊断和修复建议
+- **适用场景**：适合 Claude Code、OpenClaw、Cursor、Windsurf 等 Agent 执行跨平台调研、内容读取、搜索和订阅。
+- **关注事项**：需 shell 执行权限，部分依赖 Node.js、gh、mcporter；部分平台需 Cookie/登录态且有封号风险；MIT 许可。
 
 #### 项目概况
 
-- **仓库**：[JustVugg/colibri](https://github.com/JustVugg/colibri)
-- **Stars**：22,493
-- **主要语言**：C
-- **Topics**：未标注
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-02T23:06:56Z
+- **仓库**：[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+- **Stars**：66,487
+- **主要语言**：Python
+- **Topics**：agent-infrastructure、ai-agent、ai-search、automation、bilibili、claude-code、cli、cursor、free-api、llm-tools、mcp、python、reddit-scraper、twitter-scraper、web-scraper、xiaohongshu、youtube-transcript
+- **许可证**：MIT
+- **最近推送**：2026-08-04T16:11:05Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 661.6 Stars/天，候选中第 17 名
+- 实际快照 1 日 Stars 增量 +644
 
 ---
 
-<a id="project-detail-46"></a>
-### 46. [MoonshotAI/Kimi-K3](https://github.com/MoonshotAI/Kimi-K3) 🟢
+<a id="project-detail-36"></a>
+### 36. [xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer)
 
-[↖️ 返回表格中的 #46](#project-row-46)
+[↖️ 返回表格中的 #36](#project-row-36)
 
 #### 中文分析
 
-- **项目是做什么的**：面向长程编码、知识工作与推理的开放权重原生多模态智能体模型。
-- **怎么做到的**：采用 2.8T 参数 MoE，基于 KDA、AttnRes 和 Stable LatentMoE；每个 token 激活 896 个专家中的 16 个，支持 104B 激活参数、MoonViT V2 视觉编码器和 100 万 token 上下文。
-- **解决了什么问题**：为研究与部署提供可开放使用的前沿大模型权重，覆盖超长上下文、复杂工程、工具编排及图文理解任务。
-- **核心能力**：长程代码仓库与终端工具操作；智能体式研究和知识工作；统一理解文本、图像与视频；支持百万 token 上下文
-- **适用场景**：适合开展复杂软件工程、深度研究、多模态分析及前沿模型部署与二次创新。
-- **关注事项**：仓库元数据未确认标准许可证，但 README 声明使用 Kimi K3 License；模型规模达 2.8T，部署资源与许可条款须核对。
+- **项目是做什么的**：面向转型工程师、企业 AI 创业者和实践者的 FDE 入门与客户价值交付指南。
+- **怎么做到的**：以章节 Markdown 和整本合并版组织内容，基于一手材料、招聘信息、行业分析及国内实践，覆盖交付全流程，并收录112个案例及出处索引。
+- **解决了什么问题**：帮助读者系统理解 FDE 的定义、工作方法和行业实践，减少分散检索资料及误将其等同传统售前的认知成本。
+- **核心能力**：解释 FDE 起源与角色；拆解获客、部署、续约和扩张流程；汇总112个案例；提供指标、人物与资料出处
+- **适用场景**：适合考虑转型的工程师、企业 AI 团队及创业者用于岗位认知、交付方法学习和案例研究。
+- **关注事项**：未标注开源许可证；仅允许免费阅读和非商业分享，商业使用须获作者书面许可。
 
 #### 项目概况
 
-- **仓库**：[MoonshotAI/Kimi-K3](https://github.com/MoonshotAI/Kimi-K3)
-- **Stars**：7,993
+- **仓库**：[xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer)
+- **Stars**：2,921
 - **主要语言**：未知
 - **Topics**：未标注
-- **许可证**：NOASSERTION
-- **最近推送**：2026-07-28T11:48:27Z
+- **许可证**：未标注
+- **最近推送**：2026-08-04T14:56:51Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 999.1 Stars/天，候选中第 9 名
+- 实际快照 1 日 Stars 增量 +764
 
 ---
 
-<a id="project-detail-47"></a>
-### 47. [santifer/career-ops](https://github.com/santifer/career-ops) 🟢
+<a id="project-detail-37"></a>
+### 37. [webpack/webpack](https://github.com/webpack/webpack) 🟢
 
-[↖️ 返回表格中的 #47](#project-row-47)
+[↖️ 返回表格中的 #37](#project-row-37)
 
 #### 中文分析
 
-- **项目是做什么的**：运行于 AI 编码 CLI 的本地开源求职工作台，面向需要筛选职位、定制材料和追踪申请的求职者。
-- **怎么做到的**：由 Claude Code、Codex 等智能体通过 Playwright 浏览职位页，按 A–F 五项加权维度生成 1–5 分，并单列 G 项真实性评估；以 HTML 与 Playwright 生成 ATS PDF，使用统一数据源追踪流程。
-- **解决了什么问题**：替代手工浏览职位、用表格追踪申请和逐份改简历的流程，帮助从大量岗位中筛出高匹配机会并减少低价值投递。
-- **核心能力**：扫描 Greenhouse、Ashby、Lever 等职位源；结构化评估匹配度与真实性；生成定制 CV 和求职信 PDF；追踪申请、面试、跟进与漏斗数据
-- **适用场景**：适合使用 AI 编码 CLI、愿意补充职业背景并逐项审核后再投递的求职者。
-- **关注事项**：MIT 许可证；需 Node.js、AI 编码 CLI 及浏览器自动化环境；不会自动发送或提交申请，最终操作由用户决定。
+- **项目是做什么的**：面向 Web 开发者的 JavaScript 模块打包器，也可转换、打包和封装多类静态资源。
+- **怎么做到的**：编译期解析 CommonJS、AMD、ES6/ESM 等依赖，通过 loaders 预处理 TypeScript、CSS、图片和模板等资源，并以插件系统扩展构建流程，输出单包或异步 chunks。
+- **解决了什么问题**：统一异构模块和静态资源的构建流程，减少浏览器运行时依赖解析开销，并通过代码分割降低首次加载量。
+- **核心能力**：多模块规范打包；按需加载与代码分割；Loader 资源预处理；模块化插件扩展
+- **适用场景**：适合需要定制构建流程、处理多种资源类型或进行异步代码拆分的浏览器应用项目。
+- **关注事项**：通过 npm 或 yarn 安装；旧浏览器使用 import() 等能力时可能需要 Promise polyfill；采用 MIT 许可证。
 
 #### 项目概况
 
-- **仓库**：[santifer/career-ops](https://github.com/santifer/career-ops)
-- **Stars**：62,676
+- **仓库**：[webpack/webpack](https://github.com/webpack/webpack)
+- **Stars**：65,930
 - **主要语言**：JavaScript
-- **Topics**：ai、ai-agent、anthropic、ats、automation、beginner-friendly、career、careerops、claude、claude-code、cli、first-timers-only、golang、good-first-issue、interview-prep、job-application、job-hunting、job-search、open-source、resume
+- **Topics**：amd、build-tool、commonjs、compiler、es2015、es6、esm、javascript、javascript-compiler、javascript-modules、loaders、module-bundler、plugins、web、web-performance、webpack
 - **许可证**：MIT
-- **最近推送**：2026-08-03T20:53:18Z
+- **最近推送**：2026-08-05T00:48:04Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 513.7 Stars/天，候选中第 23 名
+- GitHub Daily Trending 第 9 名，页面公开 10 stars today
 
 ---
 
-<a id="project-detail-48"></a>
-### 48. [paperclipai/paperclip](https://github.com/paperclipai/paperclip) 🟢
+<a id="project-detail-38"></a>
+### 38. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c)
 
-[↖️ 返回表格中的 #48](#project-row-48)
+[↖️ 返回表格中的 #38](#project-row-38)
 
 #### 中文分析
 
-- **项目是做什么的**：面向管理多智能体团队和自主业务的开源控制平面，以公司目标、治理和预算组织智能体工作。
-- **怎么做到的**：由 Node.js 服务端和 React UI 构成，通过 heartbeat 接入 OpenClaw、Claude Code、Codex、Cursor、Bash 或 HTTP 智能体；以任务票据、组织层级、持久状态、原子领取、审批门和预算限制协调执行。
-- **解决了什么问题**：解决多终端智能体难追踪、重启丢状态、上下文分散、重复执行、定时任务靠人工启动和 token 成本失控的问题。
-- **核心能力**：按组织架构分配角色和目标；持久化任务、会话及审计轨迹；设置预算并自动止损；管理多公司隔离、审批、暂停和回滚
-- **适用场景**：适合同时协调多种 AI 智能体、运行持续自动化团队或自主业务并需人工监督的组织。
-- **关注事项**：MIT 许可证；需部署 Node.js 服务端及 React UI；外部智能体和模型由用户自备，企业级 SSO、GRC 等细节应核对文档。
+- **项目是做什么的**：面向底层推理研究和资源受限实验的纯 C99 Kimi K3 CPU 推理引擎，可在低内存设备运行超大模型。
+- **怎么做到的**：将稠密主干按预算常驻或流式读取，1.45 TB 路由专家不驻留内存而直接以打包 4-bit 形式计算；使用 safetensors、缓存、AVX2/FMA、OpenMP 和 ODIRECT。
+- **解决了什么问题**：把原本依赖集群或 GPU 的 2.78 万亿参数模型推理降至单 CPU、约 8.24 GB 峰值内存，并保证各内存预算输出一致。
+- **核心能力**：纯 C99 单 CPU 推理；主干流式加载与专家缓存；4-bit 打包权重直接计算；参考模型与完整张量图测试
+- **适用场景**：适合研究超大模型内存优化、CPU 推理和底层算子的开发者，不适合追求高吞吐的实时应用。
+- **关注事项**：需 Linux x86-64、AVX2/FMA、至少 8 GB RAM 和约 1.7 TB 空间；完整运行需下载 1.56 TB 检查点；Apache-2.0。
 
 #### 项目概况
 
-- **仓库**：[paperclipai/paperclip](https://github.com/paperclipai/paperclip)
-- **Stars**：75,536
-- **主要语言**：TypeScript
+- **仓库**：[FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c)
+- **Stars**：2,025
+- **主要语言**：C
+- **Topics**：avx2、c99、cpu-inference、deep-learning、from-scratch、inference-engine、kimi-k3、linear-attention、llm、llm-inference、machine-learning、memory-efficient、mixture-of-experts、moe、mxfp4、quantization、simd、systems-programming、transformer、zero-dependencies
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-01T11:41:49Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +730
+
+---
+
+<a id="project-detail-39"></a>
+### 39. [imsai-sh/zhuzhiliao](https://github.com/imsai-sh/zhuzhiliao) 🟢
+
+[↖️ 返回表格中的 #39](#project-row-39)
+
+#### 中文分析
+
+- **项目是做什么的**：面向怀旧体验与前端技术学习的传统玩具“竹知了”移动优先 Web 模拟器。
+- **怎么做到的**：以零依赖单文件 index.html 实现，使用 Canvas 2D、Web Audio API、真实录音循环与合成兜底、绳系质点定步长物理模型，并支持触摸和 devicemotion。
+- **解决了什么问题**：让用户无需实体玩具、构建工具或联网即可体验竹知了，并为声音采样、物理模拟和单文件 Web 实现提供参考。
+- **核心能力**：触屏画圈与自动甩动；手机动作传感器操控；真实录音与合成音频兜底；离线单文件运行和本地计数
+- **适用场景**：适合个人离线试玩、怀旧分享，以及学习 Canvas、Web Audio、移动传感器和轻量物理模拟。
+- **关注事项**：不是开源项目；禁止再分发、公开部署和商业使用；体感模式需 HTTPS 或本地文件，iOS 首次需授权。
+
+#### 项目概况
+
+- **仓库**：[imsai-sh/zhuzhiliao](https://github.com/imsai-sh/zhuzhiliao)
+- **Stars**：1,656
+- **主要语言**：HTML
 - **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-08-04T03:10:37Z
+- **许可证**：NOASSERTION
+- **最近推送**：2026-08-04T11:33:10Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 487.3 Stars/天，候选中第 24 名
+- 实际快照 1 日 Stars 增量 +755
 
 ---
 
-<a id="project-detail-49"></a>
-### 49. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) 🟢
+<a id="project-detail-40"></a>
+### 40. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
-[↖️ 返回表格中的 #49](#project-row-49)
+[↖️ 返回表格中的 #40](#project-row-40)
 
 #### 中文分析
 
-- **项目是做什么的**：面向多种 AI 编码智能体的生产级工程技能包，用标准化工作流和质量门覆盖软件开发生命周期。
-- **怎么做到的**：以 Markdown 技能、8 个斜杠命令和 24 项技能编码资深工程实践；命令按规格、计划、构建、测试、审查、性能、简化和发布阶段自动激活相应流程，可安装至 70 多种智能体。
-- **解决了什么问题**：减少不同编码智能体执行工程任务时流程不一致、缺少规格与验证、跨阶段依赖人工反复提示的问题。
-- **核心能力**：从需求规格生成原子实施计划；按垂直切片与测试驱动构建；执行测试、审查和 Web 性能审计；适配 Codex、Claude Code、Cursor 等工具
-- **适用场景**：适合希望把规范、实施、验证、评审和发布实践统一注入 AI 编码流程的开发团队。
-- **关注事项**：MIT 许可证；单独安装技能时不包含仓库级 references，部分补充清单可能不可用；各宿主工具的集成方式不同。
+- **项目是做什么的**：面向 AI 应用和智能体的大规模网页上下文 API，用于搜索、抓取、交互及内容提取。
+- **怎么做到的**：通过 Search、Scrape、Interact、Crawl、Map、Batch 与 Agent 端点处理代理轮换、限流和 JavaScript 页面，输出 Markdown、JSON、截图，并提供多语言 SDK、CLI 与 MCP。
+- **解决了什么问题**：替代自建爬虫、代理池和页面渲染编排，降低从复杂网页获取适合 LLM 使用的数据的开发与运维成本。
+- **核心能力**：搜索网页并返回全文；抓取 URL 为 Markdown、JSON 或截图；点击、滚动和填写后提取；异步遍历整站或批量抓取页面
+- **适用场景**：适合构建联网智能体、RAG 数据管道、网站监测，以及需要结构化网页数据的应用团队。
+- **关注事项**：云服务需注册 API Key；可自托管但云版含额外功能；核心采用 AGPL-3.0，SDK 等部分为 MIT；应遵守网站政策。
 
 #### 项目概况
 
-- **仓库**：[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
-- **Stars**：81,480
-- **主要语言**：JavaScript
-- **Topics**：agent-skills、antigravity、claude-code、codex、cursor、skills
-- **许可证**：MIT
-- **最近推送**：2026-08-03T20:14:50Z
+- **仓库**：[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+- **Stars**：161,047
+- **主要语言**：TypeScript
+- **Topics**：ai、ai-agents、ai-crawler、ai-scraping、ai-search、crawler、data-extraction、html-to-markdown、llm、markdown、scraper、scraping、web-crawler、web-data、web-data-extraction、web-scraper、web-scraping、web-search、webscraping
+- **许可证**：AGPL-3.0
+- **最近推送**：2026-08-05T00:56:42Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 479.3 Stars/天，候选中第 26 名
+- 实际快照 1 日 Stars 增量 +869
 
 ---
 
-<a id="project-detail-50"></a>
-### 50. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 🟢
+<a id="project-detail-41"></a>
+### 41. [anomalyco/opencode](https://github.com/anomalyco/opencode)
 
-[↖️ 返回表格中的 #50](#project-row-50)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 Web、移动端和桌面平台开发者的 AI UI/UX 设计技能与设计系统生成器。
-- **怎么做到的**：Python 项目内置 161 条行业推理规则，结合 84 种 UI 风格、192 套配色、74 组字体、25 类图表和 98 条 UX 指南，按项目需求为 22 种技术栈生成定制设计系统。
-- **解决了什么问题**：减少跨行业界面设计中人工搜集风格、配色、字体、图表及可访问性规范的成本，并通过反模式提示降低不合场景的设计选择。
-- **核心能力**：按行业生成完整设计系统；推荐界面风格、配色和字体；匹配图表与落地页模式；为多种前端及原生技术栈提供 UX 指南
-- **适用场景**：适合构建 SaaS、金融、医疗、电商、创意及多平台应用界面的设计师和开发者。
-- **关注事项**：MIT 许可证；规则与推荐覆盖范围较广，但生成结果的集成方式、质量验证和具体安装要求应核对项目文档。
-
-#### 项目概况
-
-- **仓库**：[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-- **Stars**：113,119
-- **主要语言**：Python
-- **Topics**：ai-skills、antigravity、claude、claude-code、codex、command-line、copilot、cursor-ai、html5、kiro、landing-page、mobile-ui、qoder、react、tailwindcss、trae、ui-design、uikit、windsurf-ai
-- **许可证**：MIT
-- **最近推送**：2026-08-03T12:31:24Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 458.0 Stars/天，候选中第 30 名
-
----
-
-<a id="project-detail-51"></a>
-### 51. [anomalyco/opencode](https://github.com/anomalyco/opencode) 🟢
-
-[↖️ 返回表格中的 #51](#project-row-51)
+[↖️ 返回表格中的 #41](#project-row-41)
 
 #### 中文分析
 
@@ -1581,283 +1312,283 @@
 #### 项目概况
 
 - **仓库**：[anomalyco/opencode](https://github.com/anomalyco/opencode)
-- **Stars**：192,948
+- **Stars**：193,353
 - **主要语言**：TypeScript
 - **Topics**：未标注
 - **许可证**：MIT
-- **最近推送**：2026-08-04T03:13:23Z
+- **最近推送**：2026-08-05T01:01:11Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 418.5 Stars/天，候选中第 34 名
+- 实际快照 1 日 Stars 增量 +405
 
 ---
 
-<a id="project-detail-52"></a>
-### 52. [MemPalace/mempalace](https://github.com/MemPalace/mempalace) 🟢
+<a id="project-detail-42"></a>
+### 42. [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)
 
-[↖️ 返回表格中的 #52](#project-row-52)
+[↖️ 返回表格中的 #42](#project-row-42)
 
 #### 中文分析
 
-- **项目是做什么的**：面向 AI 智能体与 MCP 客户端的本地优先开源记忆系统，保存并检索原始会话。
-- **怎么做到的**：用 Python CLI 将会话逐字存储，按 wing、room、drawer 组织并语义检索；默认嵌入式 ChromaDB，可切换 SQLite、Milvus、Qdrant、pgvector，并提供 Docker、MCP 和 SQLite 时态关系图。
-- **解决了什么问题**：避免会话过期或上下文压缩造成记忆丢失，并用本地检索替代摘要、改写及依赖云端 API 的记忆流程。
-- **核心能力**：逐字保存与语义检索会话；可插拔向量存储后端；时态实体关系图；36 个 MCP 工具及自动保存钩子
-- **适用场景**：适合 Claude Code、Codex CLI、Cursor、Gemini CLI、本地模型及多智能体的长期记忆工作流。
-- **关注事项**：建议用 uv tool、pipx 或虚拟环境隔离依赖；部分后端需额外服务；Claude Code 自动保存需配置钩子；MIT。
+- **项目是做什么的**：面向 AI 编码工具和智能体的统一模型网关，聚合多提供商并按配额、成本或性能自动路由。
+- **怎么做到的**：基于 TypeScript，以统一端点连接数百个模型，通过组合链和 19 种策略处理配额耗尽、故障及成本变化，并提供压缩、CLI、MCP、A2A、桌面端和 PWA。
+- **解决了什么问题**：免去手工维护多套 SDK、密钥、限额和切换逻辑，在供应商故障或配额不足时自动回退，并降低令牌成本。
+- **核心能力**：统一访问多提供商与模型；按质量、延迟、价格或余量自动选路；配额感知故障回退；通过 RTK 与 Caveman 压缩上下文
+- **适用场景**：适合在 Claude Code、Codex、Cursor、Cline 等工具间共享模型接入和回退策略的开发者。
+- **关注事项**：部分后端可零配置使用，指定供应商可能仍需账号或密钥；免费额度会动态变化；项目采用 MIT 许可证。
 
 #### 项目概况
 
-- **仓库**：[MemPalace/mempalace](https://github.com/MemPalace/mempalace)
-- **Stars**：58,028
-- **主要语言**：Python
-- **Topics**：ai、chromadb、llm、mcp、memory、python
+- **仓库**：[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)
+- **Stars**：39,698
+- **主要语言**：TypeScript
+- **Topics**：a2a、ai-agents、ai-gateway、anthropic、claude、claude-code、cline、codex、copilot、cursor、deepseek、free-ai、gemini、kimi、llm-gateway、mcp、openai、openai-proxy、qwen、token-saver
 - **许可证**：MIT
-- **最近推送**：2026-08-03T23:48:52Z
+- **最近推送**：2026-08-05T00:36:54Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 479.6 Stars/天，候选中第 25 名
+- 实际快照 1 日 Stars 增量 +815
 
 ---
 
-<a id="project-detail-53"></a>
-### 53. [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) 🟢
+<a id="project-detail-43"></a>
+### 43. [nexu-io/open-design](https://github.com/nexu-io/open-design)
 
-[↖️ 返回表格中的 #53](#project-row-53)
+[↖️ 返回表格中的 #43](#project-row-43)
 
 #### 中文分析
 
-- **项目是做什么的**：面向 Codex 与 ChatGPT 桌面端用户的跨平台主题换肤工具及主题创作平台。
-- **怎么做到的**：通过仅绑定 127.0.0.1 的 CDP 向原生界面注入背景与 Safe CSS，不修改官方安装包；macOS 菜单栏和 Windows 托盘管理主题，并通过受限协议、固定 API、SHA-256 与包结构校验安装。
-- **解决了什么问题**：让用户无需修改官方二进制即可定制桌面端外观，并降低手动导入主题、切换主题及故障恢复的操作成本。
-- **核心能力**：背景与配色换肤；本地主题保存和切换；主题 ZIP 导入与安全校验；一键应用及恢复官方外观
-- **适用场景**：适合希望定制 Codex 或 ChatGPT 桌面氛围的普通用户，以及制作、投稿主题的创作者。
-- **关注事项**：非 OpenAI 官方产品，安装包可能未签名；一键换肤需 v1.5.0+；manifest.sig 暂不验签；素材权利需自查。
+- **项目是做什么的**：面向设计师和开发团队的本地优先开源桌面设计应用，以编码智能体作为设计引擎。
+- **怎么做到的**：以 skills、CLI 和 MCP Server 连接 25 种本地 CLI 或 OpenAI 兼容端点；读取 DESIGN.md 约束输出，在沙箱 iframe 中预览，并导出 HTML、PDF、PPTX、MP4。
+- **解决了什么问题**：将设计简报到原型、演示和媒体交付转为可复用的智能体工作流，减少封闭画布工具依赖并产出真实文件。
+- **核心能力**：生成网页、桌面和移动端原型；制作仪表盘、演示文稿、图像与视频；以 DESIGN.md 统一品牌规范；自动化、插件及 MCP 集成
+- **适用场景**：适合需要用现有编码智能体制作品牌化原型、落地页、看板、幻灯片和动态视觉的团队。
+- **关注事项**：Apache-2.0 许可；桌面端支持 macOS 和 Windows；需使用受支持的本地 CLI，或自行提供兼容模型端点及 API Key。
 
 #### 项目概况
 
-- **仓库**：[Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin)
-- **Stars**：13,090
+- **仓库**：[nexu-io/open-design](https://github.com/nexu-io/open-design)
+- **Stars**：83,669
+- **主要语言**：TypeScript
+- **Topics**：agent-skills、ai-agents、ai-design、byok、claude-code-for-design、claude-design、codex-design、coding-agents、cursor-design、design-systems、design-tools、desktop-app、figma-alternative、generative-ai、hermes-agent、local-first、no-code、prototyping、ui-generator、vibe-coding
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-05T00:49:23Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +228
+
+---
+
+<a id="project-detail-44"></a>
+### 44. [stablyai/orca](https://github.com/stablyai/orca)
+
+[↖️ 返回表格中的 #44](#project-row-44)
+
+#### 中文分析
+
+- **项目是做什么的**：面向同时使用多个编码智能体的开发者的 ADE，用于统一编排、监控和审查并行智能体工作。
+- **怎么做到的**：以独立 Git worktree 隔离并行智能体，集成 Ghostty/WebGL 终端、VS Code 编辑器与 Chromium 设计模式；支持 SSH 远端、CLI 自动化，并原生连接 GitHub、Linear。
+- **解决了什么问题**：减少多智能体并行开发中的终端切换、上下文分散、任务跟踪和差异审查成本，并支持从手机远程干预。
+- **核心能力**：并行创建和比较隔离 worktree；监控、追问及标注智能体差异；远程 SSH 编辑与端口转发；通过 CLI 编排工作流
+- **适用场景**：适合使用 Codex、Claude Code 等 CLI 智能体的开发者，在桌面、手机或 VPS 上并行开发和审查。
+- **关注事项**：支持 macOS、Windows、Linux、iOS 和 Android；智能体订阅由用户自备；MIT 许可证。
+
+#### 项目概况
+
+- **仓库**：[stablyai/orca](https://github.com/stablyai/orca)
+- **Stars**：37,444
+- **主要语言**：TypeScript
+- **Topics**：ade、agent-ide、ai-agents、claude-code、cli、codex、cursor-agent、devtools、ghostty、ide、mobile-app、opencode、orchestration、parallel-agents、pi、terminal、worktrees、yc-backed
+- **许可证**：MIT
+- **最近推送**：2026-08-05T00:52:54Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +698
+
+---
+
+<a id="project-detail-45"></a>
+### 45. [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
+
+[↖️ 返回表格中的 #45](#project-row-45)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 Claude Code、Codex、Cursor 等编码 Agent 的输出压缩技能，以简短表达减少叙述性 Token。
+- **怎么做到的**：通过可切换的 lite、full、ultra、wenyan 等表达级别压缩自然语言，保持代码、命令和错误原样；另提供提交、审查、统计、记忆压缩及 MCP 描述压缩功能。
+- **解决了什么问题**：减少 Agent 回复中的填充性文字，提升阅读速度并节省部分输出 Token，同时避免改变技术内容。
+- **核心能力**：多级简洁表达；提交信息与评审评论压缩；会话 Token 统计；记忆文件和 MCP 工具描述压缩
+- **适用场景**：适合频繁使用编码 Agent、希望回复更精炼，或需要压缩长期记忆文件和评审输出的开发者。
+- **关注事项**：安装需 Node.js 18+；只压缩输出，技能每轮增加约1至1.5k输入 Token，简短任务可能负收益；MIT 许可。
+
+#### 项目概况
+
+- **仓库**：[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
+- **Stars**：95,802
 - **主要语言**：JavaScript
-- **Topics**：未标注
-- **许可证**：未标注
-- **最近推送**：2026-07-31T17:07:33Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 654.5 Stars/天，候选中第 18 名
-
----
-
-<a id="project-detail-54"></a>
-### 54. [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) 🟢
-
-[↖️ 返回表格中的 #54](#project-row-54)
-
-#### 中文分析
-
-- **项目是做什么的**：面向开发者、产品经理和新成员的代码库与知识库交互式知识图谱分析工具。
-- **怎么做到的**：TypeScript 多智能体流水线扫描文件、函数、类和依赖，生成本地知识图谱与网页看板；知识库模式结合确定性解析、LLM 关系发现和社区聚类，后续默认增量分析。
-- **解决了什么问题**：缓解大型或陌生代码库难以上手、业务逻辑与技术结构割裂，以及变更影响依赖人工追踪的问题。
-- **核心能力**：结构与业务域图谱浏览；模糊和语义搜索；依赖顺序导览；变更影响分析与角色自适应界面
-- **适用场景**：适合新团队成员理解大型仓库、开发者追踪依赖、产品经理查看业务流程及团队整理知识库。
-- **关注事项**：首次全库分析可能消耗大量 Token；可改用本地模型；支持多种编码智能体；采用 MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)
-- **Stars**：77,366
-- **主要语言**：TypeScript
-- **Topics**：antigravity-skills、business-knowledge、claude-code、claude-skills、codebase-analysis、codex、codex-skills、developer-tools-ai-agent、gemini-cli-skills、karpathy-llm-wiki、knowledge-base、knowledge-graph、memory、opencode-skills、pi-agent、understandcode、vibe-coding
+- **Topics**：ai、anthropic、caveman、claude、claude-code、llm、meme、prompt-engineering、skill、tokens
 - **许可证**：MIT
-- **最近推送**：2026-07-30T02:54:18Z
+- **最近推送**：2026-08-04T13:44:52Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 544.8 Stars/天，候选中第 21 名
+- 实际快照 1 日 Stars 增量 +240
 
 ---
 
-<a id="project-detail-55"></a>
-### 55. [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) 🟢
+<a id="project-detail-46"></a>
+### 46. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
-[↖️ 返回表格中的 #55](#project-row-55)
-
-#### 中文分析
-
-- **项目是做什么的**：面向多种 AI 编程工具用户的专业智能体角色库，覆盖工程、运营及社区等领域。
-- **怎么做到的**：以包含身份、个性、核心使命、工作流、代码示例、交付物和成功指标的智能体文件组成；可通过跨平台原生应用或 Shell 安装器选择团队并安装到多种工具。
-- **解决了什么问题**：替代从空白提示词手工设计专业角色和流程的方式，降低组建多领域 AI 协作团队及维护角色配置的成本。
-- **核心能力**：按专业领域选择智能体；提供角色化工作流与交付标准；安装到多种 AI 工具；桌面应用自动更新
-- **适用场景**：适合需要工程、设计、DevOps、评审、社区运营等专项 AI 协作流程的个人和团队。
-- **关注事项**：角色集合持续增长；OpenCode 当前仅注册 119 个智能体，宜按 division 安装子集；MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
-- **Stars**：138,380
-- **主要语言**：Shell
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-07-30T21:06:53Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 469.1 Stars/天，候选中第 28 名
-
----
-
-<a id="project-detail-56"></a>
-### 56. [rtk-ai/rtk](https://github.com/rtk-ai/rtk) 🟢
-
-[↖️ 返回表格中的 #56](#project-row-56)
+[↖️ 返回表格中的 #46](#project-row-46)
 
 #### 中文分析
 
-- **项目是做什么的**：面向 AI 编程工具的高性能 CLI 输出代理，用于压缩智能体读取的开发命令结果。
-- **怎么做到的**：以单个零依赖 Rust 二进制代理 100 多种命令，按命令类型执行过滤、分组、截断和去重；通过各工具钩子或插件自动改写 Shell 命令，失败时保留完整原始输出。
-- **解决了什么问题**：减少冗长 Bash 输出占用 LLM 上下文和 Token，降低重复日志、样板文本及无关信息带来的阅读成本。
-- **核心能力**：自动拦截并改写命令；智能过滤与聚合输出；重复日志折叠；Token 节省分析及失败输出保留
-- **适用场景**：适合在 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等工具中频繁运行开发命令的用户。
-- **关注事项**：钩子仅覆盖可拦截的 Shell 调用；部分过滤器依赖 rg；输出缩减率不等同账单降幅；Apache-2.0。
+- **项目是做什么的**：面向 Web、移动端和桌面平台开发者的 AI UI/UX 设计技能与设计系统生成器。
+- **怎么做到的**：Python 项目内置 161 条行业推理规则，结合 84 种 UI 风格、192 套配色、74 组字体、25 类图表和 98 条 UX 指南，按项目需求为 22 种技术栈生成定制设计系统。
+- **解决了什么问题**：减少跨行业界面设计中人工搜集风格、配色、字体、图表及可访问性规范的成本，并通过反模式提示降低不合场景的设计选择。
+- **核心能力**：按行业生成完整设计系统；推荐界面风格、配色和字体；匹配图表与落地页模式；为多种前端及原生技术栈提供 UX 指南
+- **适用场景**：适合构建 SaaS、金融、医疗、电商、创意及多平台应用界面的设计师和开发者。
+- **关注事项**：MIT 许可证；规则与推荐覆盖范围较广，但生成结果的集成方式、质量验证和具体安装要求应核对项目文档。
 
 #### 项目概况
 
-- **仓库**：[rtk-ai/rtk](https://github.com/rtk-ai/rtk)
-- **Stars**：74,575
-- **主要语言**：Rust
-- **Topics**：agentic-coding、ai-coding、anthropic、claude-code、cli、command-line-tool、cost-reduction、developer-tools、llm、open-source、productivity、rust、token-optimization
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-03T20:47:42Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 384.4 Stars/天，候选中第 37 名
-
----
-
-<a id="project-detail-57"></a>
-### 57. [garrytan/gstack](https://github.com/garrytan/gstack) 🟢
-
-[↖️ 返回表格中的 #57](#project-row-57)
-
-#### 中文分析
-
-- **项目是做什么的**：面向创业者、技术负责人及 Claude Code 用户的角色化开源软件开发工作流工具集。
-- **怎么做到的**：以 Markdown Slash Commands 提供 23 个专家角色和 8 个工具，覆盖产品重审、架构、设计、代码评审、浏览器 QA、安全审计、发布与文档；支持个人安装及团队仓库自动更新模式。
-- **解决了什么问题**：为 Claude Code 提供结构化的产品研发与发布流程，减少从空白提示开始组织多角色评审、QA 和交付的成本。
-- **核心能力**：产品与工程方案评审；设计检查和浏览器 QA；代码及安全审查；发布、部署与文档工作流
-- **适用场景**：适合技术型创始人、首次使用 Claude Code 的用户，以及需要规范 PR 评审和发布流程的技术团队。
-- **关注事项**：核心工作流围绕 Claude Code；安装还列有平台要求，具体版本需核对文档；采用 MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[garrytan/gstack](https://github.com/garrytan/gstack)
-- **Stars**：126,134
-- **主要语言**：TypeScript
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-07-15T01:33:47Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 863.9 Stars/天，候选中第 11 名
-
----
-
-<a id="project-detail-58"></a>
-### 58. [github/spec-kit](https://github.com/github/spec-kit) 🟢
-
-[↖️ 返回表格中的 #58](#project-row-58)
-
-#### 中文分析
-
-- **项目是做什么的**：面向组织与 AI 编程智能体用户的规格驱动开发工具包，用规格贯通软件交付。
-- **怎么做到的**：Python Specify CLI 初始化项目后，通过 constitution、specify、plan、tasks、implement 等命令生成治理原则、规格、技术计划和任务并执行；模板按项目覆盖、预设、扩展、核心的优先级解析。
-- **解决了什么问题**：改变规格写完即弃、实现与需求脱节的旧流程，降低从产品意图到技术计划、任务拆解和代码执行的衔接成本。
-- **核心能力**：建立项目开发原则；生成需求规格和技术计划；拆解并执行任务；检查跨文档一致性与需求完整性
-- **适用场景**：适合使用 AI 编程智能体建设新功能，并希望团队以统一规格、计划和任务推进交付的组织。
-- **关注事项**：需安装 Specify CLI 并初始化集成；支持 30 多种智能体；社区扩展安装前应审查源码；MIT。
-
-#### 项目概况
-
-- **仓库**：[github/spec-kit](https://github.com/github/spec-kit)
-- **Stars**：125,199
+- **仓库**：[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- **Stars**：113,463
 - **主要语言**：Python
-- **Topics**：ai、copilot、development、engineering、prd、spec、spec-driven
+- **Topics**：ai-skills、antigravity、claude、claude-code、codex、command-line、copilot、cursor-ai、html5、kiro、landing-page、mobile-ui、qoder、react、tailwindcss、trae、ui-design、uikit、windsurf-ai
 - **许可证**：MIT
-- **最近推送**：2026-08-03T21:31:22Z
+- **最近推送**：2026-08-03T12:31:24Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 359.8 Stars/天，候选中第 41 名
+- 实际快照 1 日 Stars 增量 +344
 
 ---
 
-<a id="project-detail-59"></a>
-### 59. [koala73/worldmonitor](https://github.com/koala73/worldmonitor) 🟢
+<a id="project-detail-47"></a>
+### 47. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
 
-[↖️ 返回表格中的 #59](#project-row-59)
+[↖️ 返回表格中的 #47](#project-row-47)
 
 #### 中文分析
 
-- **项目是做什么的**：面向研究者、分析人员和智能体的实时全球情报、地缘风险及基础设施态势看板。
-- **怎么做到的**：以 TypeScript、Vite、globe.gl、deck.gl 和 MapLibre 构建双地图前端，Tauri 2 提供桌面端；聚合 65+ 数据提供方与 500+ 新闻源，经 AI 合成，并以 Vercel、Railway、Redis/CDN 部署。
-- **解决了什么问题**：将分散的新闻、军事、经济、灾害、金融和基础设施信号汇入统一界面，降低跨源监测与关联分析成本。
-- **核心能力**：AI 新闻聚合与简报；56 类地图图层；跨流信号关联和国家不稳定指数；MCP、REST、CLI 与 SDK 接入
-- **适用场景**：适合 OSINT、地缘政治、金融和基础设施监测，以及需要全球态势数据的智能体与脚本。
-- **关注事项**：基础应用可无环境变量运行，部分数据源需凭证；可用 Ollama；源码为 AGPL-3.0，闭源需求需另行授权。
+- **项目是做什么的**：面向 Codex、Claude Code 等 AI 编码工具的可移植设计技能集，用于提升生成界面的视觉品质。
+- **怎么做到的**：以可复制或通过 CLI 安装的 SKILL.md 提供设计约束，按布局变化、动效强度和视觉密度调节输出，并包含重设计、图生代码及多种视觉风格技能。
+- **解决了什么问题**：减少 AI 生成界面的模板化布局、乏味排版和通用化视觉效果，补足设计审查与完整交付约束。
+- **核心能力**：推导设计语言并约束布局、字体、间距和动效；审查并重设计现有界面；执行参考图到前端代码流程；生成网页、移动端和品牌参考图
+- **适用场景**：适合用 Codex、Cursor 或 Claude Code 创建、重设计前端，或先生成视觉参考再实现代码的团队。
+- **关注事项**：默认 design taste frontend v2 仍为实验版；图像类技能只输出参考图；项目采用 MIT 许可证。
 
 #### 项目概况
 
-- **仓库**：[koala73/worldmonitor](https://github.com/koala73/worldmonitor)
-- **Stars**：78,527
+- **仓库**：[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
+- **Stars**：71,897
+- **主要语言**：JavaScript
+- **Topics**：agent、ai、claude、claude-code、codex、coding、design、frontend、lowcode、nocode、skill、skills、vibecoding
+- **许可证**：MIT
+- **最近推送**：2026-07-23T16:01:24Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +699
+
+---
+
+<a id="project-detail-48"></a>
+### 48. [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+
+[↖️ 返回表格中的 #48](#project-row-48)
+
+#### 中文分析
+
+- **项目是做什么的**：面向开发者、设计师和 AI 编码用户的品牌 DESIGN.md 设计系统分析合集。
+- **怎么做到的**：将真实网站的视觉模式、设计令牌和规则整理为纯 Markdown 的 DESIGN.md；放入项目根目录后，由 AI 编码智能体或 Google Stitch 直接读取，无需 Figma 导出、JSON Schema 或专用工具。
+- **解决了什么问题**：减少 AI 生成界面时从零定义视觉规范的工作，缓解输出表面化、风格漂移和跨页面不一致问题。
+- **核心能力**：提供多个品牌的现成 DESIGN.md；描述视觉模式、令牌与设计规则；供 AI 智能体生成匹配设计语言的界面；接受特定网站分析请求
+- **适用场景**：适合开发者、设计师和 vibe coding 用户快速搭建品牌化落地页、网站及 Web 应用界面。
+- **关注事项**：MIT 许可证；内容来自真实网站分析，具体文件覆盖范围与使用边界应核对项目文档。
+
+#### 项目概况
+
+- **仓库**：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
+- **Stars**：106,563
+- **主要语言**：未知
+- **Topics**：awesome-list、design-md、design-system、design-tokens、figma、google-stitch、landing-page、vibe-coding、vibe-design、vibecoding
+- **许可证**：MIT
+- **最近推送**：2026-07-31T12:32:42Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +229
+
+---
+
+<a id="project-detail-49"></a>
+### 49. [openclaw/openclaw](https://github.com/openclaw/openclaw)
+
+[↖️ 返回表格中的 #49](#project-row-49)
+
+#### 中文分析
+
+- **项目是做什么的**：面向单一使用者的跨平台个人 AI 助手，通过本地 Gateway 连接模型、工具、聊天渠道和设备伴侣应用。
+- **怎么做到的**：Gateway 作为会话、工具、事件及渠道连接的本地控制平面，Control UI、CLI 和伴侣应用均连接它；插件扩展能力，并可接入托管或本地模型及 WhatsApp、Telegram、Slack 等渠道。
+- **解决了什么问题**：把分散在不同聊天平台、模型和设备上的个人助手能力汇聚到自有设备，减少在多个应用间切换和重复配置的流程。
+- **核心能力**：连接托管及本地模型、工具和技能；接入多种即时通讯渠道；通过伴侣应用提供语音、Canvas、相机、屏幕和本地操作；统一管理会话、事件及设备节点
+- **适用场景**：适合希望在个人设备和常用聊天渠道中部署单用户助手，并通过插件扩展自动化能力的用户。
+- **关注事项**：支持 macOS、Linux、Windows；npm 安装要求 Node.js 22.22.3+、24.15+ 或 25.9+；README 标明 MIT；远程使用需配置沙箱与配对。
+
+#### 项目概况
+
+- **仓库**：[openclaw/openclaw](https://github.com/openclaw/openclaw)
+- **Stars**：385,141
 - **主要语言**：TypeScript
-- **Topics**：agent、ai、dashboard、geopolitics、mcp、mcp-server、monitoring、news、opensource、osint、palantir、situation
+- **Topics**：ai、assistant、crustacean、molty、openclaw、own-your-data、personal
 - **许可证**：NOASSERTION
-- **最近推送**：2026-08-03T21:09:31Z
+- **最近推送**：2026-08-05T00:55:57Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 377.5 Stars/天，候选中第 39 名
+- 实际快照 1 日 Stars 增量 +91
 
 ---
 
-<a id="project-detail-60"></a>
-### 60. [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) 🟢
+<a id="project-detail-50"></a>
+### 50. [earendil-works/pi](https://github.com/earendil-works/pi)
 
-[↖️ 返回表格中的 #60](#project-row-60)
+[↖️ 返回表格中的 #50](#project-row-50)
 
 #### 中文分析
 
-- **项目是做什么的**：面向 Three.js 创作者与 AI 编程智能体的单图程序化三维模型重建流水线。
-- **怎么做到的**：从单张参考图生成 TypeScript THREE.Group 工厂，以图元、程序化着色器和生成几何重建；按 blockout 至优化的阶段迭代，由 Python 3.10+ 确定性脚本验证并以视觉审查门禁纠偏。
-- **解决了什么问题**：用可审查代码替代摄影测量、网格提取或下载素材包，降低单图重建可动画 Web 3D 对象的 Token 与人工验收成本。
-- **核心能力**：对象、角色与混合主体分类重建；细节清单和质量门禁；逐阶段视觉自纠正；生成枢轴、插槽及碰撞体层级
-- **适用场景**：适合在 Claude Code、Codex 或 OpenCode 中把物体参考图制作成浏览器可运行、可动画的 Three.js 模型。
-- **关注事项**：仅凭单图无法保证人物完全相似，必要时需更多视角；脚本要求 Python 3.10+；采用 Apache-2.0。
+- **项目是做什么的**：面向智能体开发者的 TypeScript 工具包，提供统一 LLM API、智能体运行时、TUI 与交互式编码 CLI。
+- **怎么做到的**：采用 monorepo 拆分多供应商 LLM API、带工具调用和状态管理的运行时、差分渲染终端 UI 与编码智能体；发布版可构建 Bun 独立可执行文件。
+- **解决了什么问题**：统一不同模型供应商接入和智能体循环基础设施，减少自行搭建终端编码智能体、工具调用与状态管理的工作。
+- **核心能力**：统一 OpenAI、Anthropic、Google 等模型 API；工具调用与状态管理；交互式编码 CLI；差分渲染 TUI
+- **适用场景**：适合开发自定义编码智能体、终端助手或复用多模型运行时与 UI 组件的工程师。
+- **关注事项**：默认继承启动用户的文件、进程、网络及凭据权限；强隔离需 Docker、微型虚拟机或沙箱；MIT 许可证。
 
 #### 项目概况
 
-- **仓库**：[img2threejs/img2threejs](https://github.com/img2threejs/img2threejs)
-- **Stars**：9,418
-- **主要语言**：Python
-- **Topics**：3d、ai-agents、claude-code、computer-graphics、generative、image-to-3d、procedural-generation、threejs、typescript、webgl
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-03T05:24:58Z
+- **仓库**：[earendil-works/pi](https://github.com/earendil-works/pi)
+- **Stars**：83,531
+- **主要语言**：TypeScript
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-08-04T21:31:29Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 470.9 Stars/天，候选中第 27 名
+- 实际快照 1 日 Stars 增量 +500
 
 ---
 
-<a id="project-detail-61"></a>
-### 61. [farion1231/cc-switch](https://github.com/farion1231/cc-switch) 🟢
+<a id="project-detail-51"></a>
+### 51. [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
 
-[↖️ 返回表格中的 #61](#project-row-61)
+[↖️ 返回表格中的 #51](#project-row-51)
 
 #### 中文分析
 
@@ -1866,114 +1597,56 @@
 - **解决了什么问题**：减少用户在多个智能体工具间重复配置和手动切换模型或服务的操作成本。
 - **核心能力**：集中管理多款编程智能体；切换模型及相关配置；提供跨平台桌面界面；覆盖 MCP 相关使用场景
 - **适用场景**：适合同时使用多款编程智能体，并需频繁调整模型或服务配置的开发者。
-- **关注事项**：MIT 许可；未提供最新 Release 信息；第三方 API 中继服务并非使用本项目的必需条件，具体要求需核对文档。
+- **关注事项**：支持 Windows、macOS 与 Linux，采用 MIT 许可；当前 GitHub Release 为 v3.19.1；README 中的第三方 API 中继均为可选赞助服务。
 
 #### 项目概况
 
 - **仓库**：[farion1231/cc-switch](https://github.com/farion1231/cc-switch)
-- **Stars**：124,016
+- **Stars**：124,356
 - **主要语言**：Rust
 - **Topics**：ai-tools、claude-code、codex、desktop-app、grok、grokbuild、hermes、hermes-agent、mcp、open-source、openclaw、openclaw-ui、opencode、provider-management、rust、skills、skills-management、tauri、typescript、wsl-support
 - **许可证**：MIT
-- **最近推送**：2026-08-04T02:01:21Z
+- **最近推送**：2026-08-05T00:40:20Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 339.8 Stars/天，候选中第 44 名
+- 实际快照 1 日 Stars 增量 +340
 
 ---
 
-<a id="project-detail-62"></a>
-### 62. [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) 🟢
+<a id="project-detail-52"></a>
+### 52. [koala73/worldmonitor](https://github.com/koala73/worldmonitor)
 
-[↖️ 返回表格中的 #62](#project-row-62)
+[↖️ 返回表格中的 #52](#project-row-52)
 
 #### 中文分析
 
-- **项目是做什么的**：面向内容创作者和智能体用户的开源智能体视频生产系统，可将编程助手扩展为视频工作室。
-- **怎么做到的**：以 Python、FFmpeg、Node.js 18+ 和 Remotion 组织 12 条生产管线及百余工具；智能体完成研究、脚本、素材生成、时间线编辑与合成，并以本地 Backlot 看板提供审批门禁和运行回放。
-- **解决了什么问题**：替代跨工具手工研究、找素材、剪辑和合成的碎片化流程，并在生成前展示方案、成本及视觉审批点。
-- **核心能力**：从自然语言或参考视频生成制作计划；检索实拍素材或生成图像与视频；自动配音、字幕、音乐及合成；看板监控、逐场景审批与运行回放
-- **适用场景**：适合使用 Claude Code、Cursor、Copilot、Windsurf 或 Codex 制作短片、广告、动画及历史视频的创作者。
-- **关注事项**：AGPL-3.0；需 Python 3.10+、FFmpeg、Node.js 18+及可运行代码的 AI 助手；部分模型和素材服务需要 API。
+- **项目是做什么的**：面向研究者、分析人员和 Agent 的实时全球情报看板，统一呈现新闻、地缘政治与基础设施态势。
+- **怎么做到的**：前端采用 Vanilla TypeScript、Vite、globe.gl、Three.js、deck.gl 与 MapLibre GL；桌面端基于 Tauri 2，支持 Ollama 等 AI、Protobuf API、三级缓存及 Vercel、Docker、静态部署。
+- **解决了什么问题**：将分散于新闻、金融、军事、灾害、能源和基础设施来源的数据汇聚关联，降低全球态势监测与跨源研判成本。
+- **核心能力**：500+新闻源的 AI 简报；3D与平面地图及56类图层；跨流信号关联与国家压力评分；MCP、REST、CLI和SDK访问
+- **适用场景**：适合 OSINT、地缘政治和市场研究，以及 Agent 经 MCP/API 获取全球事件与基础设施情报。
+- **关注事项**：基础应用可无环境变量运行，特定数据源需凭据；本地 AI 可用 Ollama；源码为 AGPL-3.0，专有使用需另行许可。
 
 #### 项目概况
 
-- **仓库**：[calesthio/OpenMontage](https://github.com/calesthio/OpenMontage)
-- **Stars**：44,942
-- **主要语言**：Python
-- **Topics**：agent、agentic-ai、ai、claude、copilot、cursor、elevenlabs、ffmpeg、flux、image-generation、open-source、openai、python、remotion、stable-diffusion、text-to-speech、text-to-video、video-generation、video-production
-- **许可证**：AGPL-3.0
-- **最近推送**：2026-08-03T09:19:09Z
+- **仓库**：[koala73/worldmonitor](https://github.com/koala73/worldmonitor)
+- **Stars**：78,830
+- **主要语言**：TypeScript
+- **Topics**：agent、ai、dashboard、geopolitics、mcp、mcp-server、monitoring、news、opensource、osint、palantir、situation
+- **许可证**：NOASSERTION
+- **最近推送**：2026-08-04T23:15:38Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 351.1 Stars/天，候选中第 42 名
+- 实际快照 1 日 Stars 增量 +303
 
 ---
 
-<a id="project-detail-63"></a>
-### 63. [anthropics/skills](https://github.com/anthropics/skills) 🟢
+<a id="project-detail-53"></a>
+### 53. [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)
 
-[↖️ 返回表格中的 #63](#project-row-63)
-
-#### 中文分析
-
-- **项目是做什么的**：Anthropic 提供的 Claude Agent Skills 示例与参考仓库，面向技能开发者和 Claude 用户。
-- **怎么做到的**：每个 Skill 以独立目录组织，包含带 YAML frontmatter 的 SKILL.md、指令、脚本与资源；Claude 按任务动态加载，可通过 Claude Code 插件市场、Claude.ai 或 API 使用。
-- **解决了什么问题**：为可重复的专业任务提供标准化封装范例，降低自定义 Claude 技能设计和组织成本。
-- **核心能力**：展示创意、技术及企业工作流技能；提供技能模板与实现模式；支持 Claude Code 插件安装；支持 Claude API 上传自定义技能
-- **适用场景**：适合希望学习、安装或开发 Claude Skills 的个人、团队及工具开发者。
-- **关注事项**：仓库整体未标注统一许可证；多数技能为 Apache-2.0，部分文档技能仅 source available；关键任务前应充分测试。
-
-#### 项目概况
-
-- **仓库**：[anthropics/skills](https://github.com/anthropics/skills)
-- **Stars**：166,057
-- **主要语言**：Python
-- **Topics**：agent-skills
-- **许可证**：未标注
-- **最近推送**：2026-07-24T20:12:36Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 525.5 Stars/天，候选中第 22 名
-
----
-
-<a id="project-detail-64"></a>
-### 64. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 🟢
-
-[↖️ 返回表格中的 #64](#project-row-64)
-
-#### 中文分析
-
-- **项目是做什么的**：面向有编程基础学习者的免费 AI 工程课程，从数学基础延伸至智能体和生产部署。
-- **怎么做到的**：课程含 20 阶段、503 课和约 320 小时内容，覆盖 Python、TypeScript、Rust、Julia；每课按推导、从零实现、生产库复现、测试和产物沉淀推进，并以 SKILL.md 驱动个性化学习。
-- **解决了什么问题**：解决 AI 学习资料零散、只会调用框架却不了解底层，以及课程成果难复用于真实工作的痛点。
-- **核心能力**：十题测评并生成个性化学习计划；交互式授课、测验及复习队列；覆盖数学、深度学习、LLM、智能体和生产；每课产出提示词、Skill、Agent 或 MCP 服务
-- **适用场景**：适合会编程并希望系统掌握 AI 原理、工程实现及生产实践的自学者。
-- **关注事项**：MIT 许可；可通过智能体、网站或本地克隆学习；本地构建书籍需 pandoc，运行课程代码需核对各课依赖。
-
-#### 项目概况
-
-- **仓库**：[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
-- **Stars**：45,780
-- **主要语言**：Python
-- **Topics**：agents、ai、ai-agents、ai-engineering、computer-vision、course、deep-learning、from-scratch、generative-ai、llm、machine-learning、mcp、nlp、python、reinforcement-learning、rust、swarm-intelligence、transformers、tutorial、typescript
-- **许可证**：MIT
-- **最近推送**：2026-08-03T17:45:42Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 329.4 Stars/天，候选中第 47 名
-
----
-
-<a id="project-detail-65"></a>
-### 65. [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) 🟢
-
-[↖️ 返回表格中的 #65](#project-row-65)
+[↖️ 返回表格中的 #53](#project-row-53)
 
 #### 中文分析
 
@@ -1987,49 +1660,397 @@
 #### 项目概况
 
 - **仓库**：[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)
-- **Stars**：64,410
+- **Stars**：64,775
 - **主要语言**：Python
 - **Topics**：agent、ai、anthropic、claude-code、compression、context-engineering、context-window、cursor、fastapi、langchain、llm、mcp、openai、prompt-engineering、proxy、python、rag、token-optimization、tokens、typescript
 - **许可证**：Apache-2.0
-- **最近推送**：2026-08-04T03:14:13Z
+- **最近推送**：2026-08-04T23:49:42Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 308.2 Stars/天，候选中第 52 名
+- 实际快照 1 日 Stars 增量 +365
+
+---
+
+<a id="project-detail-54"></a>
+### 54. [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) 🟢
+
+[↖️ 返回表格中的 #54](#project-row-54)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 macOS 与 Windows 用户的 AI 原生办公套件，覆盖文档、表格、演示文稿和 PDF。
+- **怎么做到的**：由五个共享引擎层的 Electron 应用组成；核心引擎以 TypeScript 实现，文档采用 OOXML 局部字节级补丁，表格用 Rust sidecar，AI 通过共享 Agent 循环调用 Genspark 服务。
+- **解决了什么问题**：将 AI 编辑直接融入办公文件工作流，并通过窄范围补丁保留未修改内容，降低 Office 文件往返编辑时的版式破坏风险。
+- **核心能力**：DOCX 分页编辑与修订批注；XLSX 公式、透视表和图表；PPTX 解析渲染编辑；PDF 批注、表单、签名与页面操作
+- **适用场景**：适合需要在桌面端用 AI 编辑 DOCX、XLSX、PPTX、PDF，并重视原文件格式保真的个人和团队。
+- **关注事项**：需登录 Genspark 账号，模型调用经其服务且本地不存 API Key；Sheets 开发需 Rust；Apache-2.0，ee/例外。
+
+#### 项目概况
+
+- **仓库**：[genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)
+- **Stars**：1,336
+- **主要语言**：TypeScript
+- **Topics**：ai、docx、electron、office-suite、pdf、pptx、xlsx
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-04T13:26:04Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +602
+
+---
+
+<a id="project-detail-55"></a>
+### 55. [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus)
+
+[↖️ 返回表格中的 #55](#project-row-55)
+
+#### 中文分析
+
+- **项目是做什么的**：面向个人或团队的可自托管 AI 工作空间，整合沟通、研究和生产力工具。
+- **怎么做到的**：以 Docker Compose 启动并监听 localhost:7000；连接本地或 API 模型、MCP 和工具，集成 IMAP/SMTP 邮箱与 CalDAV，并提供文件、Shell、技能和记忆能力。
+- **解决了什么问题**：把聊天、智能体、研究、文档、邮件、笔记、任务和日历集中到自有环境，减少多工具切换并保留数据控制权。
+- **核心能力**：聊天、智能体及本地模型工作流；多步骤深度研究与报告生成；文档编辑和模型盲测对比；邮件、笔记、任务、日历与定时智能体
+- **适用场景**：适合希望在自有设备或服务器上统一管理 AI 助手、研究、写作和个人事务的用户。
+- **关注事项**：AGPL-3.0 或更高版本；需按部署文档配置容器、模型和外部服务；应保持认证开启，勿公开原始模型或服务端口。
+
+#### 项目概况
+
+- **仓库**：[odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus)
+- **Stars**：84,741
+- **主要语言**：Python
+- **Topics**：未标注
+- **许可证**：AGPL-3.0
+- **最近推送**：2026-08-04T10:17:45Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +93
+
+---
+
+<a id="project-detail-56"></a>
+### 56. [JustVugg/colibri](https://github.com/JustVugg/colibri)
+
+[↖️ 返回表格中的 #56](#project-row-56)
+
+#### 中文分析
+
+- **项目是做什么的**：面向本地推理研究者和硬件玩家的纯 C、零引擎依赖 MoE 推理引擎与开放实验平台。
+- **怎么做到的**：把 VRAM、RAM 和存储统一为权重层级，按路由热度实施逐层 LRU、热点常驻和预取；结合批量专家读取、计算与 I/O 重叠，并支持 CPU、CUDA、Metal、NUMA 及多 SSD。
+- **解决了什么问题**：降低 744B 至 2.8T MoE 模型对数据中心级硬件和云 API 的依赖，让有限显存设备也能以速度换取本地运行能力。
+- **核心能力**：从磁盘流式加载 MoE 专家；跨 VRAM、RAM、NVMe 放置权重；组合异构 CPU/GPU 后端；提供聊天、服务端和可视化 Web 前端
+- **适用场景**：适合在消费级或异构硬件上研究、测量和优化超大 MoE 模型推理的开发者。
+- **关注事项**：Apache-2.0 许可证；性能依赖内存、存储和硬件组合；项目明确不提供速度 SLA，部分优化仍需更多端到端验证。
+
+#### 项目概况
+
+- **仓库**：[JustVugg/colibri](https://github.com/JustVugg/colibri)
+- **Stars**：22,685
+- **主要语言**：C
+- **Topics**：未标注
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-05T00:06:56Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +192
+
+---
+
+<a id="project-detail-57"></a>
+### 57. [thebuggeddev/anatomy](https://github.com/thebuggeddev/anatomy)
+
+[↖️ 返回表格中的 #57](#project-row-57)
+
+#### 中文分析
+
+- **项目是做什么的**：面向人体解剖学习与浏览的交互式 3D 探索器，项目描述称使用 three.js 构建。
+- **怎么做到的**：基于 TypeScript、React 与 Three.js 构建，加载 GLB 器官模型并用 OrbitControls 控制视角；以器官数据表、热点标注和 WebP 图集组织结构、显微、位置与对比信息。
+- **解决了什么问题**：把心脏、大脑、肺、肝脏等器官的立体结构、关键部位和图文知识集中到浏览器，降低静态图片难以观察空间关系的问题。
+- **核心能力**：搜索并切换人体器官；旋转、缩放和自动旋转 3D 模型；热点结构说明；隔离、剖面、分层与器官对比
+- **适用场景**：适合学习者在网页中浏览器官结构、查看关键部位并进行基础解剖知识演示。
+- **关注事项**：要求 Node.js 22.13+；仓库创建于 2026-08-02，尚未标注许可证；README 仍保留模板说明，但应用代码和模型资源完整存在。
+
+#### 项目概况
+
+- **仓库**：[thebuggeddev/anatomy](https://github.com/thebuggeddev/anatomy)
+- **Stars**：1,218
+- **主要语言**：TypeScript
+- **Topics**：未标注
+- **许可证**：未标注
+- **最近推送**：2026-08-02T11:29:29Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +414
+
+---
+
+<a id="project-detail-58"></a>
+### 58. [Nutlope/hallmark](https://github.com/Nutlope/hallmark) 🟢
+
+[↖️ 返回表格中的 #58](#project-row-58)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 Claude Code、Cursor 和 Codex 的 UI 设计技能，用于生成、审计或重构更具差异化的界面。
+- **怎么做到的**：根据 brief 选择宏观结构与20种主题，执行57项反模式检查和输出前自评；支持 Custom 自定义设计，并能从参考设计提炼结构、字体与色彩而不做像素复刻。
+- **解决了什么问题**：减少 AI 生成界面的模板化、同质化和粗制滥造特征，帮助团队发现现有 UI 的设计反模式。
+- **核心能力**：新 UI 构建；现有代码设计审计；保留文案与信息架构的重设计；参考设计 DNA 提炼与 design.md 输出
+- **适用场景**：适合使用编码 Agent 创建落地页、审计已有前端、重塑视觉结构或提炼设计参考的开发者和设计团队。
+- **关注事项**：需按不同 Agent 路径安装技能文件；审计模式只输出问题清单、不编辑；采用 MIT 许可证。
+
+#### 项目概况
+
+- **仓库**：[Nutlope/hallmark](https://github.com/Nutlope/hallmark)
+- **Stars**：21,682
+- **主要语言**：CSS
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-08-04T15:23:10Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +405
+
+---
+
+<a id="project-detail-59"></a>
+### 59. [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw) 🟢
+
+[↖️ 返回表格中的 #59](#project-row-59)
+
+#### 中文分析
+
+- **项目是做什么的**：可在本机或云端部署的个人 AI 助手，面向需要跨聊天渠道、自动化与可扩展智能体能力的用户。
+- **怎么做到的**：基于 Python 与 AgentScope 2.0，采用 Agent OS、可组合智能体循环、三层记忆和 Markdown 知识库；通过 Skills、Plugins、MCP/A2A/ACP 扩展，并提供沙箱与策略门控。
+- **解决了什么问题**：统一个人知识、聊天渠道和自动化任务，减少多工具切换及云托管依赖，并通过安全控制降低智能体执行危险命令的风险。
+- **核心能力**：本地或云端运行多种模型；跨钉钉、飞书、微信、Discord 等渠道交互；持久记忆与知识库检索；多智能体、定时任务及插件工作流
+- **适用场景**：适合个人和开发者构建本地助手、代码协作、文档处理、资讯汇总、定时广播及跨渠道运营流程。
+- **关注事项**：要求 Python 3.11 至 3.13；可使用内置本地模型、Ollama、LM Studio 或云提供商；v2.0.1 发布于 2026-07-24，采用 Apache-2.0。
+
+#### 项目概况
+
+- **仓库**：[agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw)
+- **Stars**：32,955
+- **主要语言**：Python
+- **Topics**：agent、agent-harness、agentscope、harness-engineering、llm-tools、llms、loop-engineering、skills、super-agent
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-04T13:35:52Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +408
+
+---
+
+<a id="project-detail-60"></a>
+### 60. [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+
+[↖️ 返回表格中的 #60](#project-row-60)
+
+#### 中文分析
+
+- **项目是做什么的**：面向多种 AI 编码智能体的生产级工程技能包，用标准化工作流和质量门覆盖软件开发生命周期。
+- **怎么做到的**：以 Markdown 技能、8 个斜杠命令和 24 项技能编码资深工程实践；命令按规格、计划、构建、测试、审查、性能、简化和发布阶段自动激活相应流程，可安装至 70 多种智能体。
+- **解决了什么问题**：减少不同编码智能体执行工程任务时流程不一致、缺少规格与验证、跨阶段依赖人工反复提示的问题。
+- **核心能力**：从需求规格生成原子实施计划；按垂直切片与测试驱动构建；执行测试、审查和 Web 性能审计；适配 Codex、Claude Code、Cursor 等工具
+- **适用场景**：适合希望把规范、实施、验证、评审和发布实践统一注入 AI 编码流程的开发团队。
+- **关注事项**：MIT 许可证；单独安装技能时不包含仓库级 references，部分补充清单可能不可用；各宿主工具的集成方式不同。
+
+#### 项目概况
+
+- **仓库**：[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)
+- **Stars**：81,650
+- **主要语言**：JavaScript
+- **Topics**：agent-skills、antigravity、claude-code、codex、cursor、skills
+- **许可证**：MIT
+- **最近推送**：2026-08-04T04:08:25Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +170
+
+---
+
+<a id="project-detail-61"></a>
+### 61. [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) 🟢
+
+[↖️ 返回表格中的 #61](#project-row-61)
+
+#### 中文分析
+
+- **项目是做什么的**：为 AI 智能体和开发者设计的无头 Office CLI，用于读写、生成和自动化 Word、Excel、PowerPoint 文件。
+- **怎么做到的**：以 C 构建为跨平台单一二进制，无需安装 Office；内置 HTML 渲染引擎，将 DOCX/XLSX/PPTX 渲染为 HTML 或 PNG，形成“渲染—查看—修复”反馈循环。
+- **解决了什么问题**：替代多套 Python 库、Office 桌面自动化和手工改文档流程，降低智能体处理复杂办公格式及验证视觉结果的成本。
+- **核心能力**：创建、读取和修改 DOCX、XLSX、PPTX；输出文本或结构化 JSON；渲染 HTML或PNG并实时预览；处理公式、图表、图片、样式与布局
+- **适用场景**：适合智能体生成演示和报告、批量替换与样式更新，以及开发者在 Docker、CI/CD 中搭建文档流水线。
+- **关注事项**：以跨平台单一二进制发布，无需安装 Office；支持 Homebrew、npm、脚本或 Releases 安装；当前版本 v1.0.143，采用 Apache-2.0。
+
+#### 项目概况
+
+- **仓库**：[iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)
+- **Stars**：25,409
+- **主要语言**：C#
+- **Topics**：agent、ai、claude-code、cli、codex、docx、excel、office、openclaw、pptx、presentation、skills、word、xlsx
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-04T13:15:13Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +456
+
+---
+
+<a id="project-detail-62"></a>
+### 62. [emilkowalski/skills](https://github.com/emilkowalski/skills) 🟢
+
+[↖️ 返回表格中的 #62](#project-row-62)
+
+#### 中文分析
+
+- **项目是做什么的**：面向设计师、工程师及其 AI 编码智能体的 UI 设计与动效决策技能集。
+- **怎么做到的**：将作者在 Vercel、Linear 等公司的界面设计经验整理为可安装技能，覆盖动效规则、严格审查、代码库审计、动效机会识别、Apple 设计原则和组件库选择。
+- **解决了什么问题**：帮助智能体避免错误缓动、不恰当边框和过度动画等细节问题，加快设计判断、动效审计和界面方案比较。
+- **核心能力**：审查单个动效是否符合规则；审计代码库并生成优先级修复计划；识别适合加入动效的位置；为同一 UI 生成多个方案供比较
+- **适用场景**：适合设计师和前端工程师借助 AI 评审界面、改进 Web 动效、选择组件库或探索多个 UI 版本。
+- **关注事项**：通过 npx skills@latest add emilkowalski/skills 安装；面向支持 Agent Skills 的编码智能体；MIT 许可，尚无 GitHub Release。
+
+#### 项目概况
+
+- **仓库**：[emilkowalski/skills](https://github.com/emilkowalski/skills)
+- **Stars**：24,937
+- **主要语言**：未知
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-08-02T17:18:54Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +501
+
+---
+
+<a id="project-detail-63"></a>
+### 63. [xai-org/grok-build](https://github.com/xai-org/grok-build)
+
+[↖️ 返回表格中的 #63](#project-row-63)
+
+#### 中文分析
+
+- **项目是做什么的**：SpaceXAI 面向代码库操作的终端 AI 编码智能体、全屏 TUI 与可嵌入运行时。
+- **怎么做到的**：以 Rust 多 crate 架构实现 TUI、agent runtime、工具、工作区、沙箱和配置；支持交互、无头脚本/CI及 ACP 编辑器嵌入，并提供 macOS、Linux、Windows 预编译包。
+- **解决了什么问题**：在终端中统一完成代码理解、文件编辑、命令执行、网页搜索和长任务管理，并支持自动化及编辑器集成。
+- **核心能力**：全屏鼠标交互式 TUI；理解代码库并编辑文件、运行命令；网页搜索与长任务管理；无头模式和 ACP 嵌入
+- **适用场景**：适合希望在终端、CI 脚本或支持 ACP 的编辑器中使用 AI 编码代理的开发者。
+- **关注事项**：Apache-2.0 许可，第三方代码沿用原许可；源码构建需固定 Rust 工具链和 DotSlash；首次启动需浏览器认证，外部贡献不接受。
+
+#### 项目概况
+
+- **仓库**：[xai-org/grok-build](https://github.com/xai-org/grok-build)
+- **Stars**：24,131
+- **主要语言**：Rust
+- **Topics**：未标注
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-04T16:51:11Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +86
+
+---
+
+<a id="project-detail-64"></a>
+### 64. [gabime/spdlog](https://github.com/gabime/spdlog) 🟢
+
+[↖️ 返回表格中的 #64](#project-row-64)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 C++11 及以上项目的高速、跨平台日志库，可采用仅头文件或编译库方式集成。
+- **怎么做到的**：提供同步或异步、多线程或单线程 logger，并以可组合 sinks 输出到控制台、轮转或每日文件、syslog、Windows 事件日志、调试器和 Qt；日志级别可动态配置。
+- **解决了什么问题**：减少自行实现高性能日志、文件轮转、多目标输出、格式化、过滤和跨平台适配的工作量，并可通过编译版缩短构建时间。
+- **核心能力**：同步与异步日志；多 sink 独立格式和级别；轮转、每日、控制台及系统日志输出；运行时或编译时过滤与回溯缓冲
+- **适用场景**：适合需要高性能日志、跨平台输出、运行时调级和自定义 sink 的 C++ 应用、服务与 Qt 项目。
+- **关注事项**：要求 C++11 编译器；支持 Unix、Windows、macOS 与 Android，可使用 Header-only、编译库或多种包管理器安装；LICENSE 内容为 MIT。
+
+#### 项目概况
+
+- **仓库**：[gabime/spdlog](https://github.com/gabime/spdlog)
+- **Stars**：29,374
+- **主要语言**：C++
+- **Topics**：cpp、cpp11、header-only、logging、spdlog
+- **许可证**：NOASSERTION
+- **最近推送**：2026-07-24T13:24:39Z
+
+#### 热度与增长证据
+
+- GitHub Daily Trending 第 10 名，页面公开 10 stars today
+
+---
+
+<a id="project-detail-65"></a>
+### 65. [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
+
+[↖️ 返回表格中的 #65](#project-row-65)
+
+#### 中文分析
+
+- **项目是做什么的**：面向多种 AI 编程工具用户的专业智能体角色库，覆盖工程、运营及社区等领域。
+- **怎么做到的**：以包含身份、个性、核心使命、工作流、代码示例、交付物和成功指标的智能体文件组成；可通过跨平台原生应用或 Shell 安装器选择团队并安装到多种工具。
+- **解决了什么问题**：替代从空白提示词手工设计专业角色和流程的方式，降低组建多领域 AI 协作团队及维护角色配置的成本。
+- **核心能力**：按专业领域选择智能体；提供角色化工作流与交付标准；安装到多种 AI 工具；桌面应用自动更新
+- **适用场景**：适合需要工程、设计、DevOps、评审、社区运营等专项 AI 协作流程的个人和团队。
+- **关注事项**：角色集合持续增长；OpenCode 当前仅注册 119 个智能体，宜按 division 安装子集；MIT 许可证。
+
+#### 项目概况
+
+- **仓库**：[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
+- **Stars**：138,557
+- **主要语言**：Shell
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-07-30T21:06:53Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +177
 
 ---
 
 <a id="project-detail-66"></a>
-### 66. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) 🟢
+### 66. [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs)
 
 [↖️ 返回表格中的 #66](#project-row-66)
 
 #### 中文分析
 
-- **项目是做什么的**：面向 AI 智能体和软件开发者的 CLI 生态，用命令行适配层让各类软件可被智能体操作。
-- **怎么做到的**：以 Python 构建 CLI Hub，支持浏览、安装和管理社区 CLI；各软件通过专用 CLI harness 与配套 SKILL.md 暴露操作能力，注册表支持 pip、npm、brew 及系统工具等安装来源。
-- **解决了什么问题**：弥合智能体与原本面向人工 GUI 软件之间的操作鸿沟，减少为不同软件单独编写自动化集成的工作。
-- **核心能力**：发现、安装、更新及卸载社区 CLI；为软件生成或贡献 CLI harness；通过 Skills 编排智能体操作；覆盖创作、工程、知识管理及自动化工具
-- **适用场景**：适合希望让 Claude Code、Cursor、OpenClaw 等智能体操控现有软件的开发者和贡献者。
-- **关注事项**：Apache-2.0；不同 CLI 可能依赖对应桌面软件、服务或凭据；各适配器的平台支持和成熟度需逐项核对。
+- **项目是做什么的**：面向 Three.js 创作者与 AI 编程智能体的单图程序化三维模型重建流水线。
+- **怎么做到的**：从单张参考图生成 TypeScript THREE.Group 工厂，以图元、程序化着色器和生成几何重建；按 blockout 至优化的阶段迭代，由 Python 3.10+ 确定性脚本验证并以视觉审查门禁纠偏。
+- **解决了什么问题**：用可审查代码替代摄影测量、网格提取或下载素材包，降低单图重建可动画 Web 3D 对象的 Token 与人工验收成本。
+- **核心能力**：对象、角色与混合主体分类重建；细节清单和质量门禁；逐阶段视觉自纠正；生成枢轴、插槽及碰撞体层级
+- **适用场景**：适合在 Claude Code、Codex 或 OpenCode 中把物体参考图制作成浏览器可运行、可动画的 Three.js 模型。
+- **关注事项**：仅凭单图无法保证人物完全相似，必要时需更多视角；脚本要求 Python 3.10+；采用 Apache-2.0。
 
 #### 项目概况
 
-- **仓库**：[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-- **Stars**：46,573
+- **仓库**：[img2threejs/img2threejs](https://github.com/img2threejs/img2threejs)
+- **Stars**：9,612
 - **主要语言**：Python
-- **Topics**：未标注
+- **Topics**：3d、ai-agents、claude-code、computer-graphics、generative、image-to-3d、procedural-generation、threejs、typescript、webgl
 - **许可证**：Apache-2.0
-- **最近推送**：2026-08-03T09:29:17Z
+- **最近推送**：2026-08-03T05:24:58Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 312.6 Stars/天，候选中第 51 名
+- 实际快照 1 日 Stars 增量 +194
 
 ---
 
 <a id="project-detail-67"></a>
-### 67. [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) 🟢
+### 67. [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills)
 
 [↖️ 返回表格中的 #67](#project-row-67)
 
@@ -2045,631 +2066,51 @@
 #### 项目概况
 
 - **仓库**：[Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills)
-- **Stars**：33,109
+- **Stars**：33,319
 - **主要语言**：Python
 - **Topics**：codex-skills、nature、nature-skills
 - **许可证**：Apache-2.0
-- **最近推送**：2026-08-03T09:38:35Z
+- **最近推送**：2026-08-04T03:28:30Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 324.6 Stars/天，候选中第 50 名
+- 实际快照 1 日 Stars 增量 +210
 
 ---
 
 <a id="project-detail-68"></a>
-### 68. [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) 🟢
+### 68. [herdrdev/herdr](https://github.com/herdrdev/herdr) 🟢
 
 [↖️ 返回表格中的 #68](#project-row-68)
 
 #### 中文分析
 
-- **项目是做什么的**：面向长文档与长流程视觉解析任务的开源 OCR 模型，强调一次性长时程解析。
-- **怎么做到的**：可通过 Hugging Face Transformers 在 NVIDIA GPU 上推理，并支持 vLLM 与 SGLang 部署；SGLang 提供 OpenAI 兼容流式 API，批处理脚本可自动启动服务并处理图片目录或 PDF。
-- **解决了什么问题**：降低长文档 OCR 需要切分、多轮处理和手工串联解析步骤的成本。
-- **核心能力**：图片与 PDF 长流程解析；Transformers GPU 推理；vLLM 与 SGLang 服务化部署；OpenAI 兼容流式及并发批量请求
-- **适用场景**：适合需要解析长 PDF、批量图片或开展 OmniDocBench 评测的 OCR 研究与工程团队。
-- **关注事项**：MIT 许可；已测试 Python 3.12.3与 CUDA 12.9；依赖 NVIDIA GPU，Docker 镜像需按 GPU 平台选择。
+- **项目是做什么的**：运行在终端中的编程智能体多路复用运行时，面向同时管理多个编码智能体的开发者。
+- **怎么做到的**：以单个 Rust 二进制直接运行于现有终端，不依赖 Electron；使用真实终端窗格、持久会话和纯 socket API，支持智能体创建窗格、读取输出及相互等待，并可用插件扩展。
+- **解决了什么问题**：集中查看多个智能体的工作、阻塞和完成状态，避免终端散乱；分离后任务继续运行，会话重启后保留，可从其他终端或 SSH 恢复。
+- **核心能力**：多智能体终端窗格与状态总览；分离、重连和持久会话；键鼠分屏操作；面向智能体的 socket API 与插件扩展
+- **适用场景**：适合本地或 SSH 环境中并行运行 Claude Code、Codex 等编码智能体并长期保留工作会话。
+- **关注事项**：单 Rust 二进制，可通过安装脚本、Homebrew、mise 或 Releases 安装；Windows 支持为 beta；当前版本 v0.8.0，采用 Apache-2.0。
 
 #### 项目概况
 
-- **仓库**：[baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)
-- **Stars**：21,903
-- **主要语言**：Python
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-07-29T04:37:03Z
+- **仓库**：[herdrdev/herdr](https://github.com/herdrdev/herdr)
+- **Stars**：24,390
+- **主要语言**：Rust
+- **Topics**：agent、agent-orchestration、ai、ai-agents、claude-code、cli、codex、coding-agents、developer-tools、devtools、multiplexer、rust、terminal、terminal-multiplexer、terminal-ui、tmux、tui、workspace-manager
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-04T23:18:56Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 466.0 Stars/天，候选中第 29 名
+- 实际快照 1 日 Stars 增量 +345
 
 ---
 
 <a id="project-detail-69"></a>
-### 69. [openai/codex-security](https://github.com/openai/codex-security) 🟢
+### 69. [openai/codex](https://github.com/openai/codex)
 
 [↖️ 返回表格中的 #69](#project-row-69)
-
-#### 中文分析
-
-- **项目是做什么的**：面向开发者与 DevSecOps 团队的 Codex Security CLI 和 TypeScript SDK，用于代码漏洞治理。
-- **怎么做到的**：通过 CLI 或 TypeScript SDK 执行扫描、验证和修复；保存扫描历史并按根因比较前后结果；支持 API Key 的 CI 扫描，以及官方容器和 Docker Compose 批量扫描固定 Git 修订。
-- **解决了什么问题**：减少漏洞发现、复核、修复及前后扫描结果追踪的人工成本，并支持将安全检查纳入 CI。
-- **核心能力**：发现、验证及修复代码漏洞；按根因对比扫描结果；CLI 与 TypeScript SDK 集成；容器化、可恢复的多仓库批量扫描
-- **适用场景**：适合开发者本地审计代码，以及安全团队在 CI 或多仓库流程中持续扫描。
-- **关注事项**：Apache-2.0；需 Codex Security 访问权限、Python 3.10+及受支持的 Node.js 版本；CI 需 OPENAIAPIKEY 或 CODEXAPIKEY。
-
-#### 项目概况
-
-- **仓库**：[openai/codex-security](https://github.com/openai/codex-security)
-- **Stars**：8,403
-- **主要语言**：TypeScript
-- **Topics**：ai-security、application-security、cli、code-scanning、codex、codex-security、cybersecurity、devsecops、nodejs、npm、openai、sdk、security、typescript、vulnerability-scanning
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-04T00:41:27Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 382.0 Stars/天，候选中第 38 名
-
----
-
-<a id="project-detail-70"></a>
-### 70. [anthropics/claude-code](https://github.com/anthropics/claude-code) 🟢
-
-[↖️ 返回表格中的 #70](#project-row-70)
-
-#### 中文分析
-
-- **项目是做什么的**：面向开发者的终端编程智能体，可理解代码库并通过自然语言协助完成软件开发工作。
-- **怎么做到的**：在终端或 IDE 中进入项目目录运行，也可在 GitHub 通过 @claude 使用；智能体读取代码库并执行常规任务、解释复杂代码和处理 Git 工作流，插件可扩展命令与 Agent。
-- **解决了什么问题**：减少开发者手动浏览代码、执行重复任务、理解复杂实现和操作 Git 工作流的时间。
-- **核心能力**：理解并操作项目代码库；执行常规开发任务；解释复杂代码；处理 Git 工作流并通过插件扩展
-- **适用场景**：适合希望在终端、IDE 或 GitHub 中用自然语言完成代码理解和开发工作的程序员。
-- **关注事项**：仓库未标注许可证；npm 安装已弃用，应使用官方推荐方式；会收集使用、对话及反馈数据，需核对隐私政策。
-
-#### 项目概况
-
-- **仓库**：[anthropics/claude-code](https://github.com/anthropics/claude-code)
-- **Stars**：140,145
-- **主要语言**：Python
-- **Topics**：未标注
-- **许可证**：未标注
-- **最近推送**：2026-08-04T00:14:23Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 265.4 Stars/天，候选中第 63 名
-
----
-
-<a id="project-detail-71"></a>
-### 71. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) 🟢
-
-[↖️ 返回表格中的 #71](#project-row-71)
-
-#### 中文分析
-
-- **项目是做什么的**：面向多市场投资研究者的 LLM 自选股分析、策略问答与自动报告系统。
-- **怎么做到的**：以 Python、FastAPI 和 Web/桌面工作台聚合多市场行情、技术指标、新闻及基本面数据，调用多种云端或 Ollama 模型分析；支持 GitHub Actions、Docker、本地定时任务与多渠道推送。
-- **解决了什么问题**：替代人工搜集行情、新闻并逐股撰写报告的流程，降低跨市场日常复盘、策略问答、报告分发和服务器运维成本。
-- **核心能力**：分析 A股、港股、美股、日股、韩股、台股及 ETF；生成决策仪表盘、评分、点位与风险警报；提供多策略 Agent 问股、回测和持仓管理；自动定时运行并推送至多种渠道
-- **适用场景**：适合个人投资研究者或团队建立每日自选股复盘、事件跟踪、策略问答和报告推送工作流。
-- **关注事项**：至少配置一个 AI 模型渠道、自选股及通知渠道；免费行情源稳定性不保证；仅供学习研究；MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
-- **Stars**：59,957
-- **主要语言**：Python
-- **Topics**：a-stock、ai-agent、aigc、llm、quant、quantitative-finance、quantitative-trading
-- **许可证**：MIT
-- **最近推送**：2026-08-03T17:45:31Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 291.1 Stars/天，候选中第 55 名
-
----
-
-<a id="project-detail-72"></a>
-### 72. [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) 🟢
-
-[↖️ 返回表格中的 #72](#project-row-72)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 AI 编程智能体的全本地预索引代码知识图谱，为复杂代码库提供精准语义上下文。
-- **怎么做到的**：CLI 为项目构建本地 .codegraph/ 图谱，提取符号、调用边和依赖并进行跨文件解析；文件变更时自动同步，通过 MCP 接入 Claude Code、Codex、Cursor、Gemini 等智能体。
-- **解决了什么问题**：替代智能体依赖 grep、逐文件读取并反复推导调用链的过程，减少工具调用、上下文 Token、成本及变更影响分析时间。
-- **核心能力**：构建符号、调用关系与依赖图谱；返回相关源码和跨符号调用路径；分析代码变更影响范围；监听增删改并自动保持索引同步
-- **适用场景**：适合使用多种 AI 编程工具维护大型或依赖复杂代码库的个人与开发团队。
-- **关注事项**：需安装 CLI，并分别配置智能体和初始化每个项目；索引保存在本地；托管平台仍处于早期测试阶段；MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
-- **Stars**：64,320
-- **主要语言**：C
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-08-01T21:48:46Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 324.8 Stars/天，候选中第 49 名
-
----
-
-<a id="project-detail-73"></a>
-### 73. [666ghj/MiroFish](https://github.com/666ghj/MiroFish) 🟢
-
-[↖️ 返回表格中的 #73](#project-row-73)
-
-#### 中文分析
-
-- **项目是做什么的**：面向决策推演与创意探索的多智能体群体模拟和预测引擎。
-- **怎么做到的**：从报告、新闻等种子材料抽取实体与关系，构建 GraphRAG、个体及群体记忆；生成具有人格和行为逻辑的智能体并行模拟，以动态时间记忆演化，最后由 ReportAgent 分析环境并生成报告。
-- **解决了什么问题**：让用户在数字沙盒中低风险测试政策、公关、金融信号或故事假设，减少现实试错，并观察个体互动产生的群体演化。
-- **核心能力**：从种子材料构建知识图谱和记忆；生成并配置多种人格智能体；运行双平台并行社会模拟；生成预测报告并与角色或 ReportAgent 深度交互
-- **适用场景**：适合政策和舆情推演、金融与社会趋势探索，以及小说结局等创意情景模拟。
-- **关注事项**：源码部署需 Node.js 18+、Python 3.11至3.12及 uv；也支持 Docker，开放前后端端口；AGPL-3.0。
-
-#### 项目概况
-
-- **仓库**：[666ghj/MiroFish](https://github.com/666ghj/MiroFish)
-- **Stars**：69,893
-- **主要语言**：Python
-- **Topics**：agent-memory、financial-forecasting、future-prediction、knowledge-graph、llms、multi-agent-simulation、public-opinion-analysis、python3、social-prediction、swarm-intelligence
-- **许可证**：AGPL-3.0
-- **最近推送**：2026-08-03T10:19:15Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 278.5 Stars/天，候选中第 57 名
-
----
-
-<a id="project-detail-74"></a>
-### 74. [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) 🟢
-
-[↖️ 返回表格中的 #74](#project-row-74)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 OpenAI Codex／ChatGPT 桌面应用用户的外部启动器、供应商管理与界面增强工具。
-- **怎么做到的**：以 Rust、本地辅助服务和 Chromium DevTools Protocol 工作，不修改 app.asar；管理官方登录、兼容 API 与聚合供应商，通过本地代理转换 Chat Completions/Responses，并提供会话和脚本管理。
-- **解决了什么问题**：简化桌面 Codex 的供应商切换、模型与上下文配置、会话维护和界面操作，避免直接修改官方应用安装文件。
-- **核心能力**：切换官方、混合 API、纯 API 及聚合供应商；执行协议转换、故障转移和轮转；管理会话、模型、MCP、Skill 与 Plugin；提供界面增强、诊断和更新
-- **适用场景**：适合需要在 Windows 或 macOS 上管理多个模型供应商并增强 Codex 桌面体验的用户。
-- **关注事项**：依赖官方桌面应用；真实 API Key 保存在本机；部分注入设置需重启；macOS 包可能未签名或公证；AGPL-3.0。
-
-#### 项目概况
-
-- **仓库**：[BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus)
-- **Stars**：27,693
-- **主要语言**：Rust
-- **Topics**：未标注
-- **许可证**：AGPL-3.0
-- **最近推送**：2026-08-03T10:32:46Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 307.7 Stars/天，候选中第 53 名
-
----
-
-<a id="project-detail-75"></a>
-### 75. [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) 🟢
-
-[↖️ 返回表格中的 #75](#project-row-75)
-
-#### 中文分析
-
-- **项目是做什么的**：面向复杂代码库和多模型用户的编程智能体工作台，为 OpenCode 与 Codex 提供不同功能版本。
-- **怎么做到的**：TypeScript 项目提供 OpenCode Ultimate 与 Codex Light 两版；Ultimate 编排 11 个智能体、54+ 生命周期钩子及内置 MCP，Light 通过 Codex 插件安装规则、循环、LSP、代码图谱等组件。
-- **解决了什么问题**：减少用户在 Claude、Codex 和开源模型间手工配置工作流、认证、工具及智能体协作的负担，让长任务能够持续执行。
-- **核心能力**：编排多模型和多智能体工作流；提供 Team Mode、ultrawork 与持续循环；集成 MCP、LSP、代码图谱和结构化搜索；按订阅与服务商配置模型
-- **适用场景**：适合在复杂代码库中使用 OpenCode 的重度用户，或希望增强 Codex CLI 工作流的开发者。
-- **关注事项**：两版能力差异明显，Codex Light 不含智能体编排；项目正在多 Harness 重构；涉及服务商认证；许可证未明确断言。
-
-#### 项目概况
-
-- **仓库**：[code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent)
-- **Stars**：67,161
-- **主要语言**：TypeScript
-- **Topics**：ai、ai-agents、anthropic、chatgpt、claude、claude-skills、codex、cursor、gemini、ide、openai、opencode、orchestration、tui、typescript
-- **许可证**：NOASSERTION
-- **最近推送**：2026-08-04T03:08:52Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 275.2 Stars/天，候选中第 60 名
-
----
-
-<a id="project-detail-76"></a>
-### 76. [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) 🟢
-
-[↖️ 返回表格中的 #76](#project-row-76)
-
-#### 中文分析
-
-- **项目是做什么的**：面向多种 AI 智能体的本地持久记忆系统，用于跨会话保存和恢复项目上下文。
-- **怎么做到的**：通过会话生命周期钩子捕获工具观察，生成语义摘要并注入后续会话；Bun 管理本地 HTTP Worker，SQLite 保存会话与摘要，Chroma 提供向量检索，MCP 采用索引、时间线、详情三层查询。
-- **解决了什么问题**：解决智能体在重连或新会话中遗忘项目历史的问题，减少重复解释、全量加载历史和无关上下文造成的 Token 消耗。
-- **核心能力**：自动捕获并压缩会话观察；按项目、类型和日期搜索历史；分层检索索引、时间线与完整记录；控制敏感内容排除和上下文注入
-- **适用场景**：适合长期使用 Claude Code、Codex、Gemini、OpenCode 等智能体维护项目的开发者。
-- **关注事项**：要求 Node.js 20+，Bun 与 uv 可自动安装；本地使用 SQLite 和 Chroma；需通过专用安装器注册钩子；Apache-2.0。
-
-#### 项目概况
-
-- **仓库**：[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
-- **Stars**：89,448
-- **主要语言**：JavaScript
-- **Topics**：ai、ai-agents、ai-memory、anthropic、artificial-intelligence、chromadb、claude、claude-agent-sdk、claude-agents、claude-code、claude-code-plugin、claude-skills、embeddings、long-term-memory、mem0、memory-engine、openmemory、rag、sqlite、supermemory
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-03T22:56:08Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 264.6 Stars/天，候选中第 64 名
-
----
-
-<a id="project-detail-77"></a>
-### 77. [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) 🟢
-
-[↖️ 返回表格中的 #77](#project-row-77)
-
-#### 中文分析
-
-- **项目是做什么的**：面向代码智能体和知识工作者的自维护 Wiki CLI，生成由用户持有、供智能体读取的关联文档。
-- **怎么做到的**：文档智能体读取代码库或个人连接源，综合生成带链接和 Mermaid 图的 Markdown Wiki；支持多模型供应商，通过 GitHub Actions、GitLab CI 或 Bitbucket Pipelines持续更新，并提供本地图谱可视化器。
-- **解决了什么问题**：替代人工持续整理代码库及个人知识文档的流程，缓解文档过时、知识分散和智能体缺少稳定项目记忆的问题。
-- **核心能力**：生成代码库或个人知识 Wiki；接入本地 Git、Notion、Slack、Gmail、X 等来源；在 CI 中自动更新并提交文档；以交互节点图浏览 Markdown
-- **适用场景**：适合希望自动维护仓库文档的团队，以及将多来源个人知识整理为本地 Wiki 的用户。
-- **关注事项**：需 Node.js 和模型供应商配置；部分连接器需 OAuth 或 API Key；可视化页面依赖公共 CDN 网络；MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[langchain-ai/openwiki](https://github.com/langchain-ai/openwiki)
-- **Stars**：14,027
-- **主要语言**：TypeScript
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-08-04T01:37:01Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 326.2 Stars/天，候选中第 48 名
-
----
-
-<a id="project-detail-78"></a>
-### 78. [karpathy/autoresearch](https://github.com/karpathy/autoresearch) 🟢
-
-[↖️ 返回表格中的 #78](#project-row-78)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 LLM 研究实验者的单 GPU 自动研究基线，让 AI 智能体持续改进 nanochat 训练方案。
-- **怎么做到的**：固定 prepare.py 的数据准备和评估工具，由智能体仅修改包含 GPT、Muon+AdamW 与训练循环的 train.py；每轮训练固定 5 分钟，以验证集 bits per byte 判断保留或丢弃改动，program.md 由人编排。
-- **解决了什么问题**：替代研究者手工修改训练代码、运行短实验和筛选结果的重复循环，使单 GPU 能在无人值守时连续探索架构与超参数。
-- **核心能力**：由智能体修改模型、优化器和超参数；执行固定时长、可审查的单文件实验；按 val bpb 自动比较结果；持续记录并保留或撤销实验改动
-- **适用场景**：适合拥有单张 NVIDIA GPU、希望研究小型 GPT 训练或设计自主研究智能体流程的实验者。
-- **关注事项**：需 Python 3.10+ 和单张 NVIDIA GPU，已在 H100 测试；不同硬件结果不可直接比较；不支持分布式训练；许可证未标注。
-
-#### 项目概况
-
-- **仓库**：[karpathy/autoresearch](https://github.com/karpathy/autoresearch)
-- **Stars**：92,946
-- **主要语言**：Python
-- **Topics**：未标注
-- **许可证**：未标注
-- **最近推送**：2026-03-26T00:07:37Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 615.5 Stars/天，候选中第 19 名
-
----
-
-<a id="project-detail-79"></a>
-### 79. [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) 🟢
-
-[↖️ 返回表格中的 #79](#project-row-79)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 AI 工具研究者和开发者的资料集合，汇集多款产品的系统提示词、内部工具及模型信息。
-- **怎么做到的**：输入仅表明仓库集中整理 Augment Code、Claude Code、Cursor、Devin、Replit、Windsurf、Xcode 等大量 AI 工具资料；具体采集、校验、更新机制及目录结构需核对项目文档。
-- **解决了什么问题**：集中提供分散于不同 AI 产品的提示词与工具资料，方便进行产品研究、安全分析或智能体设计参考。
-- **核心能力**：汇集多款 AI 工具的系统提示词；整理内部工具和模型资料；覆盖编程、搜索、生产力及应用生成类产品
-- **适用场景**：适合研究 AI 产品行为、提示词设计和提示词泄露风险的开发者、安全人员及分析者。
-- **关注事项**：资料来源、完整性、准确性和使用边界需逐项核对；README 特别提示提示词提取安全风险；GPL-3.0。
-
-#### 项目概况
-
-- **仓库**：[x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
-- **Stars**：142,548
-- **主要语言**：未知
-- **Topics**：ai、bolt、cluely、copilot、cursor、cursorai、devin、github-copilot、lovable、open-source、perplexity、replit、system-prompts、trae、trae-ai、trae-ide、v0、vscode、windsurf、windsurf-ai
-- **许可证**：GPL-3.0
-- **最近推送**：2026-07-31T16:58:35Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 275.7 Stars/天，候选中第 59 名
-
----
-
-<a id="project-detail-80"></a>
-### 80. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) 🟢
-
-[↖️ 返回表格中的 #80](#project-row-80)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 AI 编程智能体和视频作者的开源 HTML 视频框架，将网页式创作确定性渲染为 MP4。
-- **怎么做到的**：用 HTML、CSS、媒体和可寻址动画描述作品，通过 CLI 进行检查、预览和渲染；提供技能路由与多类创作工作流，可组合 GSAP、Lottie、Three.js、Anime.js、WAAPI 等动画机制。
-- **解决了什么问题**：让熟悉 Web 技术或使用智能体的创作者无需传统视频时间线工具，即可用代码生成可复现的视频、动效和演示内容。
-- **核心能力**：将 HTML、CSS 和媒体确定性渲染为 MP4；制作产品视频、讲解、字幕、动效和音乐视频；创建交互式幻灯片；从 Remotion 组合迁移至 HTML
-- **适用场景**：适合用 Codex、Claude Code、Cursor 等智能体制作营销视频、技术讲解、动态图形或演示文稿。
-- **关注事项**：需 Node/npm 安装 CLI 与技能；不同技能安装方式和版本新鲜度有差异；部分工作流可能使用外部媒体；Apache-2.0。
-
-#### 项目概况
-
-- **仓库**：[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
-- **Stars**：39,364
-- **主要语言**：TypeScript
-- **Topics**：ai、animation、ffmpeg、framework、gsap、html、mcp、puppeteer、rendering、typescript、video
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-04T03:14:11Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 267.8 Stars/天，候选中第 62 名
-
----
-
-<a id="project-detail-81"></a>
-### 81. [stablyai/orca](https://github.com/stablyai/orca) 🟢
-
-[↖️ 返回表格中的 #81](#project-row-81)
-
-#### 中文分析
-
-- **项目是做什么的**：面向同时使用多个编码智能体的开发者的 ADE，用于统一编排、监控和审查并行智能体工作。
-- **怎么做到的**：以独立 Git worktree 隔离并行智能体，集成 Ghostty/WebGL 终端、VS Code 编辑器与 Chromium 设计模式；支持 SSH 远端、CLI 自动化，并原生连接 GitHub、Linear。
-- **解决了什么问题**：减少多智能体并行开发中的终端切换、上下文分散、任务跟踪和差异审查成本，并支持从手机远程干预。
-- **核心能力**：并行创建和比较隔离 worktree；监控、追问及标注智能体差异；远程 SSH 编辑与端口转发；通过 CLI 编排工作流
-- **适用场景**：适合使用 Codex、Claude Code 等 CLI 智能体的开发者，在桌面、手机或 VPS 上并行开发和审查。
-- **关注事项**：支持 macOS、Windows、Linux、iOS 和 Android；智能体订阅由用户自备；MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[stablyai/orca](https://github.com/stablyai/orca)
-- **Stars**：36,746
-- **主要语言**：TypeScript
-- **Topics**：ade、agent-ide、ai-agents、claude-code、cli、codex、cursor-agent、devtools、ghostty、ide、mobile-app、opencode、orchestration、parallel-agents、pi、terminal、worktrees、yc-backed
-- **许可证**：MIT
-- **最近推送**：2026-08-04T03:12:59Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 262.5 Stars/天，候选中第 65 名
-
----
-
-<a id="project-detail-82"></a>
-### 82. [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) 🟢
-
-[↖️ 返回表格中的 #82](#project-row-82)
-
-#### 中文分析
-
-- **项目是做什么的**：面向研究者的 Claude Code 学术技能套件，以人机协作方式覆盖调研、写作、评审、修订和定稿。
-- **怎么做到的**：由多智能体分阶段流水线执行研究、论文写作和多视角评审，设置完整性阻断检查、来源信任链和可选逐声明引用审计；可借助 Pandoc、LaTeX 与 tectonic 导出。
-- **解决了什么问题**：代办文献搜寻、引文格式化、数据核验和逻辑检查，降低引用幻觉与机器化文风风险，但不替代研究者判断。
-- **核心能力**：多模式深度研究与文献综述；多结构论文规划和修订；多视角量表评审；引用定位、来源追踪与声明审计
-- **适用场景**：适合在 Claude Code CLI、VS Code 或 JetBrains 中开展论文研究、写作、复审及格式转换的研究者。
-- **关注事项**：要求 Claude Code v3.7.0+；DOCX/PDF 输出可能依赖 Pandoc、LaTeX、tectonic；仓库许可证字段不明确，需核对授权。
-
-#### 项目概况
-
-- **仓库**：[Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
-- **Stars**：40,752
-- **主要语言**：Python
-- **Topics**：academic-pipeline、academic-writing、ai-research、claude、claude-code、literature-review、peer-review、prompt-engineering
-- **许可证**：NOASSERTION
-- **最近推送**：2026-08-04T02:33:40Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 256.3 Stars/天，候选中第 67 名
-
----
-
-<a id="project-detail-83"></a>
-### 83. [unicity-aos/aos-ce](https://github.com/unicity-aos/aos-ce) 🟢
-
-[↖️ 返回表格中的 #83](#project-row-83)
-
-#### 中文分析
-
-- **项目是做什么的**：面向需要可检查、可组合智能体环境的用户与开发者的开放式智能体操作系统社区版。
-- **怎么做到的**：通过 aos CLI、HTTP API、固定运行时和 21 个版本化 capsules 构建产品环境；以签名元数据、兼容性清单、自愈门禁和审计证明控制安装升级，并以 MCP 连接客户端。
-- **解决了什么问题**：统一智能体运行时、能力组件、分发和审批边界，降低环境不可审计、升级不一致及扩展权限过大的风险。
-- **核心能力**：初始化、迁移、更新和守护进程管理；组合 least-privilege capsules；为 Codex、Claude、Grok 提供 MCP 边缘；发布校验与 Unicity Audit
-- **适用场景**：适合构建智能体 harness、连接器、服务或元 harness，并要求运行环境可治理和可追溯的团队。
-- **关注事项**：发行版固定为 Unicity CE；不同系统使用原生审批界面；许可证描述为双许可证，具体组合需核对项目文件。
-
-#### 项目概况
-
-- **仓库**：[unicity-aos/aos-ce](https://github.com/unicity-aos/aos-ce)
-- **Stars**：8,575
-- **主要语言**：Rust
-- **Topics**：未标注
-- **许可证**：Apache-2.0
-- **最近推送**：2026-07-31T23:07:02Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 372.8 Stars/天，候选中第 40 名
-
----
-
-<a id="project-detail-84"></a>
-### 84. [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) 🟢
-
-[↖️ 返回表格中的 #84](#project-row-84)
-
-#### 中文分析
-
-- **项目是做什么的**：面向命令行开发者的开源 Gemini 智能体，可在终端中理解代码、编辑文件并自动化开发任务。
-- **怎么做到的**：以 TypeScript CLI 调用 Gemini 模型，内置搜索 grounding、文件、Shell 和网页工具；通过 MCP 扩展，并支持脚本化 JSON/流式 JSON、GEMINI.md 上下文及 GitHub 工作流。
-- **解决了什么问题**：让开发者无需离开终端即可分析大型代码库、生成和调试代码，并自动处理 PR、Issue 与运维脚本。
-- **核心能力**：代码理解、生成和自然语言调试；多模态应用生成；MCP 工具扩展；GitHub 审查、Issue 分类及非交互自动化
-- **适用场景**：适合个人开发者、企业团队及 CI 工作流，用于交互式编码、代码审查和批量自动化。
-- **关注事项**：需 Google OAuth、Gemini API Key 或 Vertex AI；不同方式有配额或计费要求；Apache-2.0 许可证。
-
-#### 项目概况
-
-- **仓库**：[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
-- **Stars**：106,341
-- **主要语言**：TypeScript
-- **Topics**：ai、ai-agents、cli、gemini、gemini-api、mcp-client、mcp-server
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-04T01:16:39Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 224.3 Stars/天，候选中第 90 名
-
----
-
-<a id="project-detail-85"></a>
-### 85. [earendil-works/pi](https://github.com/earendil-works/pi) 🟢
-
-[↖️ 返回表格中的 #85](#project-row-85)
-
-#### 中文分析
-
-- **项目是做什么的**：面向智能体开发者的 TypeScript 工具包，提供统一 LLM API、智能体运行时、TUI 与交互式编码 CLI。
-- **怎么做到的**：采用 monorepo 拆分多供应商 LLM API、带工具调用和状态管理的运行时、差分渲染终端 UI 与编码智能体；发布版可构建 Bun 独立可执行文件。
-- **解决了什么问题**：统一不同模型供应商接入和智能体循环基础设施，减少自行搭建终端编码智能体、工具调用与状态管理的工作。
-- **核心能力**：统一 OpenAI、Anthropic、Google 等模型 API；工具调用与状态管理；交互式编码 CLI；差分渲染 TUI
-- **适用场景**：适合开发自定义编码智能体、终端助手或复用多模型运行时与 UI 组件的工程师。
-- **关注事项**：默认继承启动用户的文件、进程、网络及凭据权限；强隔离需 Docker、微型虚拟机或沙箱；MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[earendil-works/pi](https://github.com/earendil-works/pi)
-- **Stars**：83,031
-- **主要语言**：TypeScript
-- **Topics**：未标注
-- **许可证**：MIT
-- **最近推送**：2026-08-03T22:50:31Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 230.6 Stars/天，候选中第 83 名
-
----
-
-<a id="project-detail-86"></a>
-### 86. [xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer) 🟢
-
-[↖️ 返回表格中的 #86](#project-row-86)
-
-#### 中文分析
-
-- **项目是做什么的**：面向转型工程师、AI 创业者和企业交付人员的中文 FDE 入门与客户价值交付指南。
-- **怎么做到的**：基于一手材料、招聘信息、行业分析及实践者经验，按找问题、赢客户、部署、续约、扩收和规模化复制组织章节，并汇编 112 个案例与出处索引。
-- **解决了什么问题**：系统解释 FDE 的职责和完整交付路径，减少读者理解岗位、规划转型及探索企业 AI 落地所需的检索成本。
-- **核心能力**：解释 FDE 起源与岗位定义；梳理端到端客户交付方法；汇总 112 个案例；提供指标、职业道德和资料出处
-- **适用场景**：适合考虑转型 FDE 的工程师，以及研究企业 AI 落地、客户成功和规模化交付的创业者。
-- **关注事项**：项目为阅读资料而非软件；仅授权免费阅读与非商业分享，商业使用须获作者书面许可。
-
-#### 项目概况
-
-- **仓库**：[xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer)
-- **Stars**：2,157
-- **主要语言**：未知
-- **Topics**：未标注
-- **许可证**：未标注
-- **最近推送**：2026-07-31T13:44:39Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 431.4 Stars/天，候选中第 32 名
-
----
-
-<a id="project-detail-87"></a>
-### 87. [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) 🟢
-
-[↖️ 返回表格中的 #87](#project-row-87)
-
-#### 中文分析
-
-- **项目是做什么的**：面向底层推理研究和资源受限实验的纯 C99 Kimi K3 CPU 推理引擎，可在低内存设备运行超大模型。
-- **怎么做到的**：将稠密主干按预算常驻或流式读取，1.45 TB 路由专家不驻留内存而直接以打包 4-bit 形式计算；使用 safetensors、缓存、AVX2/FMA、OpenMP 和 ODIRECT。
-- **解决了什么问题**：把原本依赖集群或 GPU 的 2.78 万亿参数模型推理降至单 CPU、约 8.24 GB 峰值内存，并保证各内存预算输出一致。
-- **核心能力**：纯 C99 单 CPU 推理；主干流式加载与专家缓存；4-bit 打包权重直接计算；参考模型与完整张量图测试
-- **适用场景**：适合研究超大模型内存优化、CPU 推理和底层算子的开发者，不适合追求高吞吐的实时应用。
-- **关注事项**：需 Linux x86-64、AVX2/FMA、至少 8 GB RAM 和约 1.7 TB 空间；完整运行需下载 1.56 TB 检查点；Apache-2.0。
-
-#### 项目概况
-
-- **仓库**：[FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c)
-- **Stars**：1,295
-- **主要语言**：C
-- **Topics**：avx2、c99、cpu-inference、deep-learning、from-scratch、inference-engine、kimi-k3、linear-attention、llm、llm-inference、machine-learning、memory-efficient、mixture-of-experts、moe、mxfp4、quantization、simd、systems-programming、transformer、zero-dependencies
-- **许可证**：Apache-2.0
-- **最近推送**：2026-08-01T11:41:49Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 431.7 Stars/天，候选中第 31 名
-
----
-
-<a id="project-detail-88"></a>
-### 88. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) 🟢
-
-[↖️ 返回表格中的 #88](#project-row-88)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 Claude Code 用户的最佳实践与案例资料库，帮助从氛围编程转向结构化智能体工程。
-- **怎么做到的**：以文档和示例整理 Agents、Commands、Skills、Hooks、MCP、设置和记忆机制，并归纳 Research→Plan→Execute→Review→Ship 工作流及跨模型 Plugin、MCP、Router 方案。
-- **解决了什么问题**：减少用户自行搜集 Claude Code 配置、编排模式和生态工具的时间，帮助建立可复用、可审查的开发流程。
-- **核心能力**：Claude Code 功能与配置指南；Command→Agent→Skill 编排示例；开发工作流索引；跨模型协作方案汇总
-- **适用场景**：适合学习或改进 Claude Code 项目配置、多智能体编排、代码评审与跨模型工作流的开发者。
-- **关注事项**：内容包含大量外部项目和动态功能信息，采用前应核对 Claude 官方文档及对应实现；仓库为 MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
-- **Stars**：63,954
-- **主要语言**：HTML
-- **Topics**：agentic-ai、agentic-coding、agentic-engineering、agentic-workflow、ai、ai-agents、anthropic、best-practices、boris、claude、claude-ai、claude-code、claude-code-agents、claude-code-best-practices、claude-code-commands、claude-code-skills、context-engineering、pakistan、pakistani-developer、vibe-coding
-- **许可证**：MIT
-- **最近推送**：2026-08-03T18:57:33Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 230.9 Stars/天，候选中第 82 名
-
----
-
-<a id="project-detail-89"></a>
-### 89. [openai/codex](https://github.com/openai/codex) 🟢
-
-[↖️ 返回表格中的 #89](#project-row-89)
 
 #### 中文分析
 
@@ -2683,312 +2124,138 @@
 #### 项目概况
 
 - **仓库**：[openai/codex](https://github.com/openai/codex)
-- **Stars**：103,674
+- **Stars**：103,929
 - **主要语言**：Rust
 - **Topics**：未标注
 - **许可证**：Apache-2.0
-- **最近推送**：2026-08-04T02:31:30Z
+- **最近推送**：2026-08-05T00:40:32Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 216.9 Stars/天，候选中第 93 名
+- 实际快照 1 日 Stars 增量 +255
 
 ---
 
-<a id="project-detail-90"></a>
-### 90. [microsoft/markitdown](https://github.com/microsoft/markitdown) 🟢
+<a id="project-detail-70"></a>
+### 70. [anthropics/skills](https://github.com/anthropics/skills)
 
-[↖️ 返回表格中的 #90](#project-row-90)
+[↖️ 返回表格中的 #70](#project-row-70)
 
 #### 中文分析
 
-- **项目是做什么的**：面向 LLM 和文本分析流水线的 Python 文档转换工具，将多种文件及办公格式转为结构化 Markdown。
-- **怎么做到的**：按格式使用可选转换器提取标题、列表、表格和链接；支持 CLI、管道与 Python API，并可通过第三方插件、LLM Vision、Azure Document Intelligence 或 Content Understanding 扩展。
-- **解决了什么问题**：统一 PDF、Office、图片、音频、网页等异构内容的文本化入口，减少为 LLM 分别编写解析器和清洗结构的成本。
-- **核心能力**：转换 PDF、Office、HTML、ZIP、EPub 等；图片 OCR 与音频转写；按格式安装可选依赖；插件及 Azure 云端增强
-- **适用场景**：适合构建知识库摄取、RAG、文档检索和其他需要 Markdown 输入的 LLM 或文本分析流程。
-- **关注事项**：要求 Python 3.10+；云端增强会产生 Azure API 费用；进程权限决定可访问资源，非可信输入需隔离；MIT 许可证。
+- **项目是做什么的**：Anthropic 提供的 Claude Agent Skills 示例与参考仓库，面向技能开发者和 Claude 用户。
+- **怎么做到的**：每个 Skill 以独立目录组织，包含带 YAML frontmatter 的 SKILL.md、指令、脚本与资源；Claude 按任务动态加载，可通过 Claude Code 插件市场、Claude.ai 或 API 使用。
+- **解决了什么问题**：为可重复的专业任务提供标准化封装范例，降低自定义 Claude 技能设计和组织成本。
+- **核心能力**：展示创意、技术及企业工作流技能；提供技能模板与实现模式；支持 Claude Code 插件安装；支持 Claude API 上传自定义技能
+- **适用场景**：适合希望学习、安装或开发 Claude Skills 的个人、团队及工具开发者。
+- **关注事项**：仓库整体未标注统一许可证；多数技能为 Apache-2.0，部分文档技能仅 source available；关键任务前应充分测试。
 
 #### 项目概况
 
-- **仓库**：[microsoft/markitdown](https://github.com/microsoft/markitdown)
-- **Stars**：171,256
+- **仓库**：[anthropics/skills](https://github.com/anthropics/skills)
+- **Stars**：166,255
 - **主要语言**：Python
-- **Topics**：autogen、autogen-extension、langchain、markdown、microsoft-office、openai、pdf
-- **许可证**：MIT
-- **最近推送**：2026-07-29T18:18:09Z
+- **Topics**：agent-skills
+- **许可证**：未标注
+- **最近推送**：2026-07-24T20:12:36Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 272.3 Stars/天，候选中第 61 名
+- 实际快照 1 日 Stars 增量 +198
 
 ---
 
-<a id="project-detail-91"></a>
-### 91. [thebuggeddev/anatomy](https://github.com/thebuggeddev/anatomy) 🟢
+<a id="project-detail-71"></a>
+### 71. [santifer/career-ops](https://github.com/santifer/career-ops)
 
-[↖️ 返回表格中的 #91](#project-row-91)
+[↖️ 返回表格中的 #71](#project-row-71)
 
 #### 中文分析
 
-- **项目是做什么的**：面向人体解剖学习与浏览的交互式 3D 探索器，项目描述称使用 three.js 构建。
-- **怎么做到的**：现有 README 主要描述 vinext 全栈模板：代码位于 app/，可选接入 Cloudflare D1、R2 与 Drizzle，并支持托管环境身份请求头和 ChatGPT 登录辅助函数。
-- **解决了什么问题**：项目描述表明其用于交互式探索人体解剖；输入未提供具体解剖数据、交互流程或教学功能细节，建议核对项目文档。
-- **核心能力**：交互式 3D 人体解剖探索；可选 Cloudflare D1 与 R2 绑定；可选 ChatGPT 登录；支持本地开发和构建验证
-- **适用场景**：适合需要网页端 3D 解剖浏览的学习者；更具体的教学或专业使用范围需核对实际站点。
-- **关注事项**：要求 Node.js 22.13+；README 与项目简介内容不完全一致；许可证未标注，使用前应核对仓库。
+- **项目是做什么的**：运行于 AI 编码 CLI 的本地开源求职工作台，面向需要筛选职位、定制材料和追踪申请的求职者。
+- **怎么做到的**：由 Claude Code、Codex 等智能体通过 Playwright 浏览职位页，按 A–F 五项加权维度生成 1–5 分，并单列 G 项真实性评估；以 HTML 与 Playwright 生成 ATS PDF，使用统一数据源追踪流程。
+- **解决了什么问题**：替代手工浏览职位、用表格追踪申请和逐份改简历的流程，帮助从大量岗位中筛出高匹配机会并减少低价值投递。
+- **核心能力**：扫描 Greenhouse、Ashby、Lever 等职位源；结构化评估匹配度与真实性；生成定制 CV 和求职信 PDF；追踪申请、面试、跟进与漏斗数据
+- **适用场景**：适合使用 AI 编码 CLI、愿意补充职业背景并逐项审核后再投递的求职者。
+- **关注事项**：MIT 许可证；需 Node.js、AI 编码 CLI 及浏览器自动化环境；不会自动发送或提交申请，最终操作由用户决定。
 
 #### 项目概况
 
-- **仓库**：[thebuggeddev/anatomy](https://github.com/thebuggeddev/anatomy)
-- **Stars**：804
+- **仓库**：[santifer/career-ops](https://github.com/santifer/career-ops)
+- **Stars**：62,797
+- **主要语言**：JavaScript
+- **Topics**：ai、ai-agent、anthropic、ats、automation、beginner-friendly、career、careerops、claude、claude-code、cli、first-timers-only、golang、good-first-issue、interview-prep、job-application、job-hunting、job-search、open-source、resume
+- **许可证**：MIT
+- **最近推送**：2026-08-04T23:55:35Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +121
+
+---
+
+<a id="project-detail-72"></a>
+### 72. [tw93/Mole](https://github.com/tw93/Mole) 🟢
+
+[↖️ 返回表格中的 #72](#project-row-72)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 macOS 用户的终端系统维护工具，集清理、卸载、磁盘分析、优化和性能监控于一体。
+- **怎么做到的**：以 Shell 工具提供交互式 CLI 与 JSON 输出；通过路径校验、受保护目录、保守清理边界、确认机制和操作日志控制风险，分析模式可经 Finder 将所选文件移至废纸篓。
+- **解决了什么问题**：替代多个独立清理、卸载、磁盘分析和监控工具，查找缓存、残留、大文件及构建产物，同时降低误删风险。
+- **核心能力**：清理缓存、日志和应用残留；卸载应用及关联项；分析磁盘和项目构建产物；实时监控 CPU、GPU、内存、磁盘及网络
+- **适用场景**：适合 Mac 用户和开发者释放空间、清除卸载残留、排查大文件、维护系统并通过 JSON 接入脚本。
+- **关注事项**：主要面向 macOS，Homebrew 路径建议 macOS 14+；部分操作会永久删除，需先 dry-run；Windows 版为实验性；GPL-3.0。
+
+#### 项目概况
+
+- **仓库**：[tw93/Mole](https://github.com/tw93/Mole)
+- **Stars**：61,963
+- **主要语言**：Shell
+- **Topics**：analyzer、appcleaner、clean、cleaner、cleaner-cli、cleaner-script、command-line、daisydisk、istat、mac、macos、optimize、sensei、shell、uninstall
+- **许可证**：GPL-3.0
+- **最近推送**：2026-08-04T15:33:48Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +284
+
+---
+
+<a id="project-detail-73"></a>
+### 73. [garrytan/gstack](https://github.com/garrytan/gstack)
+
+[↖️ 返回表格中的 #73](#project-row-73)
+
+#### 中文分析
+
+- **项目是做什么的**：面向创业者、技术负责人及 Claude Code 用户的角色化开源软件开发工作流工具集。
+- **怎么做到的**：以 Markdown Slash Commands 提供 23 个专家角色和 8 个工具，覆盖产品重审、架构、设计、代码评审、浏览器 QA、安全审计、发布与文档；支持个人安装及团队仓库自动更新模式。
+- **解决了什么问题**：为 Claude Code 提供结构化的产品研发与发布流程，减少从空白提示开始组织多角色评审、QA 和交付的成本。
+- **核心能力**：产品与工程方案评审；设计检查和浏览器 QA；代码及安全审查；发布、部署与文档工作流
+- **适用场景**：适合技术型创始人、首次使用 Claude Code 的用户，以及需要规范 PR 评审和发布流程的技术团队。
+- **关注事项**：核心工作流围绕 Claude Code；安装要求 Git、Bun 1.0+，Windows 还需 Node.js；采用 MIT 许可，并每小时至多检查一次自动更新。
+
+#### 项目概况
+
+- **仓库**：[garrytan/gstack](https://github.com/garrytan/gstack)
+- **Stars**：126,287
 - **主要语言**：TypeScript
 - **Topics**：未标注
-- **许可证**：未标注
-- **最近推送**：2026-08-02T11:29:29Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 402.0 Stars/天，候选中第 36 名
-
----
-
-<a id="project-detail-92"></a>
-### 92. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) 🟢
-
-[↖️ 返回表格中的 #92](#project-row-92)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 Codex、Claude Code 等 AI 编码工具的可移植设计技能集，用于提升生成界面的视觉品质。
-- **怎么做到的**：以可复制或通过 CLI 安装的 SKILL.md 提供设计约束，按布局变化、动效强度和视觉密度调节输出，并包含重设计、图生代码及多种视觉风格技能。
-- **解决了什么问题**：减少 AI 生成界面的模板化布局、乏味排版和通用化视觉效果，补足设计审查与完整交付约束。
-- **核心能力**：推导设计语言并约束布局、字体、间距和动效；审查并重设计现有界面；执行参考图到前端代码流程；生成网页、移动端和品牌参考图
-- **适用场景**：适合用 Codex、Cursor 或 Claude Code 创建、重设计前端，或先生成视觉参考再实现代码的团队。
-- **关注事项**：默认 design taste frontend v2 仍为实验版；图像类技能只输出参考图；项目采用 MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
-- **Stars**：71,198
-- **主要语言**：JavaScript
-- **Topics**：agent、ai、claude、claude-code、codex、coding、design、frontend、lowcode、nocode、skill、skills、vibecoding
 - **许可证**：MIT
-- **最近推送**：2026-07-23T16:01:24Z
+- **最近推送**：2026-07-15T01:33:47Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 428.9 Stars/天，候选中第 33 名
+- 实际快照 1 日 Stars 增量 +153
 
 ---
 
-<a id="project-detail-93"></a>
-### 93. [ruvnet/RuView](https://github.com/ruvnet/RuView) 🟢
+<a id="project-detail-74"></a>
+### 74. [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor)
 
-[↖️ 返回表格中的 #93](#project-row-93)
-
-#### 中文分析
-
-- **项目是做什么的**：基于普通 WiFi 信号的边缘空间感知平台，服务于无摄像头的居家、健康和物联网监测。
-- **怎么做到的**：低成本 ESP32 采集 CSI，边缘模型分析相位与时序特征以推断存在、活动和生命体征；支持 MQTT、HAP 与 Matter，并以 Ed25519 见证链记录测量。
-- **解决了什么问题**：无需摄像头、穿戴设备或云服务即可监测房间占用、移动及呼吸心率，降低隐私风险和传感硬件成本。
-- **核心能力**：检测存在、人数及出入；估算呼吸率和心率；识别活动、跌倒与睡眠状态；接入 Home Assistant、Apple Home、Google Home 等生态
-- **适用场景**：适合智能家居、老人照护、睡眠观察和隐私敏感空间的本地自动化与研究验证。
-- **关注事项**：需要 ESP32 等边缘硬件；部分精度仍待真实数据验证，实时姿态路径存在占位实现；MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[ruvnet/RuView](https://github.com/ruvnet/RuView)
-- **Stars**：88,385
-- **主要语言**：Rust
-- **Topics**：awesome、claude、densepose、esp32、firmware、home-assistant、home-automation、iot、monitoring、networking、npm、pose-estimation、react、rf、self-learning、skills、spatial-intelligence、typescript、wifi、wifi-security
-- **许可证**：MIT
-- **最近推送**：2026-08-04T00:42:44Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 208.9 Stars/天，候选中第 102 名
-
----
-
-<a id="project-detail-94"></a>
-### 94. [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) 🟢
-
-[↖️ 返回表格中的 #94](#project-row-94)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 AI 编码智能体的本地代码智能 MCP 服务器，将代码库转为可持久查询的知识图谱。
-- **怎么做到的**：以 C 编写的单一静态二进制内置 158 种 tree-sitter 语法，采用内存 SQLite、LZ4 与 Aho-Corasick 建图，提供 15 个 MCP 工具、Cypher 查询及可选 3D UI。
-- **解决了什么问题**：替代智能体逐文件 grep 和读取流程，以结构化查询降低代码探索的令牌消耗、工具调用次数与等待时间。
-- **核心能力**：索引函数、类、调用链和 HTTP 路由；执行架构、影响与死代码分析；查询跨服务知识图谱；可视化图谱并协调多客户端会话
-- **适用场景**：适合让 Claude Code、Codex 等快速理解大型、多语言或跨服务代码库的开发团队。
-- **关注事项**：支持 macOS、Linux、Windows；安装器会写入智能体配置；本地处理且无需 API Key；MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
-- **Stars**：37,317
-- **主要语言**：C
-- **Topics**：aider、ast、claude-code、code-analysis、code-intelligence、codex、cursor、cypher、developer-tools、gemini-cli、graph-visualization、kilocode、knowledge-graph、mcp、mcp-server、model-context-protocol、opencode、sqlite、tree-sitter、windsurf
-- **许可证**：MIT
-- **最近推送**：2026-08-04T02:59:01Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 231.8 Stars/天，候选中第 81 名
-
----
-
-<a id="project-detail-95"></a>
-### 95. [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) 🟢
-
-[↖️ 返回表格中的 #95](#project-row-95)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 AI 开发者、学生和自学者的免费系统化教程，讲解 AI Native Agent 的原理与实践。
-- **怎么做到的**：以 Python 配套代码和五部分课程组织内容，从 LLM 基础、ReAct 等范式与主流框架，延伸到自研框架、Memory、RAG、协议、评估、Agentic RL 和综合项目。
-- **解决了什么问题**：弥补智能体领域系统性、重实践教程不足，帮助学习者从调用大模型进阶到独立构建多智能体应用。
-- **核心能力**：讲解智能体原理与经典范式；实践低代码平台和主流框架；从零实现智能体框架；训练并评估多智能体项目
-- **适用场景**：适合具备基础 Python 和 LLM API 概念，希望按课程完成代码练习与毕业项目的学习者。
-- **关注事项**：建议具备基础 Python 能力并动手运行配套代码；无需深厚算法背景；输入未明确许可证类型，需核对项目文档。
-
-#### 项目概况
-
-- **仓库**：[datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)
-- **Stars**：70,509
-- **主要语言**：Python
-- **Topics**：agent、llm、rag、tutorial
-- **许可证**：NOASSERTION
-- **最近推送**：2026-08-03T03:21:34Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 213.0 Stars/天，候选中第 99 名
-
----
-
-<a id="project-detail-96"></a>
-### 96. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) 🟢
-
-[↖️ 返回表格中的 #96](#project-row-96)
-
-#### 中文分析
-
-- **项目是做什么的**：面向投资研究与量化交易工作流的个人交易智能体，提供 Agent、Web UI、API 和 MCP 接入。
-- **怎么做到的**：以 Python 构建多智能体交易系统，整合市场数据加载、回测、风险分析、技术指标、期权收益分析、定时研究与持久化审计记录，并暴露 API/MCP。
-- **解决了什么问题**：把筛选、研究、指标计算、回测和风险检查集中到智能体流程，减少跨工具操作，并提升结果可追溯性。
-- **核心能力**：执行多市场组合与永续合约回测；计算技术指标和期权收益；运行定时研究与股票筛选；输出风险透视和可审计事件记录
-- **适用场景**：适合量化研究者和开发者通过自然语言、Web UI 或 MCP 组织研究、回测及风险分析。
-- **关注事项**：部分数据源或经纪功能可能需要凭据；金融结果需自行验证；警惕 README 所列非官方代币；MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
-- **Stars**：29,474
-- **主要语言**：Python
-- **Topics**：ai-agent、algorithmic-trading、backtesting、fintech、llm、mcp、multi-agent、python、quantitative-finance、trading
-- **许可证**：MIT
-- **最近推送**：2026-08-03T19:16:34Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 235.8 Stars/天，候选中第 78 名
-
----
-
-<a id="project-detail-97"></a>
-### 97. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) 🟢
-
-[↖️ 返回表格中的 #97](#project-row-97)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 AI 应用和智能体的大规模网页上下文 API，用于搜索、抓取、交互及内容提取。
-- **怎么做到的**：通过 Search、Scrape、Interact、Crawl、Map、Batch 与 Agent 端点处理代理轮换、限流和 JavaScript 页面，输出 Markdown、JSON、截图，并提供多语言 SDK、CLI 与 MCP。
-- **解决了什么问题**：替代自建爬虫、代理池和页面渲染编排，降低从复杂网页获取适合 LLM 使用的数据的开发与运维成本。
-- **核心能力**：搜索网页并返回全文；抓取 URL 为 Markdown、JSON 或截图；点击、滚动和填写后提取；异步遍历整站或批量抓取页面
-- **适用场景**：适合构建联网智能体、RAG 数据管道、网站监测，以及需要结构化网页数据的应用团队。
-- **关注事项**：云服务需注册 API Key；可自托管但云版含额外功能；核心采用 AGPL-3.0，SDK 等部分为 MIT；应遵守网站政策。
-
-#### 项目概况
-
-- **仓库**：[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
-- **Stars**：160,178
-- **主要语言**：TypeScript
-- **Topics**：ai、ai-agents、ai-crawler、ai-scraping、ai-search、crawler、data-extraction、html-to-markdown、llm、markdown、scraper、scraping、web-crawler、web-data、web-data-extraction、web-scraper、web-scraping、web-search、webscraping
-- **许可证**：AGPL-3.0
-- **最近推送**：2026-08-04T01:11:55Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 190.5 Stars/天，候选中第 112 名
-
----
-
-<a id="project-detail-98"></a>
-### 98. [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) 🟢
-
-[↖️ 返回表格中的 #98](#project-row-98)
-
-#### 中文分析
-
-- **项目是做什么的**：面向 AI 编码工具和智能体的统一模型网关，聚合多提供商并按配额、成本或性能自动路由。
-- **怎么做到的**：基于 TypeScript，以统一端点连接数百个模型，通过组合链和 19 种策略处理配额耗尽、故障及成本变化，并提供压缩、CLI、MCP、A2A、桌面端和 PWA。
-- **解决了什么问题**：免去手工维护多套 SDK、密钥、限额和切换逻辑，在供应商故障或配额不足时自动回退，并降低令牌成本。
-- **核心能力**：统一访问多提供商与模型；按质量、延迟、价格或余量自动选路；配额感知故障回退；通过 RTK 与 Caveman 压缩上下文
-- **适用场景**：适合在 Claude Code、Codex、Cursor、Cline 等工具间共享模型接入和回退策略的开发者。
-- **关注事项**：部分后端可零配置使用，指定供应商可能仍需账号或密钥；免费额度会动态变化；项目采用 MIT 许可证。
-
-#### 项目概况
-
-- **仓库**：[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)
-- **Stars**：38,883
-- **主要语言**：TypeScript
-- **Topics**：a2a、ai-agents、ai-gateway、anthropic、claude、claude-code、cline、codex、copilot、cursor、deepseek、free-ai、gemini、kimi、llm-gateway、mcp、openai、openai-proxy、qwen、token-saver
-- **许可证**：MIT
-- **最近推送**：2026-08-03T21:22:14Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 226.1 Stars/天，候选中第 88 名
-
----
-
-<a id="project-detail-99"></a>
-### 99. [Gitlawb/openclaude](https://github.com/Gitlawb/openclaude) 🟢
-
-[↖️ 返回表格中的 #99](#project-row-99)
-
-#### 中文分析
-
-- **项目是做什么的**：面向开发者的开源编码智能体 CLI，以统一的终端工作流连接云端与本地模型。
-- **怎么做到的**：基于 TypeScript 和 Node.js 22+，接入 OpenAI 兼容 API、Gemini、GitHub Models、Codex OAuth、Ollama 等后端，集成文件、Bash、MCP、子智能体、流式输出及本地会话管理。
-- **解决了什么问题**：统一不同模型供应商的配置与调用方式，减少切换专用工具的成本，并将编码工具、会话和后台任务集中到终端。
-- **核心能力**：引导配置供应商并保存凭据档案；调用文件、Bash、搜索、Web 与 MCP 工具；恢复或分叉会话；以本地子进程运行后台任务
-- **适用场景**：适合希望在同一 CLI 中切换云端 API、本地 Ollama，并执行智能体编码工作流的开发者。
-- **关注事项**：npm 安装和运行要求 Node.js 22+；源码构建需 Bun；可能需系统安装 ripgrep；许可证未明确断言。
-
-#### 项目概况
-
-- **仓库**：[Gitlawb/openclaude](https://github.com/Gitlawb/openclaude)
-- **Stars**：30,502
-- **主要语言**：TypeScript
-- **Topics**：ai、ai-agent、ai-tools、cli、coding
-- **许可证**：NOASSERTION
-- **最近推送**：2026-08-03T02:55:23Z
-
-#### 热度与增长证据
-
-- 年龄归一化估算 244.0 Stars/天，候选中第 74 名
-
----
-
-<a id="project-detail-100"></a>
-### 100. [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor) 🟢
-
-[↖️ 返回表格中的 #100](#project-row-100)
+[↖️ 返回表格中的 #74](#project-row-74)
 
 #### 中文分析
 
@@ -3002,14 +2269,768 @@
 #### 项目概况
 
 - **仓库**：[DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor)
-- **Stars**：1,039
+- **Stars**：1,311
 - **主要语言**：Shell
 - **Topics**：未标注
 - **许可证**：MIT
-- **最近推送**：2026-08-03T13:35:11Z
+- **最近推送**：2026-08-04T10:20:51Z
 
 #### 热度与增长证据
 
-- 年龄归一化估算 346.3 Stars/天，候选中第 43 名
+- 实际快照 1 日 Stars 增量 +272
+
+---
+
+<a id="project-detail-75"></a>
+### 75. [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)
+
+[↖️ 返回表格中的 #75](#project-row-75)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 AI 开发者、学生和自学者的免费系统化教程，讲解 AI Native Agent 的原理与实践。
+- **怎么做到的**：以 Python 配套代码和五部分课程组织内容，从 LLM 基础、ReAct 等范式与主流框架，延伸到自研框架、Memory、RAG、协议、评估、Agentic RL 和综合项目。
+- **解决了什么问题**：弥补智能体领域系统性、重实践教程不足，帮助学习者从调用大模型进阶到独立构建多智能体应用。
+- **核心能力**：讲解智能体原理与经典范式；实践低代码平台和主流框架；从零实现智能体框架；训练并评估多智能体项目
+- **适用场景**：适合具备基础 Python 和 LLM API 概念，希望按课程完成代码练习与毕业项目的学习者。
+- **关注事项**：建议具备基础 Python 能力并运行配套代码；无需深厚算法背景；当前 Release 为 V1.0.3，仓库元数据未识别 SPDX 许可证。
+
+#### 项目概况
+
+- **仓库**：[datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)
+- **Stars**：70,761
+- **主要语言**：Python
+- **Topics**：agent、llm、rag、tutorial
+- **许可证**：NOASSERTION
+- **最近推送**：2026-08-04T10:53:34Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +252
+
+---
+
+<a id="project-detail-76"></a>
+### 76. [rtk-ai/rtk](https://github.com/rtk-ai/rtk)
+
+[↖️ 返回表格中的 #76](#project-row-76)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 AI 编程工具的高性能 CLI 输出代理，用于压缩智能体读取的开发命令结果。
+- **怎么做到的**：以单个零依赖 Rust 二进制代理 100 多种命令，按命令类型执行过滤、分组、截断和去重；通过各工具钩子或插件自动改写 Shell 命令，失败时保留完整原始输出。
+- **解决了什么问题**：减少冗长 Bash 输出占用 LLM 上下文和 Token，降低重复日志、样板文本及无关信息带来的阅读成本。
+- **核心能力**：自动拦截并改写命令；智能过滤与聚合输出；重复日志折叠；Token 节省分析及失败输出保留
+- **适用场景**：适合在 Claude Code、Codex、Cursor、Gemini CLI、OpenCode 等工具中频繁运行开发命令的用户。
+- **关注事项**：钩子仅覆盖可拦截的 Shell 调用；部分过滤器依赖 rg；输出缩减率不等同账单降幅；Apache-2.0。
+
+#### 项目概况
+
+- **仓库**：[rtk-ai/rtk](https://github.com/rtk-ai/rtk)
+- **Stars**：74,732
+- **主要语言**：Rust
+- **Topics**：agentic-coding、ai-coding、anthropic、claude-code、cli、command-line-tool、cost-reduction、developer-tools、llm、open-source、productivity、rust、token-optimization
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-03T20:47:42Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +157
+
+---
+
+<a id="project-detail-77"></a>
+### 77. [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage)
+
+[↖️ 返回表格中的 #77](#project-row-77)
+
+#### 中文分析
+
+- **项目是做什么的**：面向内容创作者和智能体用户的开源智能体视频生产系统，可将编程助手扩展为视频工作室。
+- **怎么做到的**：以 Python、FFmpeg、Node.js 18+ 和 Remotion 组织 12 条生产管线及百余工具；智能体完成研究、脚本、素材生成、时间线编辑与合成，并以本地 Backlot 看板提供审批门禁和运行回放。
+- **解决了什么问题**：替代跨工具手工研究、找素材、剪辑和合成的碎片化流程，并在生成前展示方案、成本及视觉审批点。
+- **核心能力**：从自然语言或参考视频生成制作计划；检索实拍素材或生成图像与视频；自动配音、字幕、音乐及合成；看板监控、逐场景审批与运行回放
+- **适用场景**：适合使用 Claude Code、Cursor、Copilot、Windsurf 或 Codex 制作短片、广告、动画及历史视频的创作者。
+- **关注事项**：AGPL-3.0；需 Python 3.10+、FFmpeg、Node.js 18+及可运行代码的 AI 助手；部分模型和素材服务需要 API。
+
+#### 项目概况
+
+- **仓库**：[calesthio/OpenMontage](https://github.com/calesthio/OpenMontage)
+- **Stars**：45,118
+- **主要语言**：Python
+- **Topics**：agent、agentic-ai、ai、claude、copilot、cursor、elevenlabs、ffmpeg、flux、image-generation、open-source、openai、python、remotion、stable-diffusion、text-to-speech、text-to-video、video-generation、video-production
+- **许可证**：AGPL-3.0
+- **最近推送**：2026-08-03T09:19:09Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +176
+
+---
+
+<a id="project-detail-78"></a>
+### 78. [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
+
+[↖️ 返回表格中的 #78](#project-row-78)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 AI 编程智能体的全本地预索引代码知识图谱，为复杂代码库提供精准语义上下文。
+- **怎么做到的**：CLI 为项目构建本地 .codegraph/ 图谱，提取符号、调用边和依赖并进行跨文件解析；文件变更时自动同步，通过 MCP 接入 Claude Code、Codex、Cursor、Gemini 等智能体。
+- **解决了什么问题**：替代智能体依赖 grep、逐文件读取并反复推导调用链的过程，减少工具调用、上下文 Token、成本及变更影响分析时间。
+- **核心能力**：构建符号、调用关系与依赖图谱；返回相关源码和跨符号调用路径；分析代码变更影响范围；监听增删改并自动保持索引同步
+- **适用场景**：适合使用多种 AI 编程工具维护大型或依赖复杂代码库的个人与开发团队。
+- **关注事项**：需安装 CLI，并分别配置智能体和初始化每个项目；索引保存在本地；托管平台仍处于早期测试阶段；MIT 许可证。
+
+#### 项目概况
+
+- **仓库**：[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)
+- **Stars**：64,520
+- **主要语言**：C
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-08-01T21:48:46Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +200
+
+---
+
+<a id="project-detail-79"></a>
+### 79. [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) 🟢
+
+[↖️ 返回表格中的 #79](#project-row-79)
+
+#### 中文分析
+
+- **项目是做什么的**：为 Apple Silicon Mac 定制的 Gemma 4 26B-A4B 本地推理运行时，目标是在约 2GB 内存预算下运行模型。
+- **怎么做到的**：使用 Swift、Metal 和模型专用运行时，将约 1.35GB 共享核心及 FP16 KV cache 留在内存，按 token 从 SSD 流式载入所需专家；安装器按字节范围下载并重打包模型。
+- **解决了什么问题**：避免一次性载入约 14.3GB 权重，使 8GB 内存 Mac 也能运行该 26B MoE 模型，并避免安装时额外保存完整源检查点。
+- **核心能力**：原生 Mac 应用与命令行推理；约2GB权重及4K KV cache内存占用；流式安装与哈希校验；实验性本地 OpenAI 兼容服务
+- **适用场景**：适合希望在低内存 Apple Silicon Mac 上离线进行文本对话、补全或通过本地接口调用 Gemma 的用户。
+- **关注事项**：仅支持 arm64、macOS 26、Metal 4、Swift 6.2+；需约14.3GB存储和首次联网下载；仅文本且模型结果需核验；Apache-2.0。
+
+#### 项目概况
+
+- **仓库**：[drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare)
+- **Stars**：4,915
+- **主要语言**：Swift
+- **Topics**：apple-silicon、gemma、gemma4、gemma4-26b-a4b、gpgpu、llm、llm-inference、local-ai、macos、metal、on-device-ai、on-device-llm、swift
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-04T22:56:31Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +270
+
+---
+
+<a id="project-detail-80"></a>
+### 80. [microsoft/skill-recorder](https://github.com/microsoft/skill-recorder) 🟢
+
+[↖️ 返回表格中的 #80](#project-row-80)
+
+#### 中文分析
+
+- **项目是做什么的**：将一次桌面操作录制转化为可复用 AI Skill 或定时 Automation 的桌面应用，面向 Microsoft Copilot 生态用户。
+- **怎么做到的**：Electron/TypeScript 应用在本机捕获窗口切换、URL、屏幕变化、剪贴板预览和可选旁白；用户点击 Analyze 后，由 GitHub Copilot CLI 重建意图和有序步骤并生成 SKILL.md。
+- **解决了什么问题**：把人工示范流程转成智能体可复用步骤，减少手写操作规程和 UI 点击回放；生成结果优先使用 CLI、Web fetch 等原生工具。
+- **核心能力**：后台录屏及活动时间线捕获；本地旁白转写；重建任务意图与有序步骤；生成按需 Skill 或定时、触发式 Automation
+- **适用场景**：适合把表单提交等重复桌面工作交给 Microsoft Scout、Copilot Cowork 或 Copilot Studio 自动执行。
+- **关注事项**：需 GitHub 账号及 Copilot 权限；macOS 为主要目标，另支持 Windows 11；分析数据会发送至 GitHub 云端，录制时须避开秘密；MIT。
+
+#### 项目概况
+
+- **仓库**：[microsoft/skill-recorder](https://github.com/microsoft/skill-recorder)
+- **Stars**：1,771
+- **主要语言**：TypeScript
+- **Topics**：agent-skills、ai-agents、automation、copilot、copilot-cli、copilot-cowork、copilot-studio、electron、microsoft-scout、screen-recording
+- **许可证**：MIT
+- **最近推送**：2026-08-04T15:45:20Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +305
+
+---
+
+<a id="project-detail-81"></a>
+### 81. [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)
+
+[↖️ 返回表格中的 #81](#project-row-81)
+
+#### 中文分析
+
+- **项目是做什么的**：面向长文档与长流程视觉解析任务的开源 OCR 模型，强调一次性长时程解析。
+- **怎么做到的**：可通过 Hugging Face Transformers 在 NVIDIA GPU 上推理，并支持 vLLM 与 SGLang 部署；SGLang 提供 OpenAI 兼容流式 API，批处理脚本可自动启动服务并处理图片目录或 PDF。
+- **解决了什么问题**：降低长文档 OCR 需要切分、多轮处理和手工串联解析步骤的成本。
+- **核心能力**：图片与 PDF 长流程解析；Transformers GPU 推理；vLLM 与 SGLang 服务化部署；OpenAI 兼容流式及并发批量请求
+- **适用场景**：适合需要解析长 PDF、批量图片或开展 OmniDocBench 评测的 OCR 研究与工程团队。
+- **关注事项**：MIT 许可；已测试 Python 3.12.3与 CUDA 12.9；依赖 NVIDIA GPU，Docker 镜像需按 GPU 平台选择。
+
+#### 项目概况
+
+- **仓库**：[baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)
+- **Stars**：22,082
+- **主要语言**：Python
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-07-29T04:37:03Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +179
+
+---
+
+<a id="project-detail-82"></a>
+### 82. [microsoft/markitdown](https://github.com/microsoft/markitdown)
+
+[↖️ 返回表格中的 #82](#project-row-82)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 LLM 和文本分析流水线的 Python 文档转换工具，将多种文件及办公格式转为结构化 Markdown。
+- **怎么做到的**：按格式使用可选转换器提取标题、列表、表格和链接；支持 CLI、管道与 Python API，并可通过第三方插件、LLM Vision、Azure Document Intelligence 或 Content Understanding 扩展。
+- **解决了什么问题**：统一 PDF、Office、图片、音频、网页等异构内容的文本化入口，减少为 LLM 分别编写解析器和清洗结构的成本。
+- **核心能力**：转换 PDF、Office、HTML、ZIP、EPub 等；图片 OCR 与音频转写；按格式安装可选依赖；插件及 Azure 云端增强
+- **适用场景**：适合构建知识库摄取、RAG、文档检索和其他需要 Markdown 输入的 LLM 或文本分析流程。
+- **关注事项**：要求 Python 3.10+；云端增强会产生 Azure API 费用；进程权限决定可访问资源，非可信输入需隔离；MIT 许可证。
+
+#### 项目概况
+
+- **仓库**：[microsoft/markitdown](https://github.com/microsoft/markitdown)
+- **Stars**：171,476
+- **主要语言**：Python
+- **Topics**：autogen、autogen-extension、langchain、markdown、microsoft-office、openai、pdf
+- **许可证**：MIT
+- **最近推送**：2026-07-29T18:18:09Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +220
+
+---
+
+<a id="project-detail-83"></a>
+### 83. [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
+
+[↖️ 返回表格中的 #83](#project-row-83)
+
+#### 中文分析
+
+- **项目是做什么的**：面向有编程基础学习者的免费 AI 工程课程，从数学基础延伸至智能体和生产部署。
+- **怎么做到的**：课程含 20 阶段、503 课和约 320 小时内容，覆盖 Python、TypeScript、Rust、Julia；每课按推导、从零实现、生产库复现、测试和产物沉淀推进，并以 SKILL.md 驱动个性化学习。
+- **解决了什么问题**：解决 AI 学习资料零散、只会调用框架却不了解底层，以及课程成果难复用于真实工作的痛点。
+- **核心能力**：十题测评并生成个性化学习计划；交互式授课、测验及复习队列；覆盖数学、深度学习、LLM、智能体和生产；每课产出提示词、Skill、Agent 或 MCP 服务
+- **适用场景**：适合会编程并希望系统掌握 AI 原理、工程实现及生产实践的自学者。
+- **关注事项**：采用 MIT 许可；可通过智能体、网站或本地克隆学习；本地构建六卷书需 Pandoc，503 节课提供 Python、TypeScript、Rust 与 Julia 示例。
+
+#### 项目概况
+
+- **仓库**：[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
+- **Stars**：45,931
+- **主要语言**：Python
+- **Topics**：agents、ai、ai-agents、ai-engineering、computer-vision、course、deep-learning、from-scratch、generative-ai、llm、machine-learning、mcp、nlp、python、reinforcement-learning、rust、swarm-intelligence、transformers、tutorial、typescript
+- **许可证**：MIT
+- **最近推送**：2026-08-04T14:56:38Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +151
+
+---
+
+<a id="project-detail-84"></a>
+### 84. [github/spec-kit](https://github.com/github/spec-kit)
+
+[↖️ 返回表格中的 #84](#project-row-84)
+
+#### 中文分析
+
+- **项目是做什么的**：面向组织与 AI 编程智能体用户的规格驱动开发工具包，用规格贯通软件交付。
+- **怎么做到的**：Python Specify CLI 初始化项目后，通过 constitution、specify、plan、tasks、implement 等命令生成治理原则、规格、技术计划和任务并执行；模板按项目覆盖、预设、扩展、核心的优先级解析。
+- **解决了什么问题**：改变规格写完即弃、实现与需求脱节的旧流程，降低从产品意图到技术计划、任务拆解和代码执行的衔接成本。
+- **核心能力**：建立项目开发原则；生成需求规格和技术计划；拆解并执行任务；检查跨文档一致性与需求完整性
+- **适用场景**：适合使用 AI 编程智能体建设新功能，并希望团队以统一规格、计划和任务推进交付的组织。
+- **关注事项**：需安装 Specify CLI 并初始化集成；支持 30 多种智能体；社区扩展安装前应审查源码；MIT。
+
+#### 项目概况
+
+- **仓库**：[github/spec-kit](https://github.com/github/spec-kit)
+- **Stars**：125,319
+- **主要语言**：Python
+- **Topics**：ai、copilot、development、engineering、prd、spec、spec-driven
+- **许可证**：MIT
+- **最近推送**：2026-08-04T17:12:43Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +120
+
+---
+
+<a id="project-detail-85"></a>
+### 85. [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) 🟢
+
+[↖️ 返回表格中的 #85](#project-row-85)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 AI 开发者的开源示例与模板集合，收录 100 多个智能体、Agent Skills、RAG 应用和多智能体项目。
+- **怎么做到的**：以 Python 项目和可安装技能组织经端到端测试的模板，兼容 Claude、Gemini、GPT、DeepSeek、Llama、Qwen 等模型；技能通过安全与评测 CI 门禁。
+- **解决了什么问题**：减少从零设计和验证智能体、RAG、语音、生成式 UI 及定时代理的成本，为学习、原型和产品开发提供可运行起点。
+- **核心能力**：单文件入门智能体；带工具、记忆和多步推理的高级智能体；多智能体团队与常驻代理；RAG、语音、MCP及生成式UI示例
+- **适用场景**：适合开发者学习智能体模式、快速克隆运行示例、安装编码 Agent Skills，或据模板构建研究、金融和内容应用。
+- **关注事项**：各示例按目录安装 Python 依赖并使用对应模型 API key；Agent Skills 通过 npx 安装；采用 Apache-2.0，仓库尚无 GitHub Release。
+
+#### 项目概况
+
+- **仓库**：[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
+- **Stars**：130,520
+- **主要语言**：Python
+- **Topics**：agents、llms、python、rag
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-03T03:30:58Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +260
+
+---
+
+<a id="project-detail-86"></a>
+### 86. [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)
+
+[↖️ 返回表格中的 #86](#project-row-86)
+
+#### 中文分析
+
+- **项目是做什么的**：面向开发者、产品经理和新成员的代码库与知识库交互式知识图谱分析工具。
+- **怎么做到的**：TypeScript 多智能体流水线扫描文件、函数、类和依赖，生成本地知识图谱与网页看板；知识库模式结合确定性解析、LLM 关系发现和社区聚类，后续默认增量分析。
+- **解决了什么问题**：缓解大型或陌生代码库难以上手、业务逻辑与技术结构割裂，以及变更影响依赖人工追踪的问题。
+- **核心能力**：结构与业务域图谱浏览；模糊和语义搜索；依赖顺序导览；变更影响分析与角色自适应界面
+- **适用场景**：适合新团队成员理解大型仓库、开发者追踪依赖、产品经理查看业务流程及团队整理知识库。
+- **关注事项**：首次全库分析可能消耗大量 Token；可改用本地模型；支持多种编码智能体；采用 MIT 许可证。
+
+#### 项目概况
+
+- **仓库**：[Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)
+- **Stars**：77,480
+- **主要语言**：TypeScript
+- **Topics**：antigravity-skills、business-knowledge、claude-code、claude-skills、codebase-analysis、codex、codex-skills、developer-tools-ai-agent、gemini-cli-skills、karpathy-llm-wiki、knowledge-base、knowledge-graph、memory、opencode-skills、pi-agent、understandcode、vibe-coding
+- **许可证**：MIT
+- **最近推送**：2026-07-30T02:54:18Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +114
+
+---
+
+<a id="project-detail-87"></a>
+### 87. [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) 🟢
+
+[↖️ 返回表格中的 #87](#project-row-87)
+
+#### 中文分析
+
+- **项目是做什么的**：基于 Claude Code、在用户本机运行的结构化 AI 求职申请框架，面向需要定制材料和面试准备的求职者。
+- **怎么做到的**：用命令式工作流完成资料建档、职位抓取、匹配评分、申请和面试准备；申请环节采用起草—第二智能体审查—修订流水线，并以 LaTeX 生成 CV 与求职信。
+- **解决了什么问题**：减少逐岗评估、改写简历、撰写求职信、跟踪申请和准备面试的重复劳动，同时保留材料归档和人工提交控制。
+- **核心能力**：建立可重复更新的个人档案；多站点职位抓取、去重与排名；定制CV和求职信并复核；面试准备、结果记录与跟进草稿
+- **适用场景**：适合使用 Claude Code 管理完整求职流程的个人；职位门户技能主要针对丹麦，也可替换为本地招聘网站。
+- **关注事项**：需 Claude Code CLI、Python 3.10+ 和含 lualatex、xelatex 的 LaTeX；pdftotext 可选；抓取内容并非沙箱隔离；MIT。
+
+#### 项目概况
+
+- **仓库**：[MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search)
+- **Stars**：29,680
+- **主要语言**：TypeScript
+- **Topics**：ai、ai-agents、career、claude-code、cover-letter、cv、interview-preparation、job-application、job-hunting、job-search、latex、resume
+- **许可证**：MIT
+- **最近推送**：2026-08-04T18:36:55Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +205
+
+---
+
+<a id="project-detail-88"></a>
+### 88. [karpathy/autoresearch](https://github.com/karpathy/autoresearch)
+
+[↖️ 返回表格中的 #88](#project-row-88)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 LLM 研究实验者的单 GPU 自动研究基线，让 AI 智能体持续改进 nanochat 训练方案。
+- **怎么做到的**：固定 prepare.py 的数据准备和评估工具，由智能体仅修改包含 GPT、Muon+AdamW 与训练循环的 train.py；每轮训练固定 5 分钟，以验证集 bits per byte 判断保留或丢弃改动，program.md 由人编排。
+- **解决了什么问题**：替代研究者手工修改训练代码、运行短实验和筛选结果的重复循环，使单 GPU 能在无人值守时连续探索架构与超参数。
+- **核心能力**：由智能体修改模型、优化器和超参数；执行固定时长、可审查的单文件实验；按 val bpb 自动比较结果；持续记录并保留或撤销实验改动
+- **适用场景**：适合拥有单张 NVIDIA GPU、希望研究小型 GPT 训练或设计自主研究智能体流程的实验者。
+- **关注事项**：需 Python 3.10+ 和单张 NVIDIA GPU，已在 H100 测试；不同硬件结果不可直接比较；不支持分布式训练；许可证未标注。
+
+#### 项目概况
+
+- **仓库**：[karpathy/autoresearch](https://github.com/karpathy/autoresearch)
+- **Stars**：93,091
+- **主要语言**：Python
+- **Topics**：未标注
+- **许可证**：未标注
+- **最近推送**：2026-03-26T00:07:37Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +145
+
+---
+
+<a id="project-detail-89"></a>
+### 89. [paperclipai/paperclip](https://github.com/paperclipai/paperclip)
+
+[↖️ 返回表格中的 #89](#project-row-89)
+
+#### 中文分析
+
+- **项目是做什么的**：面向管理多智能体团队和自主业务的开源控制平面，以公司目标、治理和预算组织智能体工作。
+- **怎么做到的**：由 Node.js 服务端和 React UI 构成，通过 heartbeat 接入 OpenClaw、Claude Code、Codex、Cursor、Bash 或 HTTP 智能体；以任务票据、组织层级、持久状态、原子领取、审批门和预算限制协调执行。
+- **解决了什么问题**：解决多终端智能体难追踪、重启丢状态、上下文分散、重复执行、定时任务靠人工启动和 token 成本失控的问题。
+- **核心能力**：按组织架构分配角色和目标；持久化任务、会话及审计轨迹；设置预算并自动止损；管理多公司隔离、审批、暂停和回滚
+- **适用场景**：适合同时协调多种 AI 智能体、运行持续自动化团队或自主业务并需人工监督的组织。
+- **关注事项**：MIT 许可证；需部署 Node.js 服务端及 React UI；外部智能体和模型由用户自备，企业级 SSO、GRC 等细节应核对文档。
+
+#### 项目概况
+
+- **仓库**：[paperclipai/paperclip](https://github.com/paperclipai/paperclip)
+- **Stars**：75,619
+- **主要语言**：TypeScript
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-08-05T00:56:11Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +83
+
+---
+
+<a id="project-detail-90"></a>
+### 90. [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) 🟢
+
+[↖️ 返回表格中的 #90](#project-row-90)
+
+#### 中文分析
+
+- **项目是做什么的**：面向编程学习者的教程索引，通过从零复刻常见技术系统来理解其原理。
+- **怎么做到的**：以 Markdown 汇编经过筛选的分步教程，按分布式系统、数据库、操作系统、编程语言、网络栈、渲染器等主题分类，并链接视频、文章及 PDF 等外部资料。
+- **解决了什么问题**：减少学习者分散搜索高质量实践教程的成本，以亲手实现替代只读概念资料的学习流程。
+- **核心能力**：按技术类别检索复刻教程；覆盖软硬件与 AI 等多类系统；收录文章、视频和 PDF 资源；通过 PR 接收社区投稿
+- **适用场景**：适合希望通过项目实践学习底层原理的开发者，也可供教师设计系统实现练习。
+- **关注事项**：主体是外部教程索引，内容质量与依赖因来源而异；README 指向 CC0 权利放弃声明，输入许可证字段未标注。
+
+#### 项目概况
+
+- **仓库**：[codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)
+- **Stars**：536,067
+- **主要语言**：Markdown
+- **Topics**：awesome-list、free、programming、tutorial-code、tutorial-exercises、tutorials
+- **许可证**：未标注
+- **最近推送**：2026-07-14T19:25:58Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +356
+
+---
+
+<a id="project-detail-91"></a>
+### 91. [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) 🟢
+
+[↖️ 返回表格中的 #91](#project-row-91)
+
+#### 中文分析
+
+- **项目是做什么的**：面向创作者的免费开源视频编辑器，定位为 CapCut 的 Web、桌面端和移动端替代方案。
+- **怎么做到的**：项目正以 Rust 核心和单一代码库重写，规划插件优先架构、Editor API、MCP Server、无头模式及编辑器脚本页；经典版仍单独运行。
+- **解决了什么问题**：为用户提供不依赖闭源 CapCut 的视频编辑选择，并计划统一多端开发、插件扩展和批量渲染流程。
+- **核心能力**：跨 Web、桌面和移动端编辑；第三方插件扩展；通过 MCP 接入 AI 智能体；无头自动化与批量渲染
+- **适用场景**：适合需要开源视频编辑工具的创作者，以及希望通过 API、插件或脚本扩展工作流的开发者。
+- **关注事项**：MIT 许可证；当前处于从零重写阶段，架构仍在设计，暂不接受外部贡献；日常使用应选择经典版。
+
+#### 项目概况
+
+- **仓库**：[OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut)
+- **Stars**：80,939
+- **主要语言**：TypeScript
+- **Topics**：editor、oss、videoeditor
+- **许可证**：MIT
+- **最近推送**：2026-08-04T11:23:59Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +180
+
+---
+
+<a id="project-detail-92"></a>
+### 92. [openai/codex-security](https://github.com/openai/codex-security)
+
+[↖️ 返回表格中的 #92](#project-row-92)
+
+#### 中文分析
+
+- **项目是做什么的**：面向开发者与 DevSecOps 团队的 Codex Security CLI 和 TypeScript SDK，用于代码漏洞治理。
+- **怎么做到的**：以 Node.js CLI/TypeScript SDK 执行漏洞发现、验证和修复；支持登录或 API Key、其他推理提供商、扫描历史对比，以及 Docker Compose 容器化批量扫描。
+- **解决了什么问题**：把漏洞发现、复核、修复及前后扫描对比整合到一个工具链，降低人工安全审查和 CI 批量扫描成本。
+- **核心能力**：发现并验证代码漏洞；辅助修复安全问题；对比扫描并分类漏洞状态；执行可恢复的容器化批量扫描
+- **适用场景**：适合开发者本地审查代码、团队在 CI 中扫描仓库，以及通过 SDK 集成安全能力。
+- **关注事项**：Apache-2.0；需 Codex Security 访问权限、Python 3.10+，以及指定版本的 Node.js；CI 需配置 API Key。
+
+#### 项目概况
+
+- **仓库**：[openai/codex-security](https://github.com/openai/codex-security)
+- **Stars**：8,531
+- **主要语言**：TypeScript
+- **Topics**：ai-security、application-security、cli、code-scanning、codex、codex-security、cybersecurity、devsecops、nodejs、npm、openai、sdk、security、typescript、vulnerability-scanning
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-05T00:44:37Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +128
+
+---
+
+<a id="project-detail-93"></a>
+### 93. [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
+
+[↖️ 返回表格中的 #93](#project-row-93)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 AI 编码智能体的本地代码智能 MCP 服务器，将代码库转为可持久查询的知识图谱。
+- **怎么做到的**：以 C 编写的单一静态二进制内置 158 种 tree-sitter 语法，采用内存 SQLite、LZ4 与 Aho-Corasick 建图，提供 15 个 MCP 工具、Cypher 查询及可选 3D UI。
+- **解决了什么问题**：替代智能体逐文件 grep 和读取流程，以结构化查询降低代码探索的令牌消耗、工具调用次数与等待时间。
+- **核心能力**：索引函数、类、调用链和 HTTP 路由；执行架构、影响与死代码分析；查询跨服务知识图谱；可视化图谱并协调多客户端会话
+- **适用场景**：适合让 Claude Code、Codex 等快速理解大型、多语言或跨服务代码库的开发团队。
+- **关注事项**：支持 macOS、Linux、Windows；安装器会写入智能体配置；本地处理且无需 API Key；MIT 许可证。
+
+#### 项目概况
+
+- **仓库**：[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)
+- **Stars**：37,478
+- **主要语言**：C
+- **Topics**：aider、ast、claude-code、code-analysis、code-intelligence、codex、cursor、cypher、developer-tools、gemini-cli、graph-visualization、kilocode、knowledge-graph、mcp、mcp-server、model-context-protocol、opencode、sqlite、tree-sitter、windsurf
+- **许可证**：MIT
+- **最近推送**：2026-08-04T21:59:11Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +161
+
+---
+
+<a id="project-detail-94"></a>
+### 94. [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) 🟢
+
+[↖️ 返回表格中的 #94](#project-row-94)
+
+#### 中文分析
+
+- **项目是做什么的**：面向个人和组织的免费域名注册与管理平台，旨在降低建立线上身份的门槛。
+- **怎么做到的**：用户通过网站申请指定免费域名后，借助支持自定义 nameserver 的 DNS 提供商管理记录；项目同时提供从平台配置到 DNS、网站和邮件的学习指南。
+- **解决了什么问题**：免除域名购买成本，让预算有限的个人或组织也能建立网站和独立线上地址。
+- **核心能力**：注册免费域名；管理域名记录；使用自定义 nameserver；学习 DNS、网站与邮件配置
+- **适用场景**：适合个人项目、组织主页及预算有限的网站实践，也适合初学者学习域名和 DNS。
+- **关注事项**：AGPL-3.0；依赖支持自定义 nameserver 的 DNS 服务；可用后缀有限；旧 Telegram 已失陷，勿信其消息。
+
+#### 项目概况
+
+- **仓库**：[DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)
+- **Stars**：190,845
+- **主要语言**：未知
+- **Topics**：digitalplat、domain、domain-platform、domainname、domains、free、freedomain
+- **许可证**：AGPL-3.0
+- **最近推送**：2026-07-16T15:38:52Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +282
+
+---
+
+<a id="project-detail-95"></a>
+### 95. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+
+[↖️ 返回表格中的 #95](#project-row-95)
+
+#### 中文分析
+
+- **项目是做什么的**：面向交易研究与量化工作流的 Python 个人交易智能体，提供 Agent、API 和 MCP 能力。
+- **怎么做到的**：采用 AI Agent 与多智能体机制，整合行情和基本面读取、技术指标、筛选、回测、定时研究及 MCP；支持多市场引擎，并记录运行身份、事件与结果。
+- **解决了什么问题**：将市场研究、标的筛选、策略分析、回测和定时任务串联起来，减少在多个工具间手工搬运数据与执行分析。
+- **核心能力**：市场数据与基本面研究；股票筛选和技术指标计算；多市场策略回测；API、MCP 与定时研究
+- **适用场景**：适合量化研究者、交易开发者及希望让 AI 智能体调用交易研究工具的团队。
+- **关注事项**：MIT 许可证；金融结果需自行验证；部分市场能力依赖可选数据源；项目明确未发行或背书任何代币。
+
+#### 项目概况
+
+- **仓库**：[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+- **Stars**：29,634
+- **主要语言**：Python
+- **Topics**：ai-agent、algorithmic-trading、backtesting、fintech、llm、mcp、multi-agent、python、quantitative-finance、trading
+- **许可证**：MIT
+- **最近推送**：2026-08-04T06:59:10Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +160
+
+---
+
+<a id="project-detail-96"></a>
+### 96. [LiamGvchi/gc-minimal-zine-poster](https://github.com/LiamGvchi/gc-minimal-zine-poster) 🟢
+
+[↖️ 返回表格中的 #96](#project-row-96)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 Codex 用户的海报生成技能，将主题或素材转成静谧极简杂志风编辑海报。
+- **怎么做到的**：技能把主题、句子、物件、情绪、文章构想、照片或简报编译为 3:5 旧纸张构图提示词，再以 Standard Mode 默认生成栅格图像，并返回配方和解读。
+- **解决了什么问题**：把抽象创意简报转换成风格稳定的海报提示词和成图，减少手工组织构图、字体、留白与印刷质感描述的工作。
+- **核心能力**：解析文本或参考图；生成极简杂志风提示词；默认生成栅格海报；返回变化配方与解读
+- **适用场景**：适合编辑设计、文章配图、独立杂志视觉及需要固定审美方向的 Codex 图像生成工作流。
+- **关注事项**：MIT 许可证；需克隆到 Codex skills 目录并可能重启 Codex；仅明确要求时才只输出提示词。
+
+#### 项目概况
+
+- **仓库**：[LiamGvchi/gc-minimal-zine-poster](https://github.com/LiamGvchi/gc-minimal-zine-poster)
+- **Stars**：2,926
+- **主要语言**：未知
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-07-25T07:47:00Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +647
+
+---
+
+<a id="project-detail-97"></a>
+### 97. [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
+
+[↖️ 返回表格中的 #97](#project-row-97)
+
+#### 中文分析
+
+- **项目是做什么的**：面向研究者的 Claude Code 学术技能套件，以人机协作方式覆盖调研、写作、评审、修订和定稿。
+- **怎么做到的**：由多智能体分阶段流水线执行研究、论文写作和多视角评审，设置完整性阻断检查、来源信任链和可选逐声明引用审计；可借助 Pandoc、LaTeX 与 tectonic 导出。
+- **解决了什么问题**：代办文献搜寻、引文格式化、数据核验和逻辑检查，降低引用幻觉与机器化文风风险，但不替代研究者判断。
+- **核心能力**：多模式深度研究与文献综述；多结构论文规划和修订；多视角量表评审；引用定位、来源追踪与声明审计
+- **适用场景**：适合在 Claude Code CLI、VS Code 或 JetBrains 中开展论文研究、写作、复审及格式转换的研究者。
+- **关注事项**：插件安装要求近期 Claude Code；DOCX 输出可选 Pandoc，PDF 可选 tectonic 与字体；README 标明 CC BY-NC 4.0，商业使用受限。
+
+#### 项目概况
+
+- **仓库**：[Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)
+- **Stars**：40,892
+- **主要语言**：Python
+- **Topics**：academic-pipeline、academic-writing、ai-research、claude、claude-code、literature-review、peer-review、prompt-engineering
+- **许可证**：NOASSERTION
+- **最近推送**：2026-08-04T14:45:52Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +140
+
+---
+
+<a id="project-detail-98"></a>
+### 98. [antirez/ds4](https://github.com/antirez/ds4)
+
+[↖️ 返回表格中的 #98](#project-row-98)
+
+#### 中文分析
+
+- **项目是做什么的**：面向高内存个人设备和多 GPU 服务器的原生本地推理引擎，专注 DeepSeek V4 与 GLM 5.2。
+- **怎么做到的**：以 C 实现自包含推理栈，整合模型加载、提示渲染、工具调用、KV 状态、HTTP Server 和编码智能体；支持 Metal、CUDA、ROCm、SSD 流式加载及张量/流水线并行。
+- **解决了什么问题**：让高端个人设备运行大型开放权重模型，并复用旧款 CUDA 服务器提供多用户推理，降低对通用云端推理服务的依赖。
+- **核心能力**：运行指定 DeepSeek V4 与 GLM 5.2 GGUF；SSD 流式加载；多 GPU 微批处理；跨机器张量或流水线并行
+- **适用场景**：适合拥有高内存 Mac、DGX Spark、Strix Halo 或多张 CUDA GPU 的本地推理用户与团队。
+- **关注事项**：MIT 许可证；Beta 且变化快，可能不稳定；不是通用 GGUF Runner，仅支持列明模型；Metal 建议 96GB 以上内存。
+
+#### 项目概况
+
+- **仓库**：[antirez/ds4](https://github.com/antirez/ds4)
+- **Stars**：20,565
+- **主要语言**：C
+- **Topics**：未标注
+- **许可证**：MIT
+- **最近推送**：2026-08-04T19:45:11Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +165
+
+---
+
+<a id="project-detail-99"></a>
+### 99. [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
+
+[↖️ 返回表格中的 #99](#project-row-99)
+
+#### 中文分析
+
+- **项目是做什么的**：面向多种 AI 智能体的本地持久记忆系统，用于跨会话保存和恢复项目上下文。
+- **怎么做到的**：通过会话生命周期钩子捕获工具观察，生成语义摘要并注入后续会话；Bun 管理本地 HTTP Worker，SQLite 保存会话与摘要，Chroma 提供向量检索，MCP 采用索引、时间线、详情三层查询。
+- **解决了什么问题**：解决智能体在重连或新会话中遗忘项目历史的问题，减少重复解释、全量加载历史和无关上下文造成的 Token 消耗。
+- **核心能力**：自动捕获并压缩会话观察；按项目、类型和日期搜索历史；分层检索索引、时间线与完整记录；控制敏感内容排除和上下文注入
+- **适用场景**：适合长期使用 Claude Code、Codex、Gemini、OpenCode 等智能体维护项目的开发者。
+- **关注事项**：要求 Node.js 20+，Bun 与 uv 可自动安装；本地使用 SQLite 和 Chroma；需通过专用安装器注册钩子；Apache-2.0。
+
+#### 项目概况
+
+- **仓库**：[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
+- **Stars**：89,569
+- **主要语言**：JavaScript
+- **Topics**：ai、ai-agents、ai-memory、anthropic、artificial-intelligence、chromadb、claude、claude-agent-sdk、claude-agents、claude-code、claude-code-plugin、claude-skills、embeddings、long-term-memory、mem0、memory-engine、openmemory、rag、sqlite、supermemory
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-04T18:32:00Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +121
+
+---
+
+<a id="project-detail-100"></a>
+### 100. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+
+[↖️ 返回表格中的 #100](#project-row-100)
+
+#### 中文分析
+
+- **项目是做什么的**：面向 AI 编程智能体和视频作者的开源 HTML 视频框架，将网页式创作确定性渲染为 MP4。
+- **怎么做到的**：用 HTML、CSS、媒体和可寻址动画描述作品，通过 CLI 进行检查、预览和渲染；提供技能路由与多类创作工作流，可组合 GSAP、Lottie、Three.js、Anime.js、WAAPI 等动画机制。
+- **解决了什么问题**：让熟悉 Web 技术或使用智能体的创作者无需传统视频时间线工具，即可用代码生成可复现的视频、动效和演示内容。
+- **核心能力**：将 HTML、CSS 和媒体确定性渲染为 MP4；制作产品视频、讲解、字幕、动效和音乐视频；创建交互式幻灯片；从 Remotion 组合迁移至 HTML
+- **适用场景**：适合用 Codex、Claude Code、Cursor 等智能体制作营销视频、技术讲解、动态图形或演示文稿。
+- **关注事项**：需 Node/npm 安装 CLI 与技能；不同技能安装方式和版本新鲜度有差异；部分工作流可能使用外部媒体；Apache-2.0。
+
+#### 项目概况
+
+- **仓库**：[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+- **Stars**：39,495
+- **主要语言**：TypeScript
+- **Topics**：ai、animation、ffmpeg、framework、gsap、html、mcp、puppeteer、rendering、typescript、video
+- **许可证**：Apache-2.0
+- **最近推送**：2026-08-05T01:02:03Z
+
+#### 热度与增长证据
+
+- 实际快照 1 日 Stars 增量 +131
 
 ---
