@@ -1,8 +1,8 @@
-# GitHub 跨平台热门软件日报 · 2026-08-15
+# GitHub 跨平台热门软件日报 · 2026-08-16
 
 > 自动筛选同时提供 macOS 与 Windows 安装包的 GitHub 热门软件。Latest Release 必须同时包含两端安装包。
 
-- 生成时间：2026-08-15T08:32:35+08:00
+- 生成时间：2026-08-16T08:31:37+08:00
 - 发现候选：1000 个
 - 已分析候选：600 个
 - 入榜软件：100 个
@@ -10,139 +10,164 @@
 
 | 详情 ↘️ | 新增 | 软件 | 中文简介 | 热度 | Stars | 主要语言 | 平台证据 |
 |:---:|:---:|---|---|---|---:|---|---|
-| <a id="project-row-1"></a>[#1 ↘️](#project-detail-1) | — | [lightningpixel/modly](https://github.com/lightningpixel/modly) | 使用本地 AI 从图片或提示词生成 3D 模型，完全由 GPU 运行的桌面应用 | Daily Trending #9，今日 +579 Stars | 5,931 | TypeScript | macOS 安装包：[Modly-0.4.1-arm64.dmg](https://github.com/lightningpixel/modly/releases/download/v0.4.1/Modly-0.4.1-arm64.dmg)；Windows 安装包：[Modly-Setup-0.4.1.exe](https://github.com/lightningpixel/modly/releases/download/v0.4.1/Modly-Setup-0.4.1.exe) |
-| <a id="project-row-2"></a>[#2 ↘️](#project-detail-2) | — | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 开源自托管远程桌面替代方案。 | Daily Trending #14，今日 +143 Stars | 120,622 | Rust | macOS 安装包：[rustdesk-1.4.9-aarch64.dmg](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.dmg)、[rustdesk-1.4.9-x86_64.dmg](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-x86_64.dmg)；Windows 安装包：[rustdesk-1.4.9-aarch64.exe](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.exe)、[rustdesk-1.4.9-aarch64.msi](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.msi) |
-| <a id="project-row-3"></a>[#3 ↘️](#project-detail-3) | — | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 用于本地运行和训练大语言模型及扩散模型的界面 | Daily Trending #16，今日 +501 Stars | 71,502 | Python | macOS 安装包：[Unsloth-Desktop-0_1_800_beta-MacOS.dmg](https://github.com/unslothai/unsloth/releases/download/v0.1.800-beta/Unsloth-Desktop-0_1_800_beta-MacOS.dmg)；Windows 安装包：[Unsloth-Desktop-0_1_800_beta-Windows.exe](https://github.com/unslothai/unsloth/releases/download/v0.1.800-beta/Unsloth-Desktop-0_1_800_beta-Windows.exe) |
-| <a id="project-row-4"></a>[#4 ↘️](#project-detail-4) | — | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 支持多智能代理的一体化跨平台桌面助手。 | 近期活跃热门仓库 | 127,269 | Rust | macOS 安装包：[CC-Switch-v3.19.2-macOS.dmg](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-macOS.dmg)；Windows 安装包：[CC-Switch-v3.19.2-Windows-arm64.msi](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-Windows-arm64.msi)、[CC-Switch-v3.19.2-Windows.msi](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-Windows.msi) |
-| <a id="project-row-5"></a>[#5 ↘️](#project-detail-5) | — | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 本地优先的开源设计工具，支持多种导出格式。 | 近期活跃热门仓库 | 86,326 | TypeScript | macOS 安装包：[open-design-0.19.2-mac-arm64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.19.2/open-design-0.19.2-mac-arm64.dmg)、[open-design-0.19.2-mac-x64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.19.2/open-design-0.19.2-mac-x64.dmg)；Windows 安装包：[open-design-0.19.2-win-x64-setup.exe](https://github.com/nexu-io/open-design/releases/download/open-design-v0.19.2/open-design-0.19.2-win-x64-setup.exe) |
-| <a id="project-row-6"></a>[#6 ↘️](#project-detail-6) | — | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 基于AI驱动的软件开发平台。 | 近期活跃热门仓库 | 84,060 | TypeScript | macOS 安装包：[OpenHands-Agent-Canvas-1.13.0-arm64.dmg](https://github.com/OpenHands/OpenHands/releases/download/v1.13.0/OpenHands-Agent-Canvas-1.13.0-arm64.dmg)；Windows 安装包：[OpenHands-Agent-Canvas-Setup-1.13.0.exe](https://github.com/OpenHands/OpenHands/releases/download/v1.13.0/OpenHands-Agent-Canvas-Setup-1.13.0.exe) |
-| <a id="project-row-7"></a>[#7 ↘️](#project-detail-7) | — | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 隐私优先的开源下一代知识库平台。 | 近期活跃热门仓库 | 71,552 | TypeScript | macOS 安装包：[affine-0.27.3-stable-macos-arm64.dmg](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-macos-arm64.dmg)、[affine-0.27.3-stable-macos-x64.dmg](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-macos-x64.dmg)；Windows 安装包：[affine-0.27.3-stable-windows-arm64.exe](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-windows-arm64.exe)、[affine-0.27.3-stable-windows-arm64.nsis.exe](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-windows-arm64.nsis.exe) |
-| <a id="project-row-8"></a>[#8 ↘️](#project-detail-8) | — | [Eugeny/tabby](https://github.com/Eugeny/tabby) | 现代化终端工具。 | 近期活跃热门仓库 | 73,924 | TypeScript | macOS 安装包：[tabby-1.0.235-macos-arm64.dmg](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-macos-arm64.dmg)、[tabby-1.0.235-macos-x86_64.dmg](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-macos-x86_64.dmg)；Windows 安装包：[tabby-1.0.235-setup-arm64.exe](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-setup-arm64.exe)、[tabby-1.0.235-setup-x64.exe](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-setup-x64.exe) |
-| <a id="project-row-9"></a>[#9 ↘️](#project-detail-9) | — | [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | 跨平台的命令行自动化工具。 | 近期活跃热门仓库 | 54,848 | C# | macOS 安装包：[powershell-7.6.5-osx-arm64.pkg](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/powershell-7.6.5-osx-arm64.pkg)、[powershell-7.6.5-osx-x64.pkg](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/powershell-7.6.5-osx-x64.pkg)；Windows 安装包：[PowerShell-7.6.5-win-arm64.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/PowerShell-7.6.5-win-arm64.msi)、[PowerShell-7.6.5-win-x64.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/PowerShell-7.6.5-win-x64.msi) |
-| <a id="project-row-10"></a>[#10 ↘️](#project-detail-10) | — | [laurent22/joplin](https://github.com/laurent22/joplin) | 支持多平台同步的隐私笔记应用。 | 近期活跃热门仓库 | 55,944 | TypeScript | macOS 安装包：[Joplin-3.6.15-arm64.DMG](https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-3.6.15-arm64.DMG)、[Joplin-3.6.15.dmg](https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-3.6.15.dmg)；Windows 安装包：[Joplin-Setup-3.6.15.exe](https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-Setup-3.6.15.exe)、[JoplinPortable.exe](https://github.com/laurent22/joplin/releases/download/v3.6.15/JoplinPortable.exe) |
-| <a id="project-row-11"></a>[#11 ↘️](#project-detail-11) | — | [WerWolv/ImHex](https://github.com/WerWolv/ImHex) | 适合逆向工程师的十六进制编辑器。 | 近期活跃热门仓库 | 54,460 | C++ | macOS 安装包：[imhex-1.38.1-macOS-arm64.dmg](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-arm64.dmg)、[imhex-1.38.1-macOS-NoGPU-x86_64.dmg](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-NoGPU-x86_64.dmg)；Windows 安装包：[imhex-1.38.1-Windows-arm64.msi](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-arm64.msi)、[imhex-1.38.1-Windows-x86_64.msi](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-x86_64.msi) |
-| <a id="project-row-12"></a>[#12 ↘️](#project-detail-12) | — | [agalwood/Motrix](https://github.com/agalwood/Motrix) | 功能完善的下载管理器。 | 近期活跃热门仓库 | 52,465 | TypeScript | macOS 安装包：[Motrix-1.8.19-arm64.dmg](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-arm64.dmg)、[Motrix-1.8.19-universal.dmg](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-universal.dmg)；Windows 安装包：[Motrix-1.8.19-ia32.exe](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-ia32.exe)、[Motrix-1.8.19-x64.exe](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-x64.exe) |
-| <a id="project-row-13"></a>[#13 ↘️](#project-detail-13) | — | [KRTirtho/spotube](https://github.com/KRTirtho/spotube) | 开源跨平台音乐流媒体应用。 | 近期活跃热门仓库 | 48,359 | Dart | macOS 安装包：[Spotube-macos-universal.dmg](https://github.com/KRTirtho/spotube/releases/download/v5.1.2/Spotube-macos-universal.dmg)、[Spotube-macos-universal.pkg](https://github.com/KRTirtho/spotube/releases/download/v5.1.2/Spotube-macos-universal.pkg)；Windows 安装包：[Spotube-windows-x86_64-setup.exe](https://github.com/KRTirtho/spotube/releases/download/v5.1.2/Spotube-windows-x86_64-setup.exe) |
-| <a id="project-row-14"></a>[#14 ↘️](#project-detail-14) | — | [stablyai/orca](https://github.com/stablyai/orca) | 支持多代理并行的AI开发环境。 | 近期活跃热门仓库 | 45,677 | TypeScript | macOS 安装包：[orca-macos-arm64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.182/orca-macos-arm64.dmg)、[orca-macos-x64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.182/orca-macos-x64.dmg)；Windows 安装包：[orca-windows-setup.exe](https://github.com/stablyai/orca/releases/download/v1.4.182/orca-windows-setup.exe) |
-| <a id="project-row-15"></a>[#15 ↘️](#project-detail-15) | — | [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 开源、隐私优先且支持自托管的人与 AI 智能体协作知识空间 | 近期活跃热门仓库 | 45,802 | TypeScript | macOS 安装包：[siyuan-3.8.0-mac-arm64.dmg](https://github.com/siyuan-note/siyuan/releases/download/v3.8.0/siyuan-3.8.0-mac-arm64.dmg)、[siyuan-3.8.0-mac.dmg](https://github.com/siyuan-note/siyuan/releases/download/v3.8.0/siyuan-3.8.0-mac.dmg)；Windows 安装包：[siyuan-3.8.0-win-arm64.exe](https://github.com/siyuan-note/siyuan/releases/download/v3.8.0/siyuan-3.8.0-win-arm64.exe)、[siyuan-3.8.0-win.exe](https://github.com/siyuan-note/siyuan/releases/download/v3.8.0/siyuan-3.8.0-win.exe) |
-| <a id="project-row-16"></a>[#16 ↘️](#project-detail-16) | — | [usebruno/bruno](https://github.com/usebruno/bruno) | 开源轻量级API测试和探索IDE。 | 近期活跃热门仓库 | 46,350 | JavaScript | macOS 安装包：[bruno_4.0.0_arm64_mac.dmg](https://github.com/usebruno/bruno/releases/download/v4.0.0/bruno_4.0.0_arm64_mac.dmg)、[bruno_4.0.0_arm64_mac.pkg](https://github.com/usebruno/bruno/releases/download/v4.0.0/bruno_4.0.0_arm64_mac.pkg)；Windows 安装包：[bruno_4.0.0_arm64_win.exe](https://github.com/usebruno/bruno/releases/download/v4.0.0/bruno_4.0.0_arm64_win.exe)、[bruno_4.0.0_arm64_win.msi](https://github.com/usebruno/bruno/releases/download/v4.0.0/bruno_4.0.0_arm64_win.msi) |
-| <a id="project-row-17"></a>[#17 ↘️](#project-detail-17) | — | [cli/cli](https://github.com/cli/cli) | GitHub官方命令行工具。 | 近期活跃热门仓库 | 45,820 | Go | macOS 安装包：[gh_2.97.0_macOS_universal.pkg](https://github.com/cli/cli/releases/download/v2.97.0/gh_2.97.0_macOS_universal.pkg)；Windows 安装包：[gh_2.97.0_windows_386.msi](https://github.com/cli/cli/releases/download/v2.97.0/gh_2.97.0_windows_386.msi)、[gh_2.97.0_windows_amd64.msi](https://github.com/cli/cli/releases/download/v2.97.0/gh_2.97.0_windows_amd64.msi) |
-| <a id="project-row-18"></a>[#18 ↘️](#project-detail-18) | — | [janhq/jan](https://github.com/janhq/jan) | 完全离线运行的开源ChatGPT替代品。 | 近期活跃热门仓库 | 43,998 | TypeScript | macOS 安装包：[Jan_0.8.4_universal.dmg](https://github.com/janhq/jan/releases/download/v0.8.4/Jan_0.8.4_universal.dmg)；Windows 安装包：[Jan_0.8.4_x64-setup.exe](https://github.com/janhq/jan/releases/download/v0.8.4/Jan_0.8.4_x64-setup.exe) |
-| <a id="project-row-19"></a>[#19 ↘️](#project-detail-19) | — | [LizardByte/Sunshine](https://github.com/LizardByte/Sunshine) | Moonlight的自托管游戏流媒体服务器。 | 近期活跃热门仓库 | 40,168 | C++ | macOS 安装包：[Sunshine-macOS-arm64.dmg](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-macOS-arm64.dmg)、[Sunshine-macOS-x86_64.dmg](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-macOS-x86_64.dmg)；Windows 安装包：[Sunshine-Windows-AMD64-installer.exe](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-Windows-AMD64-installer.exe)、[Sunshine-Windows-AMD64-installer.msi](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-Windows-AMD64-installer.msi) |
-| <a id="project-row-20"></a>[#20 ↘️](#project-detail-20) | — | [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) | 构建个人知识库的笔记软件。 | 近期活跃热门仓库 | 37,416 | TypeScript | macOS 安装包：[TriliumNotes-v0.104.1-macos-arm64.dmg](https://github.com/TriliumNext/Trilium/releases/download/v0.104.1/TriliumNotes-v0.104.1-macos-arm64.dmg)、[TriliumNotes-v0.104.1-macos-x64.dmg](https://github.com/TriliumNext/Trilium/releases/download/v0.104.1/TriliumNotes-v0.104.1-macos-x64.dmg)；Windows 安装包：[TriliumNotes-v0.104.1-windows-arm64.exe](https://github.com/TriliumNext/Trilium/releases/download/v0.104.1/TriliumNotes-v0.104.1-windows-arm64.exe)、[TriliumNotes-v0.104.1-windows-x64.exe](https://github.com/TriliumNext/Trilium/releases/download/v0.104.1/TriliumNotes-v0.104.1-windows-x64.exe) |
-| <a id="project-row-21"></a>[#21 ↘️](#project-detail-21) | — | [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 基于next.js的AI辅助draw.io图表编辑应用。 | 近期活跃热门仓库 | 34,866 | TypeScript | macOS 安装包：[Next-AI-Draw.io-0.4.16-arm64.dmg](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next-AI-Draw.io-0.4.16-arm64.dmg)、[Next-AI-Draw.io-0.4.16.dmg](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next-AI-Draw.io-0.4.16.dmg)；Windows 安装包：[Next.AI.Draw.io.0.4.16.exe](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next.AI.Draw.io.0.4.16.exe)、[Next.AI.Draw.io.Setup.0.4.16.exe](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next.AI.Draw.io.Setup.0.4.16.exe) |
-| <a id="project-row-22"></a>[#22 ↘️](#project-detail-22) | — | [tw93/Pake](https://github.com/tw93/Pake) | 一键将网页转换为桌面应用。 | 近期活跃热门仓库 | 60,716 | Rust | macOS 安装包：[ChatGPT.dmg](https://github.com/tw93/Pake/releases/download/V3.15.6/ChatGPT.dmg)、[DeepSeek.dmg](https://github.com/tw93/Pake/releases/download/V3.15.6/DeepSeek.dmg)；Windows 安装包：[ChatGPT_x64.msi](https://github.com/tw93/Pake/releases/download/V3.15.6/ChatGPT_x64.msi)、[DeepSeek_x64.msi](https://github.com/tw93/Pake/releases/download/V3.15.6/DeepSeek_x64.msi) |
-| <a id="project-row-23"></a>[#23 ↘️](#project-detail-23) | — | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 轻松监控网络流量 | 近期活跃热门仓库 | 40,537 | Rust | macOS 安装包：[Sniffnet_macOS_AppleSilicon.dmg](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_macOS_AppleSilicon.dmg)、[Sniffnet_macOS_Intel.dmg](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_macOS_Intel.dmg)；Windows 安装包：[Sniffnet_Windows_arm64.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_Windows_arm64.msi)、[Sniffnet_Windows_x64.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_Windows_x64.msi) |
-| <a id="project-row-24"></a>[#24 ↘️](#project-detail-24) | — | [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop) | Pear：音乐播放器扩展。 | 近期活跃热门仓库 | 33,061 | TypeScript | macOS 安装包：[YouTube-Music-3.12.0-arm64.dmg](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-3.12.0-arm64.dmg)、[YouTube-Music-3.12.0.dmg](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-3.12.0.dmg)；Windows 安装包：[YouTube-Music-3.12.0.exe](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-3.12.0.exe)、[YouTube-Music-Web-Setup-3.12.0.exe](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-Web-Setup-3.12.0.exe) |
-| <a id="project-row-25"></a>[#25 ↘️](#project-detail-25) | — | [cjpais/Handy](https://github.com/cjpais/Handy) | 完全离线的开源语音转文字应用。 | 近期活跃热门仓库 | 29,515 | Rust | macOS 安装包：[Handy_0.9.5_aarch64.dmg](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_aarch64.dmg)、[Handy_0.9.5_x64.dmg](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_x64.dmg)；Windows 安装包：[Handy_0.9.5_arm64-setup.exe](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_arm64-setup.exe)、[Handy_0.9.5_arm64_en-US.msi](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_arm64_en-US.msi) |
-| <a id="project-row-26"></a>[#26 ↘️](#project-detail-26) | — | [Wox-launcher/Wox](https://github.com/Wox-launcher/Wox) | 跨平台高效启动器。 | 近期活跃热门仓库 | 27,222 | Go | macOS 安装包：[wox-mac-amd64.dmg](https://github.com/Wox-launcher/Wox/releases/download/v2.3.0/wox-mac-amd64.dmg)、[wox-mac-arm64.dmg](https://github.com/Wox-launcher/Wox/releases/download/v2.3.0/wox-mac-arm64.dmg)；Windows 安装包：[wox-windows-amd64.exe](https://github.com/Wox-launcher/Wox/releases/download/v2.3.0/wox-windows-amd64.exe) |
-| <a id="project-row-27"></a>[#27 ↘️](#project-detail-27) | — | [VSCodium/vscodium](https://github.com/VSCodium/vscodium) | 无微软品牌和遥测的VS Code二进制版。 | 近期活跃热门仓库 | 32,819 | Shell | macOS 安装包：[VSCodium.arm64.1.126.04524.dmg](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium.arm64.1.126.04524.dmg)、[VSCodium.x64.1.126.04524.dmg](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium.x64.1.126.04524.dmg)；Windows 安装包：[VSCodium-x64-1.126.04524.msi](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium-x64-1.126.04524.msi)、[VSCodium-x64-updates-disabled-1.126.04524.msi](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium-x64-updates-disabled-1.126.04524.msi) |
-| <a id="project-row-28"></a>[#28 ↘️](#project-detail-28) | — | [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) | 功能强大且易用的截图软件。 | 近期活跃热门仓库 | 30,623 | C++ | macOS 安装包：[Flameshot-14.0-macos-arm64.dmg](https://github.com/flameshot-org/flameshot/releases/download/v14.0.0/Flameshot-14.0-macos-arm64.dmg)、[Flameshot-14.0-macos-intel.dmg](https://github.com/flameshot-org/flameshot/releases/download/v14.0.0/Flameshot-14.0-macos-intel.dmg)；Windows 安装包：[Flameshot-14.0.0-win64.msi](https://github.com/flameshot-org/flameshot/releases/download/v14.0.0/Flameshot-14.0.0-win64.msi) |
-| <a id="project-row-29"></a>[#29 ↘️](#project-detail-29) | — | [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) | 图形化包管理器管理工具。 | 近期活跃热门仓库 | 25,541 | C# | macOS 安装包：[UniGetUI.macos-arm64.dmg](https://github.com/Devolutions/UniGetUI/releases/download/v2026.2.7/UniGetUI.macos-arm64.dmg)、[UniGetUI.macos-x64.dmg](https://github.com/Devolutions/UniGetUI/releases/download/v2026.2.7/UniGetUI.macos-x64.dmg)；Windows 安装包：[UniGetUI.Installer.arm64.exe](https://github.com/Devolutions/UniGetUI/releases/download/v2026.2.7/UniGetUI.Installer.arm64.exe)、[UniGetUI.Installer.exe](https://github.com/Devolutions/UniGetUI/releases/download/v2026.2.7/UniGetUI.Installer.exe) |
-| <a id="project-row-30"></a>[#30 ↘️](#project-detail-30) | — | [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) | 跨平台的KeePass密码管理器移植版。 | 近期活跃热门仓库 | 28,389 | C++ | macOS 安装包：[KeePassXC-2.7.12-arm64.dmg](https://github.com/keepassxreboot/keepassxc/releases/download/2.7.12/KeePassXC-2.7.12-arm64.dmg)、[KeePassXC-2.7.12-x86_64.dmg](https://github.com/keepassxreboot/keepassxc/releases/download/2.7.12/KeePassXC-2.7.12-x86_64.dmg)；Windows 安装包：[KeePassXC-2.7.12-Win64-LegacyWindows.msi](https://github.com/keepassxreboot/keepassxc/releases/download/2.7.12/KeePassXC-2.7.12-Win64-LegacyWindows.msi)、[KeePassXC-2.7.12-Win64.msi](https://github.com/keepassxreboot/keepassxc/releases/download/2.7.12/KeePassXC-2.7.12-Win64.msi) |
-| <a id="project-row-31"></a>[#31 ↘️](#project-detail-31) | — | [beekeeper-studio/beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) | Beekeeper Studio：现代易用的多数据库SQL客户端。 | 近期活跃热门仓库 | 23,429 | TypeScript | macOS 安装包：[Beekeeper-Studio-6.0.1-arm64.dmg](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1-arm64.dmg)、[Beekeeper-Studio-6.0.1.dmg](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1.dmg)；Windows 安装包：[Beekeeper-Studio-6.0.1-portable.exe](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1-portable.exe)、[Beekeeper-Studio-Setup-6.0.1.exe](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-Setup-6.0.1.exe) |
-| <a id="project-row-32"></a>[#32 ↘️](#project-detail-32) | — | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | 支持多协议的高速跨平台下载管理器。 | 近期活跃热门仓库 | 25,803 | Go | macOS 安装包：[Gopeed-v1.9.3-macos-amd64.dmg](https://github.com/GopeedLab/gopeed/releases/download/v1.9.3/Gopeed-v1.9.3-macos-amd64.dmg)、[Gopeed-v1.9.3-macos-arm64.dmg](https://github.com/GopeedLab/gopeed/releases/download/v1.9.3/Gopeed-v1.9.3-macos-arm64.dmg)；Windows 安装包：[Gopeed-v1.9.3-windows-amd64.exe](https://github.com/GopeedLab/gopeed/releases/download/v1.9.3/Gopeed-v1.9.3-windows-amd64.exe)、[Gopeed-v1.9.3-windows-arm64.exe](https://github.com/GopeedLab/gopeed/releases/download/v1.9.3/Gopeed-v1.9.3-windows-arm64.exe) |
-| <a id="project-row-33"></a>[#33 ↘️](#project-detail-33) | — | [alacritty/alacritty](https://github.com/alacritty/alacritty) | 跨平台OpenGL终端模拟器。 | 近期活跃热门仓库 | 65,372 | Rust | macOS 安装包：[Alacritty-v0.17.0.dmg](https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0.dmg)；Windows 安装包：[Alacritty-v0.17.0-installer.msi](https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi)、[Alacritty-v0.17.0-portable.exe](https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-portable.exe) |
-| <a id="project-row-34"></a>[#34 ↘️](#project-detail-34) | — | [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) | Super Productivity：集成时间管理的高级待办事项应用。 | 近期活跃热门仓库 | 21,354 | TypeScript | macOS 安装包：[superProductivity-arm64.dmg](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/superProductivity-arm64.dmg)、[superProductivity-universal.dmg](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/superProductivity-universal.dmg)；Windows 安装包：[Super-Productivity-Setup-arm64.exe](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/Super-Productivity-Setup-arm64.exe)、[Super-Productivity-Setup-x64.exe](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/Super-Productivity-Setup-x64.exe) |
-| <a id="project-row-35"></a>[#35 ↘️](#project-detail-35) | — | [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | 一个基于 Electron 的音乐软件 | 近期活跃热门仓库 | 52,741 | TypeScript | macOS 安装包：[lx-music-desktop-2.12.2-arm64.dmg](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.2/lx-music-desktop-2.12.2-arm64.dmg)、[lx-music-desktop-2.12.2-x64.dmg](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.2/lx-music-desktop-2.12.2-x64.dmg)；Windows 安装包：[lx-music-desktop-v2.12.2-arm64-Setup.exe](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.2/lx-music-desktop-v2.12.2-arm64-Setup.exe)、[lx-music-desktop-v2.12.2-win7_x64-Setup.exe](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.2/lx-music-desktop-v2.12.2-win7_x64-Setup.exe) |
-| <a id="project-row-36"></a>[#36 ↘️](#project-detail-36) | — | [mountain-loop/yaak](https://github.com/mountain-loop/yaak) | 直观的桌面API客户端，支持多种协议。 | 近期活跃热门仓库 | 18,992 | TypeScript | macOS 安装包：[Yaak_2026.6.0_aarch64.dmg](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_aarch64.dmg)、[Yaak_2026.6.0_x64.dmg](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_x64.dmg)；Windows 安装包：[Yaak_2026.6.0_arm64-setup-machine.exe](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_arm64-setup-machine.exe)、[Yaak_2026.6.0_arm64-setup.exe](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_arm64-setup.exe) |
-| <a id="project-row-37"></a>[#37 ↘️](#project-detail-37) | — | [nukeop/nuclear](https://github.com/nukeop/nuclear) | 免费音乐流媒体播放器。 | 近期活跃热门仓库 | 18,274 | TypeScript | macOS 安装包：[Nuclear_1.47.0_aarch64.dmg](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_aarch64.dmg)、[Nuclear_1.47.0_x64.dmg](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_x64.dmg)；Windows 安装包：[Nuclear_1.47.0_x64-setup.exe](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_x64-setup.exe)、[Nuclear_1.47.0_x64_en-US.msi](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_x64_en-US.msi) |
-| <a id="project-row-38"></a>[#38 ↘️](#project-detail-38) | — | [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat) | 具备记忆功能的开源AI助手。 | 近期活跃热门仓库 | 17,248 | TypeScript | macOS 安装包：[Rowboat-darwin-arm64-0.8.7.dmg](https://github.com/rowboatlabs/rowboat/releases/download/v0.8.7/Rowboat-darwin-arm64-0.8.7.dmg)、[Rowboat-darwin-x64-0.8.7.dmg](https://github.com/rowboatlabs/rowboat/releases/download/v0.8.7/Rowboat-darwin-x64-0.8.7.dmg)；Windows 安装包：[Rowboat-win32-x64-0.8.7-setup.exe](https://github.com/rowboatlabs/rowboat/releases/download/v0.8.7/Rowboat-win32-x64-0.8.7-setup.exe) |
-| <a id="project-row-39"></a>[#39 ↘️](#project-detail-39) | — | [audacity/audacity](https://github.com/audacity/audacity) | 音频编辑器。 | 近期活跃热门仓库 | 17,571 | C++ | macOS 安装包：[audacity-macOS-3.7.8-arm64.dmg](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-macOS-3.7.8-arm64.dmg)、[audacity-macOS-3.7.8-universal.dmg](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-macOS-3.7.8-universal.dmg)；Windows 安装包：[audacity-win-3.7.8-32bit.exe](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-win-3.7.8-32bit.exe)、[audacity-win-3.7.8-64bit.exe](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-win-3.7.8-64bit.exe) |
-| <a id="project-row-40"></a>[#40 ↘️](#project-detail-40) | — | [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | 集成AI的跨平台终端工具。 | 近期活跃热门仓库 | 22,020 | Go | macOS 安装包：[Wave-darwin-arm64-0.14.5.dmg](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-darwin-arm64-0.14.5.dmg)、[Wave-darwin-x64-0.14.5.dmg](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-darwin-x64-0.14.5.dmg)；Windows 安装包：[Wave-win32-x64-0.14.5.exe](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-win32-x64-0.14.5.exe)、[Wave-win32-x64-0.14.5.msi](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-win32-x64-0.14.5.msi) |
-| <a id="project-row-41"></a>[#41 ↘️](#project-detail-41) | — | [amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager) | 加速下载的下载管理器。 | 近期活跃热门仓库 | 17,228 | Kotlin | macOS 安装包：[ABDownloadManager_1.10.1_mac_arm64.dmg](https://github.com/amir1376/ab-download-manager/releases/download/v1.10.1/ABDownloadManager_1.10.1_mac_arm64.dmg)、[ABDownloadManager_1.10.1_mac_x64.dmg](https://github.com/amir1376/ab-download-manager/releases/download/v1.10.1/ABDownloadManager_1.10.1_mac_x64.dmg)；Windows 安装包：[ABDownloadManager_1.10.1_windows_arm64.exe](https://github.com/amir1376/ab-download-manager/releases/download/v1.10.1/ABDownloadManager_1.10.1_windows_arm64.exe)、[ABDownloadManager_1.10.1_windows_x64.exe](https://github.com/amir1376/ab-download-manager/releases/download/v1.10.1/ABDownloadManager_1.10.1_windows_x64.exe) |
-| <a id="project-row-42"></a>[#42 ↘️](#project-detail-42) | — | [electerm/electerm](https://github.com/electerm/electerm) | 支持多种远程协议和串口的跨平台客户端 | 近期活跃热门仓库 | 14,811 | JavaScript | macOS 安装包：[electerm-5.1.20-mac-arm64.dmg](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-mac-arm64.dmg)、[electerm-5.1.20-mac-x64.dmg](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-mac-x64.dmg)；Windows 安装包：[electerm-5.1.20-win-arm64-installer.exe](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-win-arm64-installer.exe)、[electerm-5.1.20-win-x64-installer.exe](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-win-x64-installer.exe) |
-| <a id="project-row-43"></a>[#43 ↘️](#project-detail-43) | — | [Termix-SSH/Termix](https://github.com/Termix-SSH/Termix) | 自托管的SSH和远程桌面管理工具。 | 近期活跃热门仓库 | 14,771 | TypeScript | macOS 安装包：[termix_macos_arm64_dmg.dmg](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_macos_arm64_dmg.dmg)、[termix_macos_universal_dmg.dmg](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_macos_universal_dmg.dmg)；Windows 安装包：[termix_windows_ia32_msi.msi](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_windows_ia32_msi.msi)、[termix_windows_ia32_nsis.exe](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_windows_ia32_nsis.exe) |
-| <a id="project-row-44"></a>[#44 ↘️](#project-detail-44) | — | [t8y2/dbx](https://github.com/t8y2/dbx) | 是支持70+数据库的轻量级跨平台数据库客户端，含AI助手和多种运行环境。 | 近期活跃热门仓库 | 14,751 | Rust | macOS 安装包：[DBX_0.5.84_aarch64.dmg](https://github.com/t8y2/dbx/releases/download/v0.5.84/DBX_0.5.84_aarch64.dmg)、[DBX_0.5.84_x64.dmg](https://github.com/t8y2/dbx/releases/download/v0.5.84/DBX_0.5.84_x64.dmg)；Windows 安装包：[DBX_0.5.84_arm64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.5.84/DBX_0.5.84_arm64-setup.exe)、[DBX_0.5.84_arm64-webview2-offline-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.5.84/DBX_0.5.84_arm64-webview2-offline-setup.exe) |
-| <a id="project-row-45"></a>[#45 ↘️](#project-detail-45) | — | [espanso/espanso](https://github.com/espanso/espanso) | 注重隐私的跨平台文本扩展工具，Rust开发。 | 近期活跃热门仓库 | 14,279 | Rust | macOS 安装包：[Espanso-Mac-Universal.dmg](https://github.com/espanso/espanso/releases/download/v2.4.0/Espanso-Mac-Universal.dmg)；Windows 安装包：[Espanso-Win-Installer-x86_64.exe](https://github.com/espanso/espanso/releases/download/v2.4.0/Espanso-Win-Installer-x86_64.exe) |
-| <a id="project-row-46"></a>[#46 ↘️](#project-detail-46) | — | [streetwriters/notesnook](https://github.com/streetwriters/notesnook) | 完全开源且端到端加密的笔记软件，Evernote替代品。 | 近期活跃热门仓库 | 14,410 | TypeScript | macOS 安装包：[notesnook_mac_arm64.dmg](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_mac_arm64.dmg)、[notesnook_mac_x64.dmg](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_mac_x64.dmg)；Windows 安装包：[notesnook_win.exe](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_win.exe)、[notesnook_win_arm64.exe](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_win_arm64.exe) |
-| <a id="project-row-47"></a>[#47 ↘️](#project-detail-47) | — | [getpaseo/paseo](https://github.com/getpaseo/paseo) | 桌面和移动端多智能体编程协调工具。 | 近期活跃热门仓库 | 13,715 | TypeScript | macOS 安装包：[Paseo-0.4.0-arm64.dmg](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-0.4.0-arm64.dmg)、[Paseo-0.4.0-x64.dmg](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-0.4.0-x64.dmg)；Windows 安装包：[Paseo-Setup-0.4.0-arm64.exe](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-Setup-0.4.0-arm64.exe)、[Paseo-Setup-0.4.0-x64.exe](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-Setup-0.4.0-x64.exe) |
-| <a id="project-row-48"></a>[#48 ↘️](#project-detail-48) | — | [mltframework/shotcut](https://github.com/mltframework/shotcut) | 跨平台开源视频编辑器，基于Qt和GPLv3。 | 近期活跃热门仓库 | 14,919 | C++ | macOS 安装包：[shotcut-macos-26.8.1.dmg](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-macos-26.8.1.dmg)、[shotcut-macos-unsigned-26.8.1.dmg](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-macos-unsigned-26.8.1.dmg)；Windows 安装包：[shotcut-win64-26.8.1.exe](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-win64-26.8.1.exe)、[shotcut-win_ARM-26.8.1.exe](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-win_ARM-26.8.1.exe) |
-| <a id="project-row-49"></a>[#49 ↘️](#project-detail-49) | — | [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) | 本地优先的跨平台桌面工作空间，支持多智能体和多模型。 | 近期活跃热门仓库 | 14,122 | TypeScript | macOS 安装包：[Claude-Code-Haha-0.5.4-mac-arm64.dmg](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-mac-arm64.dmg)、[Claude-Code-Haha-0.5.4-mac-x64.dmg](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-mac-x64.dmg)；Windows 安装包：[Claude-Code-Haha-0.5.4-win-arm64.exe](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-win-arm64.exe)、[Claude-Code-Haha-0.5.4-win-x64.exe](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-win-x64.exe) |
-| <a id="project-row-50"></a>[#50 ↘️](#project-detail-50) | — | [codexu/note-gen](https://github.com/codexu/note-gen) | 本地优先的 Markdown 应用，用 AI 将零散记录整理成清晰笔记。 | 近期活跃热门仓库 | 12,624 | TypeScript | macOS 安装包：[NoteGen_0.34.1_aarch64.dmg](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_aarch64.dmg)、[NoteGen_0.34.1_x64.dmg](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_x64.dmg)；Windows 安装包：[NoteGen_0.34.1_x64-setup.exe](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_x64-setup.exe)、[NoteGen_0.34.1_x64_en-US.msi](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_x64_en-US.msi) |
-| <a id="project-row-51"></a>[#51 ↘️](#project-detail-51) | — | [dail8859/NotepadNext](https://github.com/dail8859/NotepadNext) | 跨平台的Notepad++重实现文本编辑器。 | 近期活跃热门仓库 | 14,467 | C++ | macOS 安装包：[NotepadNext-v0.14.dmg](https://github.com/dail8859/NotepadNext/releases/download/v0.14/NotepadNext-v0.14.dmg)；Windows 安装包：[NotepadNext-v0.14-Installer.exe](https://github.com/dail8859/NotepadNext/releases/download/v0.14/NotepadNext-v0.14-Installer.exe) |
-| <a id="project-row-52"></a>[#52 ↘️](#project-detail-52) | — | [ai-shifu/ChatALL](https://github.com/ai-shifu/ChatALL) | 同时与 ChatGPT、Bing Chat、Claude 等模型对话，找出最佳答案 | 近期活跃热门仓库 | 16,471 | JavaScript | macOS 安装包：[ChatALL-1.85.110-mac-arm64.dmg](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-mac-arm64.dmg)、[ChatALL-1.85.110-mac-x64.dmg](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-mac-x64.dmg)；Windows 安装包：[ChatALL-1.85.110-win-arm64.exe](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-win-arm64.exe)、[ChatALL-1.85.110-win-x64.exe](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-win-x64.exe) |
-| <a id="project-row-53"></a>[#53 ↘️](#project-detail-53) | — | [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr) | 一站式出版工作平台。 | 近期活跃热门仓库 | 13,382 | TypeScript | macOS 安装包：[Zettlr-4.7.0-arm64.dmg](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-arm64.dmg)、[Zettlr-4.7.0-x64.dmg](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-x64.dmg)；Windows 安装包：[Zettlr-4.7.0-x64.exe](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-x64.exe) |
-| <a id="project-row-54"></a>[#54 ↘️](#project-detail-54) | — | [marktext/marktext](https://github.com/marktext/marktext) | 简洁优雅的跨平台Markdown编辑器。 | 近期活跃热门仓库 | 60,055 | TypeScript | macOS 安装包：[marktext-mac-arm64-0.19.1.dmg](https://github.com/marktext/marktext/releases/download/v0.19.1/marktext-mac-arm64-0.19.1.dmg)、[marktext-mac-x64-0.19.1.dmg](https://github.com/marktext/marktext/releases/download/v0.19.1/marktext-mac-x64-0.19.1.dmg)；Windows 安装包：[marktext-win-arm64-0.19.1-setup.exe](https://github.com/marktext/marktext/releases/download/v0.19.1/marktext-win-arm64-0.19.1-setup.exe)、[marktext-win-x64-0.19.1-setup.exe](https://github.com/marktext/marktext/releases/download/v0.19.1/marktext-win-x64-0.19.1-setup.exe) |
-| <a id="project-row-55"></a>[#55 ↘️](#project-detail-55) | — | [aandrew-me/ytDownloader](https://github.com/aandrew-me/ytDownloader) | 可从数百个网站下载音频和视频的桌面应用 | 近期活跃热门仓库 | 10,149 | JavaScript | macOS 安装包：[YTDownloader_Mac_arm64.dmg](https://github.com/aandrew-me/ytDownloader/releases/download/v3.22.0/YTDownloader_Mac_arm64.dmg)、[YTDownloader_Mac_x64.dmg](https://github.com/aandrew-me/ytDownloader/releases/download/v3.22.0/YTDownloader_Mac_x64.dmg)；Windows 安装包：[YTDownloader_Win.exe](https://github.com/aandrew-me/ytDownloader/releases/download/v3.22.0/YTDownloader_Win.exe)、[YTDownloader_Win.msi](https://github.com/aandrew-me/ytDownloader/releases/download/v3.22.0/YTDownloader_Win.msi) |
-| <a id="project-row-56"></a>[#56 ↘️](#project-detail-56) | — | [jeffvli/feishin](https://github.com/jeffvli/feishin) | 现代自托管音乐播放器。 | 近期活跃热门仓库 | 9,493 | TypeScript | macOS 安装包：[Feishin-1.15.1-mac-arm64.dmg](https://github.com/jeffvli/feishin/releases/download/v1.15.1/Feishin-1.15.1-mac-arm64.dmg)、[Feishin-1.15.1-mac-x64.dmg](https://github.com/jeffvli/feishin/releases/download/v1.15.1/Feishin-1.15.1-mac-x64.dmg)；Windows 安装包：[Feishin-1.15.1-win-arm64.exe](https://github.com/jeffvli/feishin/releases/download/v1.15.1/Feishin-1.15.1-win-arm64.exe)、[Feishin-1.15.1-win-x64.exe](https://github.com/jeffvli/feishin/releases/download/v1.15.1/Feishin-1.15.1-win-x64.exe) |
-| <a id="project-row-57"></a>[#57 ↘️](#project-detail-57) | — | [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW) | 高性能GPU加速的非破坏性RAW图像编辑器。 | 近期活跃热门仓库 | 9,320 | TypeScript | macOS 安装包：[02_RapidRAW_v1.6.1_macos-14_aarch64.dmg](https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.1/02_RapidRAW_v1.6.1_macos-14_aarch64.dmg)、[02_RapidRAW_v1.6.1_macos-15-intel_x64.dmg](https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.1/02_RapidRAW_v1.6.1_macos-15-intel_x64.dmg)；Windows 安装包：[01_RapidRAW_v1.6.1_windows-11-arm_arm64.exe](https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.1/01_RapidRAW_v1.6.1_windows-11-arm_arm64.exe)、[01_RapidRAW_v1.6.1_windows-11-arm_arm64.msi](https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.1/01_RapidRAW_v1.6.1_windows-11-arm_arm64.msi) |
-| <a id="project-row-58"></a>[#58 ↘️](#project-detail-58) | — | [crynta/terax-ai](https://github.com/crynta/terax-ai) | 轻量级终端优先的AI开发工作空间。 | 近期活跃热门仓库 | 8,988 | TypeScript | macOS 安装包：[Terax_0.8.6_aarch64.dmg](https://github.com/crynta/terax-ai/releases/download/v0.8.6/Terax_0.8.6_aarch64.dmg)、[Terax_0.8.6_x64.dmg](https://github.com/crynta/terax-ai/releases/download/v0.8.6/Terax_0.8.6_x64.dmg)；Windows 安装包：[Terax_0.8.6_x64-setup.exe](https://github.com/crynta/terax-ai/releases/download/v0.8.6/Terax_0.8.6_x64-setup.exe)、[Terax_0.8.6_x64_en-US.msi](https://github.com/crynta/terax-ai/releases/download/v0.8.6/Terax_0.8.6_x64_en-US.msi) |
-| <a id="project-row-59"></a>[#59 ↘️](#project-detail-59) | — | [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) | 无需云存储，全球传输任意大小文件的工具。 | 近期活跃热门仓库 | 9,058 | TypeScript | macOS 安装包：[DashBeam_0.6.2_aarch64.dmg](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_aarch64.dmg)、[DashBeam_0.6.2_universal.dmg](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_universal.dmg)；Windows 安装包：[DashBeam_0.6.2_arm64-setup.exe](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_arm64-setup.exe)、[DashBeam_0.6.2_x64-setup.exe](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_x64-setup.exe) |
-| <a id="project-row-60"></a>[#60 ↘️](#project-detail-60) | — | [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) | 免费开源的自动化时间追踪器。 | 近期活跃热门仓库 | 18,594 | Python | macOS 安装包：[activitywatch-v0.13.2-macos-x86_64.dmg](https://github.com/ActivityWatch/activitywatch/releases/download/v0.13.2/activitywatch-v0.13.2-macos-x86_64.dmg)；Windows 安装包：[activitywatch-v0.13.2-windows-x86_64-setup.exe](https://github.com/ActivityWatch/activitywatch/releases/download/v0.13.2/activitywatch-v0.13.2-windows-x86_64-setup.exe) |
-| <a id="project-row-61"></a>[#61 ↘️](#project-detail-61) | — | [mockoon/mockoon](https://github.com/mockoon/mockoon) | 本地快速运行模拟API的开源工具，无需账号。 | 近期活跃热门仓库 | 8,359 | TypeScript | macOS 安装包：[mockoon.setup.9.8.0.arm64.dmg](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.setup.9.8.0.arm64.dmg)、[mockoon.setup.9.8.0.universal.dmg](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.setup.9.8.0.universal.dmg)；Windows 安装包：[mockoon.portable.9.8.0.exe](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.portable.9.8.0.exe)、[mockoon.setup.9.8.0.exe](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.setup.9.8.0.exe) |
-| <a id="project-row-62"></a>[#62 ↘️](#project-detail-62) | — | [mediago-dev/mediago](https://github.com/mediago-dev/mediago) | 跨平台视频下载器，支持m3u8/HLS及主流视频网站。 | 近期活跃热门仓库 | 9,124 | TypeScript | macOS 安装包：[mediago-community-setup-darwin-arm64-3.5.0.dmg](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-darwin-arm64-3.5.0.dmg)、[mediago-community-setup-darwin-x64-3.5.0.dmg](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-darwin-x64-3.5.0.dmg)；Windows 安装包：[mediago-community-portable-win32-x64-3.5.0.exe](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-portable-win32-x64-3.5.0.exe)、[mediago-community-setup-win32-x64-3.5.0.exe](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-win32-x64-3.5.0.exe) |
-| <a id="project-row-63"></a>[#63 ↘️](#project-detail-63) | — | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 一款集多种下载功能于一体的下载器。 | 近期活跃热门仓库 | 8,294 | Python | macOS 安装包：[Ghost-Downloader-v4.2.6-macOS-arm64.dmg](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-macOS-arm64.dmg)、[Ghost-Downloader-v4.2.6-macOS-x86_64.dmg](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-macOS-x86_64.dmg)；Windows 安装包：[Ghost-Downloader-v4.2.6-Windows-arm64-Setup.exe](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-Windows-arm64-Setup.exe)、[Ghost-Downloader-v4.2.6-Windows-x86_64-Setup.exe](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-Windows-x86_64-Setup.exe) |
-| <a id="project-row-64"></a>[#64 ↘️](#project-detail-64) | — | [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) | 开源AI设计编辑器，Figma替代方案。 | 近期活跃热门仓库 | 7,772 | TypeScript | macOS 安装包：[OpenPencil_0.14.0_aarch64.dmg](https://github.com/open-pencil/open-pencil/releases/download/v0.14.0/OpenPencil_0.14.0_aarch64.dmg)、[OpenPencil_0.14.0_x64.dmg](https://github.com/open-pencil/open-pencil/releases/download/v0.14.0/OpenPencil_0.14.0_x64.dmg)；Windows 安装包：[OpenPencil_0.14.0_arm64-setup.exe](https://github.com/open-pencil/open-pencil/releases/download/v0.14.0/OpenPencil_0.14.0_arm64-setup.exe)、[OpenPencil_0.14.0_arm64_en-US.msi](https://github.com/open-pencil/open-pencil/releases/download/v0.14.0/OpenPencil_0.14.0_arm64_en-US.msi) |
-| <a id="project-row-65"></a>[#65 ↘️](#project-detail-65) | — | [webtorrent/webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) | 支持Mac、Windows和Linux的流媒体种子客户端。 | 近期活跃热门仓库 | 10,105 | JavaScript | macOS 安装包：[WebTorrent-v0.24.0.dmg](https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrent-v0.24.0.dmg)；Windows 安装包：[WebTorrentSetup-v0.24.0.exe](https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrentSetup-v0.24.0.exe) |
-| <a id="project-row-66"></a>[#66 ↘️](#project-detail-66) | — | [rancher-sandbox/rancher-desktop](https://github.com/rancher-sandbox/rancher-desktop) | 桌面容器管理和Kubernetes工具。 | 近期活跃热门仓库 | 7,289 | TypeScript | macOS 安装包：[Rancher.Desktop-1.24.0.aarch64.dmg](https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.24.0/Rancher.Desktop-1.24.0.aarch64.dmg)、[Rancher.Desktop-1.24.0.x86_64.dmg](https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.24.0/Rancher.Desktop-1.24.0.x86_64.dmg)；Windows 安装包：[Rancher.Desktop.Setup.1.24.0.msi](https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.24.0/Rancher.Desktop.Setup.1.24.0.msi) |
-| <a id="project-row-67"></a>[#67 ↘️](#project-detail-67) | — | [raphamorim/rio](https://github.com/raphamorim/rio) | 硬件加速GPU终端模拟器，支持桌面和浏览器运行。 | 近期活跃热门仓库 | 7,347 | Rust | macOS 安装包：[rio.dmg](https://github.com/raphamorim/rio/releases/download/v0.5.24/rio.dmg)；Windows 安装包：[rio-installer-aarch64.msi](https://github.com/raphamorim/rio/releases/download/v0.5.24/rio-installer-aarch64.msi)、[rio-installer-x86_64.msi](https://github.com/raphamorim/rio/releases/download/v0.5.24/rio-installer-x86_64.msi) |
-| <a id="project-row-68"></a>[#68 ↘️](#project-detail-68) | — | [PixiEditor/PixiEditor](https://github.com/PixiEditor/PixiEditor) | 通用2D图像编辑器。 | 近期活跃热门仓库 | 7,975 | C# | macOS 安装包：[PixiEditor-2.1.2.1-universal-macos.dmg](https://github.com/PixiEditor/PixiEditor/releases/download/2.1.2.1/PixiEditor-2.1.2.1-universal-macos.dmg)；Windows 安装包：[PixiEditor-2.1.2.1-setup-x64-win.exe](https://github.com/PixiEditor/PixiEditor/releases/download/2.1.2.1/PixiEditor-2.1.2.1-setup-x64-win.exe) |
-| <a id="project-row-69"></a>[#69 ↘️](#project-detail-69) | — | [dbgate/dbgate](https://github.com/dbgate/dbgate) | 支持多种数据库的管理工具，跨Windows、Linux、Mac及网页端。 | 近期活跃热门仓库 | 7,201 | JavaScript | macOS 安装包：[dbgate-7.2.5-mac_arm64.dmg](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-mac_arm64.dmg)、[dbgate-7.2.5-mac_universal.dmg](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-mac_universal.dmg)；Windows 安装包：[dbgate-7.2.5-win.exe](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-win.exe)、[dbgate-7.2.5-win_arm64.exe](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-win_arm64.exe) |
-| <a id="project-row-70"></a>[#70 ↘️](#project-detail-70) | — | [4gray/iptvnator](https://github.com/4gray/iptvnator) | 跨平台IPTV播放器，支持m3u/m3u8播放列表、收藏、电视指南和回看等功能。 | 近期活跃热门仓库 | 6,815 | TypeScript | macOS 安装包：[iptvnator-0.22.0-mac-arm64.dmg](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-mac-arm64.dmg)、[iptvnator-0.22.0-mac-x64.dmg](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-mac-x64.dmg)；Windows 安装包：[iptvnator-0.22.0-windows-x64-setup.exe](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-windows-x64-setup.exe) |
-| <a id="project-row-71"></a>[#71 ↘️](#project-detail-71) | — | [hovancik/stretchly](https://github.com/hovancik/stretchly) | 休息时间提醒应用 | 近期活跃热门仓库 | 6,468 | JavaScript | macOS 安装包：[Stretchly-1.22.1-arm64.dmg](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-1.22.1-arm64.dmg)、[Stretchly-1.22.1.dmg](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-1.22.1.dmg)；Windows 安装包：[Stretchly-Portable-1.22.1.exe](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-Portable-1.22.1.exe)、[Stretchly-Setup-1.22.1.exe](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-Setup-1.22.1.exe) |
-| <a id="project-row-72"></a>[#72 ↘️](#project-detail-72) | — | [EcoPasteHub/EcoPaste](https://github.com/EcoPasteHub/EcoPaste) | 🎉跨平台的剪贴板管理工具 | 近期活跃热门仓库 | 7,299 | Rust | macOS 安装包：[EcoPaste_1.1.0_aarch64.dmg](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_aarch64.dmg)、[EcoPaste_1.1.0_x64.dmg](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_x64.dmg)；Windows 安装包：[EcoPaste_1.1.0_arm64-setup.exe](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_arm64-setup.exe)、[EcoPaste_1.1.0_x64-setup.exe](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_x64-setup.exe) |
-| <a id="project-row-73"></a>[#73 ↘️](#project-detail-73) | — | [Sylinko/Everywhere](https://github.com/Sylinko/Everywhere) | 基于当前应用上下文的桌面AI助手，支持多模型和工具。 | 近期活跃热门仓库 | 6,233 | C# | macOS 安装包：[Everywhere-macOS-arm64-v0.8.0.pkg](https://github.com/Sylinko/Everywhere/releases/download/v0.8.0/Everywhere-macOS-arm64-v0.8.0.pkg)、[Everywhere-macOS-x64-v0.8.0.pkg](https://github.com/Sylinko/Everywhere/releases/download/v0.8.0/Everywhere-macOS-x64-v0.8.0.pkg)；Windows 安装包：[Everywhere-Windows-x64-Setup-v0.8.0.exe](https://github.com/Sylinko/Everywhere/releases/download/v0.8.0/Everywhere-Windows-x64-Setup-v0.8.0.exe) |
-| <a id="project-row-74"></a>[#74 ↘️](#project-detail-74) | — | [KunAgent/Kun](https://github.com/KunAgent/Kun) | 本地优先的 AI 智能体工作空间，统一支持桌面 GUI 与 TUI | 近期活跃热门仓库 | 6,123 | TypeScript | macOS 安装包：[Kun-0.3.0-mac-arm64.dmg](https://github.com/KunAgent/Kun/releases/download/v0.3.0/Kun-0.3.0-mac-arm64.dmg)、[Kun-0.3.0-mac-x64.dmg](https://github.com/KunAgent/Kun/releases/download/v0.3.0/Kun-0.3.0-mac-x64.dmg)；Windows 安装包：[Kun-0.3.0-win-x64.exe](https://github.com/KunAgent/Kun/releases/download/v0.3.0/Kun-0.3.0-win-x64.exe) |
-| <a id="project-row-75"></a>[#75 ↘️](#project-detail-75) | — | [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 智能助手DeepChat，连接强大AI服务，助力个人应用。 | 近期活跃热门仓库 | 6,222 | TypeScript | macOS 安装包：[DeepChat-1.1.0-mac-arm64.dmg](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-mac-arm64.dmg)、[DeepChat-1.1.0-mac-x64.dmg](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-mac-x64.dmg)；Windows 安装包：[DeepChat-1.1.0-windows-arm64.exe](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-windows-arm64.exe)、[DeepChat-1.1.0-windows-x64.exe](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-windows-x64.exe) |
-| <a id="project-row-76"></a>[#76 ↘️](#project-detail-76) | — | [JannisX11/blockbench](https://github.com/JannisX11/blockbench) | 低多边形3D模型编辑器。 | 近期活跃热门仓库 | 5,785 | JavaScript | macOS 安装包：[Blockbench_arm64_5.1.6.dmg](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_arm64_5.1.6.dmg)、[Blockbench_x64_5.1.6.dmg](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_x64_5.1.6.dmg)；Windows 安装包：[Blockbench_5.1.6.exe](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_5.1.6.exe)、[Blockbench_5.1.6_portable.exe](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_5.1.6_portable.exe) |
-| <a id="project-row-77"></a>[#77 ↘️](#project-detail-77) | — | [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) | 开源桌面级AI代理，支持数据分析、文档制作和多平台远程控制。 | 近期活跃热门仓库 | 5,890 | TypeScript | macOS 安装包：[LobsterAI--mac-arm64.dmg](https://github.com/netease-youdao/LobsterAI/releases/download/2026.8.14/LobsterAI--mac-arm64.dmg)、[LobsterAI--mac-x64.dmg](https://github.com/netease-youdao/LobsterAI/releases/download/2026.8.14/LobsterAI--mac-x64.dmg)；Windows 安装包：[LobsterAI--win-x64.exe](https://github.com/netease-youdao/LobsterAI/releases/download/2026.8.14/LobsterAI--win-x64.exe) |
-| <a id="project-row-78"></a>[#78 ↘️](#project-detail-78) | — | [rullerzhou-afk/clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) | 像素风桌面宠物，监控多种AI编程助手。 | 近期活跃热门仓库 | 5,939 | JavaScript | macOS 安装包：[Clawd-on-Desk-0.15.0-arm64.dmg](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-0.15.0-arm64.dmg)、[Clawd-on-Desk-0.15.0-x64.dmg](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-0.15.0-x64.dmg)；Windows 安装包：[Clawd-on-Desk-Setup-0.15.0-arm64.exe](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-Setup-0.15.0-arm64.exe)、[Clawd-on-Desk-Setup-0.15.0-x64.exe](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-Setup-0.15.0-x64.exe) |
-| <a id="project-row-79"></a>[#79 ↘️](#project-detail-79) | — | [purocean/yn](https://github.com/purocean/yn) | 高度可扩展的Markdown编辑器，集成版本控制和AI助手。 | 近期活跃热门仓库 | 6,721 | TypeScript | macOS 安装包：[Yank-Note-mac-arm64-3.92.1.dmg](https://github.com/purocean/yn/releases/download/v3.92.1/Yank-Note-mac-arm64-3.92.1.dmg)、[Yank-Note-mac-x64-3.92.1.dmg](https://github.com/purocean/yn/releases/download/v3.92.1/Yank-Note-mac-x64-3.92.1.dmg)；Windows 安装包：[Yank-Note-win-x64-3.92.1.exe](https://github.com/purocean/yn/releases/download/v3.92.1/Yank-Note-win-x64-3.92.1.exe) |
-| <a id="project-row-80"></a>[#80 ↘️](#project-detail-80) | — | [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | 隐私优先的跨平台语音转文字应用，支持本地和云端模型。 | 近期活跃热门仓库 | 5,474 | JavaScript | macOS 安装包：[OpenWhispr-1.8.3-arm64.dmg](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3-arm64.dmg)、[OpenWhispr-1.8.3.dmg](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3.dmg)；Windows 安装包：[OpenWhispr-1.8.3.exe](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3.exe)、[OpenWhispr-Setup-1.8.3.exe](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-Setup-1.8.3.exe) |
-| <a id="project-row-81"></a>[#81 ↘️](#project-detail-81) | — | [HuLaSpark/HuLa](https://github.com/HuLaSpark/HuLa) | 是一款基于Rust+Vue3的跨平台高性能即时通讯桌面应用，支持多系统。 | 近期活跃热门仓库 | 7,567 | Vue | macOS 安装包：[HuLa_3.0.9_aarch64.dmg](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_aarch64.dmg)、[HuLa_3.0.9_x64.dmg](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64.dmg)；Windows 安装包：[HuLa_3.0.9_x64-setup.exe](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64-setup.exe)、[HuLa_3.0.9_x64_zh-CN.msi](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64_zh-CN.msi) |
-| <a id="project-row-82"></a>[#82 ↘️](#project-detail-82) | — | [generalaction/emdash](https://github.com/generalaction/emdash) | 开源多代理开发环境，支持并行运行多种编码代理。 | 近期活跃热门仓库 | 5,407 | TypeScript | macOS 安装包：[emdash-arm64.dmg](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-arm64.dmg)、[emdash-x64.dmg](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.dmg)；Windows 安装包：[emdash-x64.exe](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.exe)、[emdash-x64.msi](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.msi) |
-| <a id="project-row-83"></a>[#83 ↘️](#project-detail-83) | — | [op7418/CodePilot](https://github.com/op7418/CodePilot) | 多模型AI代理桌面客户端，支持多AI服务和手机远程控制。 | 近期活跃热门仓库 | 6,392 | TypeScript | macOS 安装包：[CodePilot-0.66.2-arm64.dmg](https://github.com/op7418/CodePilot/releases/download/v0.66.2/CodePilot-0.66.2-arm64.dmg)、[CodePilot-0.66.2-x64.dmg](https://github.com/op7418/CodePilot/releases/download/v0.66.2/CodePilot-0.66.2-x64.dmg)；Windows 安装包：[CodePilot.Setup.0.66.2.exe](https://github.com/op7418/CodePilot/releases/download/v0.66.2/CodePilot.Setup.0.66.2.exe) |
-| <a id="project-row-84"></a>[#84 ↘️](#project-detail-84) | — | [IsmaelMartinez/teams-for-linux](https://github.com/IsmaelMartinez/teams-for-linux) | 非官方Linux版微软Teams客户端。 | 近期活跃热门仓库 | 4,933 | JavaScript | macOS 安装包：[teams-for-linux-2.14.1.dmg](https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.14.1/teams-for-linux-2.14.1.dmg)；Windows 安装包：[teams-for-linux-Setup-2.14.1.exe](https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.14.1/teams-for-linux-Setup-2.14.1.exe) |
-| <a id="project-row-85"></a>[#85 ↘️](#project-detail-85) | — | [binaricat/Netcatty](https://github.com/binaricat/Netcatty) | 集成SSH、SFTP和终端的工作空间工具。 | 近期活跃热门仓库 | 4,980 | TypeScript | macOS 安装包：[Netcatty-1.1.80-mac-arm64.dmg](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-mac-arm64.dmg)、[Netcatty-1.1.80-mac-x64.dmg](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-mac-x64.dmg)；Windows 安装包：[Netcatty-1.1.80-portable-win-x64.exe](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-portable-win-x64.exe)、[Netcatty-1.1.80-win-x64.exe](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-win-x64.exe) |
-| <a id="project-row-86"></a>[#86 ↘️](#project-detail-86) | — | [algerkong/AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer) | 一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制 | 近期活跃热门仓库 | 16,407 | Vue | macOS 安装包：[AlgerMusicPlayer-5.1.0-mac-arm64.dmg](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-mac-arm64.dmg)、[AlgerMusicPlayer-5.1.0-mac-x64.dmg](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-mac-x64.dmg)；Windows 安装包：[AlgerMusicPlayer-5.1.0-win-arm64.exe](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-win-arm64.exe)、[AlgerMusicPlayer-5.1.0-win-ia32.exe](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-win-ia32.exe) |
-| <a id="project-row-87"></a>[#87 ↘️](#project-detail-87) | — | [domcyrus/rustnet](https://github.com/domcyrus/rustnet) | 支持深度包检测的跨平台终端网络监控工具。 | 近期活跃热门仓库 | 4,852 | Rust | macOS 安装包：[Rustnet_macOS_AppleSilicon.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_macOS_AppleSilicon.dmg)、[Rustnet_macOS_Intel.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_macOS_Intel.dmg)；Windows 安装包：[Rustnet_Windows_32-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_Windows_32-bit.msi)、[Rustnet_Windows_64-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_Windows_64-bit.msi) |
-| <a id="project-row-88"></a>[#88 ↘️](#project-detail-88) | — | [caamer20/Telegram-Drive](https://github.com/caamer20/Telegram-Drive) | 将Telegram账号变成无限安全云存储的开源桌面应用。 | 近期活跃热门仓库 | 4,720 | TypeScript | macOS 安装包：[Telegram.Drive_2.5.1_aarch64.dmg](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.1/Telegram.Drive_2.5.1_aarch64.dmg)、[Telegram.Drive_2.5.1_x64.dmg](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.1/Telegram.Drive_2.5.1_x64.dmg)；Windows 安装包：[Telegram.Drive_2.5.1_x64-setup.exe](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.1/Telegram.Drive_2.5.1_x64-setup.exe) |
-| <a id="project-row-89"></a>[#89 ↘️](#project-detail-89) | — | [RICHQAQ/PasteMD](https://github.com/RICHQAQ/PasteMD) | 一键将 Markdown 和 AI 对话粘贴到 Word、WPS 和 Excel。 | 近期活跃热门仓库 | 5,195 | Python | macOS 安装包：[PasteMD-0.1.7.4.dmg](https://github.com/RICHQAQ/PasteMD/releases/download/v0.1.7.4/PasteMD-0.1.7.4.dmg)；Windows 安装包：[PasteMD_pandoc-Setup_v0.1.7.4.exe](https://github.com/RICHQAQ/PasteMD/releases/download/v0.1.7.4/PasteMD_pandoc-Setup_v0.1.7.4.exe) |
-| <a id="project-row-90"></a>[#90 ↘️](#project-detail-90) | — | [luckjiawei/frpc-desktop](https://github.com/luckjiawei/frpc-desktop) | 跨平台 FRP 桌面客户端，支持可视化配置，轻松实现内网穿透 | 近期活跃热门仓库 | 6,830 | TypeScript | macOS 安装包：[Frpc-Desktop-1.2.6-arm64.dmg](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6-arm64.dmg)、[Frpc-Desktop-1.2.6-universal.dmg](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6-universal.dmg)；Windows 安装包：[Frpc-Desktop-1.2.6.exe](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6.exe)、[Frpc-Desktop-Setup-1.2.6.exe](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-Setup-1.2.6.exe) |
-| <a id="project-row-91"></a>[#91 ↘️](#project-detail-91) | — | [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) | Double Commander是一个免费开源的跨平台双面板文件管理器。 | 近期活跃热门仓库 | 4,403 | Pascal | macOS 安装包：[doublecmd-1.2.8.cocoa.aarch64.dmg](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.cocoa.aarch64.dmg)、[doublecmd-1.2.8.cocoa.x86_64.dmg](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.cocoa.x86_64.dmg)；Windows 安装包：[doublecmd-1.2.8.i386-win32.exe](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.i386-win32.exe)、[doublecmd-1.2.8.i386-win32.msi](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.i386-win32.msi) |
-| <a id="project-row-92"></a>[#92 ↘️](#project-detail-92) | — | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 功能丰富的剪贴板管理器。 | 近期活跃热门仓库 | 12,119 | C++ | macOS 安装包：[CopyQ-16.0.0-macos-12-m1.dmg](https://github.com/hluk/CopyQ/releases/download/v16.0.0/CopyQ-16.0.0-macos-12-m1.dmg)、[CopyQ-16.0.0-macos-13.dmg](https://github.com/hluk/CopyQ/releases/download/v16.0.0/CopyQ-16.0.0-macos-13.dmg)；Windows 安装包：[copyq-16.0.0-setup.exe](https://github.com/hluk/CopyQ/releases/download/v16.0.0/copyq-16.0.0-setup.exe) |
-| <a id="project-row-93"></a>[#93 ↘️](#project-detail-93) | — | [reqable/reqable-app](https://github.com/reqable/reqable-app) | Reqable问题跟踪仓库。 | 近期活跃热门仓库 | 6,645 | 未知 | macOS 安装包：[reqable-app-macos-arm64.dmg](https://github.com/reqable/reqable-app/releases/download/3.2.23/reqable-app-macos-arm64.dmg)、[reqable-app-macos-x86_64.dmg](https://github.com/reqable/reqable-app/releases/download/3.2.23/reqable-app-macos-x86_64.dmg)；Windows 安装包：[reqable-app-windows-x86_64.exe](https://github.com/reqable/reqable-app/releases/download/3.2.23/reqable-app-windows-x86_64.exe) |
-| <a id="project-row-94"></a>[#94 ↘️](#project-detail-94) | — | [emqx/MQTTX](https://github.com/emqx/MQTTX) | 面向桌面端、命令行和 WebSocket 的一站式 MQTT 5.0 客户端工具箱 | 近期活跃热门仓库 | 5,019 | TypeScript | macOS 安装包：[MQTTX-1.13.0-arm64.dmg](https://github.com/emqx/MQTTX/releases/download/v1.13.0/MQTTX-1.13.0-arm64.dmg)、[MQTTX-1.13.0.dmg](https://github.com/emqx/MQTTX/releases/download/v1.13.0/MQTTX-1.13.0.dmg)；Windows 安装包：[mqttx-cli-win-arm64.exe](https://github.com/emqx/MQTTX/releases/download/v1.13.0/mqttx-cli-win-arm64.exe)、[mqttx-cli-win-x64.exe](https://github.com/emqx/MQTTX/releases/download/v1.13.0/mqttx-cli-win-x64.exe) |
-| <a id="project-row-95"></a>[#95 ↘️](#project-detail-95) | — | [graphif/project-graph](https://github.com/graphif/project-graph) | 是一个基于节点的非线性思维和笔记可视化工具。 | 近期活跃热门仓库 | 4,308 | TypeScript | macOS 安装包：[Project.Graph_4.2.3_universal.dmg](https://github.com/graphif/project-graph/releases/download/v4.2.3/Project.Graph_4.2.3_universal.dmg)；Windows 安装包：[Project.Graph_4.2.3_x64-setup-gpu.exe](https://github.com/graphif/project-graph/releases/download/v4.2.3/Project.Graph_4.2.3_x64-setup-gpu.exe) |
-| <a id="project-row-96"></a>[#96 ↘️](#project-detail-96) | — | [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis) | 支持多种数据库的开源桌面SQL工作台，内置MCP服务器和可视化EXPLAIN功能。 | 近期活跃热门仓库 | 4,096 | TypeScript | macOS 安装包：[tabularis_0.19.0_aarch64.dmg](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_aarch64.dmg)、[tabularis_0.19.0_x64.dmg](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64.dmg)；Windows 安装包：[tabularis_0.19.0_x64-portable.exe](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64-portable.exe)、[tabularis_0.19.0_x64-setup.exe](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64-setup.exe) |
-| <a id="project-row-97"></a>[#97 ↘️](#project-detail-97) | — | [kurikomi-labs/komi-store](https://github.com/kurikomi-labs/komi-store) | 是一个免费开源的开发者应用商店，支持 GitHub、Codeberg 和 Forgejo 一键浏览安装。 | 近期活跃热门仓库 | 17,594 | Kotlin | macOS 安装包：[Komi-Store-1.9.2-arm64.dmg](https://github.com/kurikomi-labs/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2-arm64.dmg)、[Komi-Store-1.9.2-x64.dmg](https://github.com/kurikomi-labs/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2-x64.dmg)；Windows 安装包：[Komi-Store-1.9.2.exe](https://github.com/kurikomi-labs/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2.exe)、[Komi-Store-1.9.2.msi](https://github.com/kurikomi-labs/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2.msi) |
-| <a id="project-row-98"></a>[#98 ↘️](#project-detail-98) | — | [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop) | 适用于 Windows、macOS 和 Linux 的广告拦截与隐私保护工具。 | 近期活跃热门仓库 | 4,123 | Go | macOS 安装包：[Zen-amd64.dmg](https://github.com/irbis-sh/zen-desktop/releases/download/v0.25.1/Zen-amd64.dmg)、[Zen-arm64.dmg](https://github.com/irbis-sh/zen-desktop/releases/download/v0.25.1/Zen-arm64.dmg)；Windows 安装包：[Zen-amd64-installer.exe](https://github.com/irbis-sh/zen-desktop/releases/download/v0.25.1/Zen-amd64-installer.exe)、[Zen-arm64-installer.exe](https://github.com/irbis-sh/zen-desktop/releases/download/v0.25.1/Zen-arm64-installer.exe) |
-| <a id="project-row-99"></a>[#99 ↘️](#project-detail-99) | — | [Kuingsmile/PicList](https://github.com/Kuingsmile/PicList) | 基于 PicGo 的图片上传与管理工具 | 近期活跃热门仓库 | 3,736 | Vue | macOS 安装包：[PicList-3.5.0-arm64.dmg](https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-3.5.0-arm64.dmg)、[PicList-3.5.0-x64.dmg](https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-3.5.0-x64.dmg)；Windows 安装包：[PicList-Setup-3.5.0-arm64.exe](https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-Setup-3.5.0-arm64.exe)、[PicList-Setup-3.5.0-x64.exe](https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-Setup-3.5.0-x64.exe) |
-| <a id="project-row-100"></a>[#100 ↘️](#project-detail-100) | — | [freeplane/freeplane](https://github.com/freeplane/freeplane) | 是一款用于思维导图、知识管理和项目管理的应用，助你高效组织和传达想法。 | 近期活跃热门仓库 | 4,293 | Java | macOS 安装包：[Freeplane-1.13.3-apple.dmg](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-1.13.3-apple.dmg)、[Freeplane-1.13.3-intel.dmg](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-1.13.3-intel.dmg)；Windows 安装包：[Freeplane-Setup-1.13.3.exe](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-Setup-1.13.3.exe)、[Freeplane-Setup-touchscreen-1.13.3.exe](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-Setup-touchscreen-1.13.3.exe) |
+| <a id="project-row-100"></a>[#100 ↘️](#project-detail-100) | 🟢 | [SimonAKing/scrcpy-gui](https://github.com/SimonAKing/scrcpy-gui) | 简洁美观的 scrcpy 图形界面应用 | 近期活跃热门仓库 | 3,913 | TypeScript | macOS 安装包：[Scrcpy.GUI-2.4.0-mac-arm64.dmg](https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.4.0/Scrcpy.GUI-2.4.0-mac-arm64.dmg)、[Scrcpy.GUI-2.4.0-mac-x64.dmg](https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.4.0/Scrcpy.GUI-2.4.0-mac-x64.dmg)；Windows 安装包：[Scrcpy.GUI-2.4.0-win-ia32.exe](https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.4.0/Scrcpy.GUI-2.4.0-win-ia32.exe)、[Scrcpy.GUI-2.4.0-win-x64.exe](https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.4.0/Scrcpy.GUI-2.4.0-win-x64.exe) |
+| <a id="project-row-1"></a>[#1 ↘️](#project-detail-1) | — | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 用于本地运行和训练大语言模型及扩散模型的界面 | Daily Trending #5，今日 +434 Stars | 72,045 | Python | macOS 安装包：[Unsloth-Desktop-0_1_800_beta-MacOS.dmg](https://github.com/unslothai/unsloth/releases/download/v0.1.800-beta/Unsloth-Desktop-0_1_800_beta-MacOS.dmg)；Windows 安装包：[Unsloth-Desktop-0_1_800_beta-Windows.exe](https://github.com/unslothai/unsloth/releases/download/v0.1.800-beta/Unsloth-Desktop-0_1_800_beta-Windows.exe) |
+| <a id="project-row-2"></a>[#2 ↘️](#project-detail-2) | — | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 支持多智能代理的一体化跨平台桌面助手。 | 近期活跃热门仓库 | 127,422 | Rust | macOS 安装包：[CC-Switch-v3.19.2-macOS.dmg](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-macOS.dmg)；Windows 安装包：[CC-Switch-v3.19.2-Windows-arm64.msi](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-Windows-arm64.msi)、[CC-Switch-v3.19.2-Windows.msi](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-Windows.msi) |
+| <a id="project-row-3"></a>[#3 ↘️](#project-detail-3) | — | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 开源自托管远程桌面替代方案。 | 近期活跃热门仓库 | 120,889 | Rust | macOS 安装包：[rustdesk-1.4.9-aarch64.dmg](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.dmg)、[rustdesk-1.4.9-x86_64.dmg](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-x86_64.dmg)；Windows 安装包：[rustdesk-1.4.9-aarch64.exe](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.exe)、[rustdesk-1.4.9-aarch64.msi](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.msi) |
+| <a id="project-row-4"></a>[#4 ↘️](#project-detail-4) | — | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 开源 Claude Design 替代品，以编码智能体驱动本地设计并导出多种格式 | 近期活跃热门仓库 | 86,933 | TypeScript | macOS 安装包：[open-design-0.19.2-mac-arm64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.19.2/open-design-0.19.2-mac-arm64.dmg)、[open-design-0.19.2-mac-x64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.19.2/open-design-0.19.2-mac-x64.dmg)；Windows 安装包：[open-design-0.19.2-win-x64-setup.exe](https://github.com/nexu-io/open-design/releases/download/open-design-v0.19.2/open-design-0.19.2-win-x64-setup.exe) |
+| <a id="project-row-5"></a>[#5 ↘️](#project-detail-5) | — | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 基于AI驱动的软件开发平台。 | 近期活跃热门仓库 | 84,144 | TypeScript | macOS 安装包：[OpenHands-Agent-Canvas-1.13.0-arm64.dmg](https://github.com/OpenHands/OpenHands/releases/download/v1.13.0/OpenHands-Agent-Canvas-1.13.0-arm64.dmg)；Windows 安装包：[OpenHands-Agent-Canvas-Setup-1.13.0.exe](https://github.com/OpenHands/OpenHands/releases/download/v1.13.0/OpenHands-Agent-Canvas-Setup-1.13.0.exe) |
+| <a id="project-row-6"></a>[#6 ↘️](#project-detail-6) | — | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | 隐私优先的开源下一代知识库平台。 | 近期活跃热门仓库 | 71,569 | TypeScript | macOS 安装包：[affine-0.27.3-stable-macos-arm64.dmg](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-macos-arm64.dmg)、[affine-0.27.3-stable-macos-x64.dmg](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-macos-x64.dmg)；Windows 安装包：[affine-0.27.3-stable-windows-arm64.exe](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-windows-arm64.exe)、[affine-0.27.3-stable-windows-arm64.nsis.exe](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-windows-arm64.nsis.exe) |
+| <a id="project-row-7"></a>[#7 ↘️](#project-detail-7) | — | [tw93/Pake](https://github.com/tw93/Pake) | 一键将网页转换为桌面应用。 | 近期活跃热门仓库 | 60,732 | Rust | macOS 安装包：[ChatGPT.dmg](https://github.com/tw93/Pake/releases/download/V3.15.6/ChatGPT.dmg)、[DeepSeek.dmg](https://github.com/tw93/Pake/releases/download/V3.15.6/DeepSeek.dmg)；Windows 安装包：[ChatGPT_x64.msi](https://github.com/tw93/Pake/releases/download/V3.15.6/ChatGPT_x64.msi)、[DeepSeek_x64.msi](https://github.com/tw93/Pake/releases/download/V3.15.6/DeepSeek_x64.msi) |
+| <a id="project-row-8"></a>[#8 ↘️](#project-detail-8) | — | [WerWolv/ImHex](https://github.com/WerWolv/ImHex) | 适合逆向工程师的十六进制编辑器。 | 近期活跃热门仓库 | 54,474 | C++ | macOS 安装包：[imhex-1.38.1-macOS-arm64.dmg](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-arm64.dmg)、[imhex-1.38.1-macOS-NoGPU-x86_64.dmg](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-NoGPU-x86_64.dmg)；Windows 安装包：[imhex-1.38.1-Windows-arm64.msi](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-arm64.msi)、[imhex-1.38.1-Windows-x86_64.msi](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-x86_64.msi) |
+| <a id="project-row-9"></a>[#9 ↘️](#project-detail-9) | — | [agalwood/Motrix](https://github.com/agalwood/Motrix) | 功能完善的下载管理器。 | 近期活跃热门仓库 | 52,469 | TypeScript | macOS 安装包：[Motrix-1.8.19-arm64.dmg](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-arm64.dmg)、[Motrix-1.8.19-universal.dmg](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-universal.dmg)；Windows 安装包：[Motrix-1.8.19-ia32.exe](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-ia32.exe)、[Motrix-1.8.19-x64.exe](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-x64.exe) |
+| <a id="project-row-10"></a>[#10 ↘️](#project-detail-10) | — | [Eugeny/tabby](https://github.com/Eugeny/tabby) | 现代化终端工具。 | 近期活跃热门仓库 | 73,934 | TypeScript | macOS 安装包：[tabby-1.0.235-macos-arm64.dmg](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-macos-arm64.dmg)、[tabby-1.0.235-macos-x86_64.dmg](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-macos-x86_64.dmg)；Windows 安装包：[tabby-1.0.235-setup-arm64.exe](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-setup-arm64.exe)、[tabby-1.0.235-setup-x64.exe](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-setup-x64.exe) |
+| <a id="project-row-11"></a>[#11 ↘️](#project-detail-11) | — | [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | 跨平台的命令行自动化工具。 | 近期活跃热门仓库 | 54,873 | C# | macOS 安装包：[powershell-7.6.5-osx-arm64.pkg](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/powershell-7.6.5-osx-arm64.pkg)、[powershell-7.6.5-osx-x64.pkg](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/powershell-7.6.5-osx-x64.pkg)；Windows 安装包：[PowerShell-7.6.5-win-arm64.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/PowerShell-7.6.5-win-arm64.msi)、[PowerShell-7.6.5-win-x64.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/PowerShell-7.6.5-win-x64.msi) |
+| <a id="project-row-12"></a>[#12 ↘️](#project-detail-12) | — | [laurent22/joplin](https://github.com/laurent22/joplin) | 支持多平台同步的隐私笔记应用。 | 近期活跃热门仓库 | 55,955 | TypeScript | macOS 安装包：[Joplin-3.6.15-arm64.DMG](https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-3.6.15-arm64.DMG)、[Joplin-3.6.15.dmg](https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-3.6.15.dmg)；Windows 安装包：[Joplin-Setup-3.6.15.exe](https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-Setup-3.6.15.exe)、[JoplinPortable.exe](https://github.com/laurent22/joplin/releases/download/v3.6.15/JoplinPortable.exe) |
+| <a id="project-row-13"></a>[#13 ↘️](#project-detail-13) | — | [KRTirtho/spotube](https://github.com/KRTirtho/spotube) | 开源跨平台音乐流媒体应用。 | 近期活跃热门仓库 | 48,384 | Dart | macOS 安装包：[Spotube-macos-universal.dmg](https://github.com/KRTirtho/spotube/releases/download/v5.1.2/Spotube-macos-universal.dmg)、[Spotube-macos-universal.pkg](https://github.com/KRTirtho/spotube/releases/download/v5.1.2/Spotube-macos-universal.pkg)；Windows 安装包：[Spotube-windows-x86_64-setup.exe](https://github.com/KRTirtho/spotube/releases/download/v5.1.2/Spotube-windows-x86_64-setup.exe) |
+| <a id="project-row-14"></a>[#14 ↘️](#project-detail-14) | — | [stablyai/orca](https://github.com/stablyai/orca) | 支持多代理并行的AI开发环境。 | 近期活跃热门仓库 | 46,110 | TypeScript | macOS 安装包：[orca-macos-arm64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.183/orca-macos-arm64.dmg)、[orca-macos-x64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.183/orca-macos-x64.dmg)；Windows 安装包：[orca-windows-setup.exe](https://github.com/stablyai/orca/releases/download/v1.4.183/orca-windows-setup.exe) |
+| <a id="project-row-15"></a>[#15 ↘️](#project-detail-15) | — | [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 开源、隐私优先且支持自托管的人与 AI 智能体协作知识空间 | 近期活跃热门仓库 | 45,824 | TypeScript | macOS 安装包：[siyuan-3.8.0-mac-arm64.dmg](https://github.com/siyuan-note/siyuan/releases/download/v3.8.0/siyuan-3.8.0-mac-arm64.dmg)、[siyuan-3.8.0-mac.dmg](https://github.com/siyuan-note/siyuan/releases/download/v3.8.0/siyuan-3.8.0-mac.dmg)；Windows 安装包：[siyuan-3.8.0-win-arm64.exe](https://github.com/siyuan-note/siyuan/releases/download/v3.8.0/siyuan-3.8.0-win-arm64.exe)、[siyuan-3.8.0-win.exe](https://github.com/siyuan-note/siyuan/releases/download/v3.8.0/siyuan-3.8.0-win.exe) |
+| <a id="project-row-16"></a>[#16 ↘️](#project-detail-16) | — | [usebruno/bruno](https://github.com/usebruno/bruno) | 开源轻量级API测试和探索IDE。 | 近期活跃热门仓库 | 46,360 | JavaScript | macOS 安装包：[bruno_4.0.0_arm64_mac.dmg](https://github.com/usebruno/bruno/releases/download/v4.0.0/bruno_4.0.0_arm64_mac.dmg)、[bruno_4.0.0_arm64_mac.pkg](https://github.com/usebruno/bruno/releases/download/v4.0.0/bruno_4.0.0_arm64_mac.pkg)；Windows 安装包：[bruno_4.0.0_arm64_win.exe](https://github.com/usebruno/bruno/releases/download/v4.0.0/bruno_4.0.0_arm64_win.exe)、[bruno_4.0.0_arm64_win.msi](https://github.com/usebruno/bruno/releases/download/v4.0.0/bruno_4.0.0_arm64_win.msi) |
+| <a id="project-row-17"></a>[#17 ↘️](#project-detail-17) | — | [cli/cli](https://github.com/cli/cli) | GitHub官方命令行工具。 | 近期活跃热门仓库 | 45,834 | Go | macOS 安装包：[gh_2.97.0_macOS_universal.pkg](https://github.com/cli/cli/releases/download/v2.97.0/gh_2.97.0_macOS_universal.pkg)；Windows 安装包：[gh_2.97.0_windows_386.msi](https://github.com/cli/cli/releases/download/v2.97.0/gh_2.97.0_windows_386.msi)、[gh_2.97.0_windows_amd64.msi](https://github.com/cli/cli/releases/download/v2.97.0/gh_2.97.0_windows_amd64.msi) |
+| <a id="project-row-18"></a>[#18 ↘️](#project-detail-18) | — | [LizardByte/Sunshine](https://github.com/LizardByte/Sunshine) | Moonlight的自托管游戏流媒体服务器。 | 近期活跃热门仓库 | 40,202 | C++ | macOS 安装包：[Sunshine-macOS-arm64.dmg](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-macOS-arm64.dmg)、[Sunshine-macOS-x86_64.dmg](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-macOS-x86_64.dmg)；Windows 安装包：[Sunshine-Windows-AMD64-installer.exe](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-Windows-AMD64-installer.exe)、[Sunshine-Windows-AMD64-installer.msi](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-Windows-AMD64-installer.msi) |
+| <a id="project-row-19"></a>[#19 ↘️](#project-detail-19) | — | [janhq/jan](https://github.com/janhq/jan) | 完全离线运行的开源ChatGPT替代品。 | 近期活跃热门仓库 | 44,011 | TypeScript | macOS 安装包：[Jan_0.8.4_universal.dmg](https://github.com/janhq/jan/releases/download/v0.8.4/Jan_0.8.4_universal.dmg)；Windows 安装包：[Jan_0.8.4_x64-setup.exe](https://github.com/janhq/jan/releases/download/v0.8.4/Jan_0.8.4_x64-setup.exe) |
+| <a id="project-row-20"></a>[#20 ↘️](#project-detail-20) | — | [TriliumNext/Trilium](https://github.com/TriliumNext/Trilium) | 构建个人知识库的笔记软件。 | 近期活跃热门仓库 | 37,438 | TypeScript | macOS 安装包：[TriliumNotes-v0.104.1-macos-arm64.dmg](https://github.com/TriliumNext/Trilium/releases/download/v0.104.1/TriliumNotes-v0.104.1-macos-arm64.dmg)、[TriliumNotes-v0.104.1-macos-x64.dmg](https://github.com/TriliumNext/Trilium/releases/download/v0.104.1/TriliumNotes-v0.104.1-macos-x64.dmg)；Windows 安装包：[TriliumNotes-v0.104.1-windows-arm64.exe](https://github.com/TriliumNext/Trilium/releases/download/v0.104.1/TriliumNotes-v0.104.1-windows-arm64.exe)、[TriliumNotes-v0.104.1-windows-x64.exe](https://github.com/TriliumNext/Trilium/releases/download/v0.104.1/TriliumNotes-v0.104.1-windows-x64.exe) |
+| <a id="project-row-21"></a>[#21 ↘️](#project-detail-21) | — | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 轻松监控网络流量 | 近期活跃热门仓库 | 40,555 | Rust | macOS 安装包：[Sniffnet_macOS_AppleSilicon.dmg](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_macOS_AppleSilicon.dmg)、[Sniffnet_macOS_Intel.dmg](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_macOS_Intel.dmg)；Windows 安装包：[Sniffnet_Windows_arm64.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_Windows_arm64.msi)、[Sniffnet_Windows_x64.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_Windows_x64.msi) |
+| <a id="project-row-22"></a>[#22 ↘️](#project-detail-22) | — | [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 基于next.js的AI辅助draw.io图表编辑应用。 | 近期活跃热门仓库 | 34,903 | TypeScript | macOS 安装包：[Next-AI-Draw.io-0.4.16-arm64.dmg](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next-AI-Draw.io-0.4.16-arm64.dmg)、[Next-AI-Draw.io-0.4.16.dmg](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next-AI-Draw.io-0.4.16.dmg)；Windows 安装包：[Next.AI.Draw.io.0.4.16.exe](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next.AI.Draw.io.0.4.16.exe)、[Next.AI.Draw.io.Setup.0.4.16.exe](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next.AI.Draw.io.Setup.0.4.16.exe) |
+| <a id="project-row-23"></a>[#23 ↘️](#project-detail-23) | — | [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop) | Pear：音乐播放器扩展。 | 近期活跃热门仓库 | 33,072 | TypeScript | macOS 安装包：[YouTube-Music-3.12.0-arm64.dmg](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-3.12.0-arm64.dmg)、[YouTube-Music-3.12.0.dmg](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-3.12.0.dmg)；Windows 安装包：[YouTube-Music-3.12.0.exe](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-3.12.0.exe)、[YouTube-Music-Web-Setup-3.12.0.exe](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-Web-Setup-3.12.0.exe) |
+| <a id="project-row-24"></a>[#24 ↘️](#project-detail-24) | — | [cjpais/Handy](https://github.com/cjpais/Handy) | 完全离线的开源语音转文字应用。 | 近期活跃热门仓库 | 29,627 | Rust | macOS 安装包：[Handy_0.9.5_aarch64.dmg](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_aarch64.dmg)、[Handy_0.9.5_x64.dmg](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_x64.dmg)；Windows 安装包：[Handy_0.9.5_arm64-setup.exe](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_arm64-setup.exe)、[Handy_0.9.5_arm64_en-US.msi](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_arm64_en-US.msi) |
+| <a id="project-row-25"></a>[#25 ↘️](#project-detail-25) | — | [Wox-launcher/Wox](https://github.com/Wox-launcher/Wox) | 跨平台高效启动器。 | 近期活跃热门仓库 | 27,222 | Go | macOS 安装包：[wox-mac-amd64.dmg](https://github.com/Wox-launcher/Wox/releases/download/v2.3.0/wox-mac-amd64.dmg)、[wox-mac-arm64.dmg](https://github.com/Wox-launcher/Wox/releases/download/v2.3.0/wox-mac-arm64.dmg)；Windows 安装包：[wox-windows-amd64.exe](https://github.com/Wox-launcher/Wox/releases/download/v2.3.0/wox-windows-amd64.exe) |
+| <a id="project-row-26"></a>[#26 ↘️](#project-detail-26) | — | [VSCodium/vscodium](https://github.com/VSCodium/vscodium) | 无微软品牌和遥测的VS Code二进制版。 | 近期活跃热门仓库 | 32,831 | Shell | macOS 安装包：[VSCodium.arm64.1.126.04524.dmg](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium.arm64.1.126.04524.dmg)、[VSCodium.x64.1.126.04524.dmg](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium.x64.1.126.04524.dmg)；Windows 安装包：[VSCodium-x64-1.126.04524.msi](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium-x64-1.126.04524.msi)、[VSCodium-x64-updates-disabled-1.126.04524.msi](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium-x64-updates-disabled-1.126.04524.msi) |
+| <a id="project-row-27"></a>[#27 ↘️](#project-detail-27) | — | [beekeeper-studio/beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio) | Beekeeper Studio：现代易用的多数据库SQL客户端。 | 近期活跃热门仓库 | 23,437 | TypeScript | macOS 安装包：[Beekeeper-Studio-6.0.1-arm64.dmg](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1-arm64.dmg)、[Beekeeper-Studio-6.0.1.dmg](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1.dmg)；Windows 安装包：[Beekeeper-Studio-6.0.1-portable.exe](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1-portable.exe)、[Beekeeper-Studio-Setup-6.0.1.exe](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-Setup-6.0.1.exe) |
+| <a id="project-row-28"></a>[#28 ↘️](#project-detail-28) | — | [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) | 功能强大且易用的截图软件。 | 近期活跃热门仓库 | 30,626 | C++ | macOS 安装包：[Flameshot-14.0-macos-arm64.dmg](https://github.com/flameshot-org/flameshot/releases/download/v14.0.0/Flameshot-14.0-macos-arm64.dmg)、[Flameshot-14.0-macos-intel.dmg](https://github.com/flameshot-org/flameshot/releases/download/v14.0.0/Flameshot-14.0-macos-intel.dmg)；Windows 安装包：[Flameshot-14.0.0-win64.msi](https://github.com/flameshot-org/flameshot/releases/download/v14.0.0/Flameshot-14.0.0-win64.msi) |
+| <a id="project-row-29"></a>[#29 ↘️](#project-detail-29) | — | [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) | 图形化包管理器管理工具。 | 近期活跃热门仓库 | 25,558 | C# | macOS 安装包：[UniGetUI.macos-arm64.dmg](https://github.com/Devolutions/UniGetUI/releases/download/v2026.2.7/UniGetUI.macos-arm64.dmg)、[UniGetUI.macos-x64.dmg](https://github.com/Devolutions/UniGetUI/releases/download/v2026.2.7/UniGetUI.macos-x64.dmg)；Windows 安装包：[UniGetUI.Installer.arm64.exe](https://github.com/Devolutions/UniGetUI/releases/download/v2026.2.7/UniGetUI.Installer.arm64.exe)、[UniGetUI.Installer.exe](https://github.com/Devolutions/UniGetUI/releases/download/v2026.2.7/UniGetUI.Installer.exe) |
+| <a id="project-row-30"></a>[#30 ↘️](#project-detail-30) | — | [keepassxreboot/keepassxc](https://github.com/keepassxreboot/keepassxc) | 跨平台的KeePass密码管理器移植版。 | 近期活跃热门仓库 | 28,398 | C++ | macOS 安装包：[KeePassXC-2.7.12-arm64.dmg](https://github.com/keepassxreboot/keepassxc/releases/download/2.7.12/KeePassXC-2.7.12-arm64.dmg)、[KeePassXC-2.7.12-x86_64.dmg](https://github.com/keepassxreboot/keepassxc/releases/download/2.7.12/KeePassXC-2.7.12-x86_64.dmg)；Windows 安装包：[KeePassXC-2.7.12-Win64-LegacyWindows.msi](https://github.com/keepassxreboot/keepassxc/releases/download/2.7.12/KeePassXC-2.7.12-Win64-LegacyWindows.msi)、[KeePassXC-2.7.12-Win64.msi](https://github.com/keepassxreboot/keepassxc/releases/download/2.7.12/KeePassXC-2.7.12-Win64.msi) |
+| <a id="project-row-31"></a>[#31 ↘️](#project-detail-31) | — | [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity) | Super Productivity：集成时间管理的高级待办事项应用。 | 近期活跃热门仓库 | 21,372 | TypeScript | macOS 安装包：[superProductivity-arm64.dmg](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/superProductivity-arm64.dmg)、[superProductivity-universal.dmg](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/superProductivity-universal.dmg)；Windows 安装包：[Super-Productivity-Setup-arm64.exe](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/Super-Productivity-Setup-arm64.exe)、[Super-Productivity-Setup-x64.exe](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/Super-Productivity-Setup-x64.exe) |
+| <a id="project-row-32"></a>[#32 ↘️](#project-detail-32) | — | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | 支持多协议的高速跨平台下载管理器。 | 近期活跃热门仓库 | 25,813 | Go | macOS 安装包：[Gopeed-v1.9.3-macos-amd64.dmg](https://github.com/GopeedLab/gopeed/releases/download/v1.9.3/Gopeed-v1.9.3-macos-amd64.dmg)、[Gopeed-v1.9.3-macos-arm64.dmg](https://github.com/GopeedLab/gopeed/releases/download/v1.9.3/Gopeed-v1.9.3-macos-arm64.dmg)；Windows 安装包：[Gopeed-v1.9.3-windows-amd64.exe](https://github.com/GopeedLab/gopeed/releases/download/v1.9.3/Gopeed-v1.9.3-windows-amd64.exe)、[Gopeed-v1.9.3-windows-arm64.exe](https://github.com/GopeedLab/gopeed/releases/download/v1.9.3/Gopeed-v1.9.3-windows-arm64.exe) |
+| <a id="project-row-33"></a>[#33 ↘️](#project-detail-33) | — | [alacritty/alacritty](https://github.com/alacritty/alacritty) | 跨平台OpenGL终端模拟器。 | 近期活跃热门仓库 | 65,385 | Rust | macOS 安装包：[Alacritty-v0.17.0.dmg](https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0.dmg)；Windows 安装包：[Alacritty-v0.17.0-installer.msi](https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi)、[Alacritty-v0.17.0-portable.exe](https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-portable.exe) |
+| <a id="project-row-34"></a>[#34 ↘️](#project-detail-34) | — | [mountain-loop/yaak](https://github.com/mountain-loop/yaak) | 直观的桌面API客户端，支持多种协议。 | 近期活跃热门仓库 | 19,010 | TypeScript | macOS 安装包：[Yaak_2026.6.0_aarch64.dmg](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_aarch64.dmg)、[Yaak_2026.6.0_x64.dmg](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_x64.dmg)；Windows 安装包：[Yaak_2026.6.0_arm64-setup-machine.exe](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_arm64-setup-machine.exe)、[Yaak_2026.6.0_arm64-setup.exe](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_arm64-setup.exe) |
+| <a id="project-row-35"></a>[#35 ↘️](#project-detail-35) | — | [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | 一个基于 Electron 的音乐软件 | 近期活跃热门仓库 | 52,759 | TypeScript | macOS 安装包：[lx-music-desktop-2.12.2-arm64.dmg](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.2/lx-music-desktop-2.12.2-arm64.dmg)、[lx-music-desktop-2.12.2-x64.dmg](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.2/lx-music-desktop-2.12.2-x64.dmg)；Windows 安装包：[lx-music-desktop-v2.12.2-arm64-Setup.exe](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.2/lx-music-desktop-v2.12.2-arm64-Setup.exe)、[lx-music-desktop-v2.12.2-win7_x64-Setup.exe](https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.2/lx-music-desktop-v2.12.2-win7_x64-Setup.exe) |
+| <a id="project-row-36"></a>[#36 ↘️](#project-detail-36) | — | [nukeop/nuclear](https://github.com/nukeop/nuclear) | 免费音乐流媒体播放器。 | 近期活跃热门仓库 | 18,286 | TypeScript | macOS 安装包：[Nuclear_1.47.0_aarch64.dmg](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_aarch64.dmg)、[Nuclear_1.47.0_x64.dmg](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_x64.dmg)；Windows 安装包：[Nuclear_1.47.0_x64-setup.exe](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_x64-setup.exe)、[Nuclear_1.47.0_x64_en-US.msi](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_x64_en-US.msi) |
+| <a id="project-row-37"></a>[#37 ↘️](#project-detail-37) | — | [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat) | 具备记忆功能的开源AI助手。 | 近期活跃热门仓库 | 17,266 | TypeScript | macOS 安装包：[Rowboat-darwin-arm64-0.8.7.dmg](https://github.com/rowboatlabs/rowboat/releases/download/v0.8.7/Rowboat-darwin-arm64-0.8.7.dmg)、[Rowboat-darwin-x64-0.8.7.dmg](https://github.com/rowboatlabs/rowboat/releases/download/v0.8.7/Rowboat-darwin-x64-0.8.7.dmg)；Windows 安装包：[Rowboat-win32-x64-0.8.7-setup.exe](https://github.com/rowboatlabs/rowboat/releases/download/v0.8.7/Rowboat-win32-x64-0.8.7-setup.exe) |
+| <a id="project-row-38"></a>[#38 ↘️](#project-detail-38) | — | [audacity/audacity](https://github.com/audacity/audacity) | 音频编辑器。 | 近期活跃热门仓库 | 17,574 | C++ | macOS 安装包：[audacity-macOS-3.7.8-arm64.dmg](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-macOS-3.7.8-arm64.dmg)、[audacity-macOS-3.7.8-universal.dmg](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-macOS-3.7.8-universal.dmg)；Windows 安装包：[audacity-win-3.7.8-32bit.exe](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-win-3.7.8-32bit.exe)、[audacity-win-3.7.8-64bit.exe](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-win-3.7.8-64bit.exe) |
+| <a id="project-row-39"></a>[#39 ↘️](#project-detail-39) | — | [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm) | 集成AI的跨平台终端工具。 | 近期活跃热门仓库 | 22,029 | Go | macOS 安装包：[Wave-darwin-arm64-0.14.5.dmg](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-darwin-arm64-0.14.5.dmg)、[Wave-darwin-x64-0.14.5.dmg](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-darwin-x64-0.14.5.dmg)；Windows 安装包：[Wave-win32-x64-0.14.5.exe](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-win32-x64-0.14.5.exe)、[Wave-win32-x64-0.14.5.msi](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-win32-x64-0.14.5.msi) |
+| <a id="project-row-40"></a>[#40 ↘️](#project-detail-40) | — | [electerm/electerm](https://github.com/electerm/electerm) | 支持多种远程协议和串口的跨平台客户端 | 近期活跃热门仓库 | 14,840 | JavaScript | macOS 安装包：[electerm-5.1.20-mac-arm64.dmg](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-mac-arm64.dmg)、[electerm-5.1.20-mac-x64.dmg](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-mac-x64.dmg)；Windows 安装包：[electerm-5.1.20-win-arm64-installer.exe](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-win-arm64-installer.exe)、[electerm-5.1.20-win-x64-installer.exe](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-win-x64-installer.exe) |
+| <a id="project-row-41"></a>[#41 ↘️](#project-detail-41) | — | [amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager) | 加速下载的下载管理器。 | 近期活跃热门仓库 | 17,243 | Kotlin | macOS 安装包：[ABDownloadManager_1.10.1_mac_arm64.dmg](https://github.com/amir1376/ab-download-manager/releases/download/v1.10.1/ABDownloadManager_1.10.1_mac_arm64.dmg)、[ABDownloadManager_1.10.1_mac_x64.dmg](https://github.com/amir1376/ab-download-manager/releases/download/v1.10.1/ABDownloadManager_1.10.1_mac_x64.dmg)；Windows 安装包：[ABDownloadManager_1.10.1_windows_arm64.exe](https://github.com/amir1376/ab-download-manager/releases/download/v1.10.1/ABDownloadManager_1.10.1_windows_arm64.exe)、[ABDownloadManager_1.10.1_windows_x64.exe](https://github.com/amir1376/ab-download-manager/releases/download/v1.10.1/ABDownloadManager_1.10.1_windows_x64.exe) |
+| <a id="project-row-42"></a>[#42 ↘️](#project-detail-42) | — | [t8y2/dbx](https://github.com/t8y2/dbx) | 是支持70+数据库的轻量级跨平台数据库客户端，含AI助手和多种运行环境。 | 近期活跃热门仓库 | 14,977 | Rust | macOS 安装包：[DBX_0.5.85_aarch64.dmg](https://github.com/t8y2/dbx/releases/download/v0.5.85/DBX_0.5.85_aarch64.dmg)、[DBX_0.5.85_x64.dmg](https://github.com/t8y2/dbx/releases/download/v0.5.85/DBX_0.5.85_x64.dmg)；Windows 安装包：[DBX_0.5.85_arm64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.5.85/DBX_0.5.85_arm64-setup.exe)、[DBX_0.5.85_arm64-webview2-offline-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.5.85/DBX_0.5.85_arm64-webview2-offline-setup.exe) |
+| <a id="project-row-43"></a>[#43 ↘️](#project-detail-43) | — | [espanso/espanso](https://github.com/espanso/espanso) | 注重隐私的跨平台文本扩展工具，Rust开发。 | 近期活跃热门仓库 | 14,291 | Rust | macOS 安装包：[Espanso-Mac-Universal.dmg](https://github.com/espanso/espanso/releases/download/v2.4.0/Espanso-Mac-Universal.dmg)；Windows 安装包：[Espanso-Win-Installer-x86_64.exe](https://github.com/espanso/espanso/releases/download/v2.4.0/Espanso-Win-Installer-x86_64.exe) |
+| <a id="project-row-44"></a>[#44 ↘️](#project-detail-44) | — | [dail8859/NotepadNext](https://github.com/dail8859/NotepadNext) | 跨平台的Notepad++重实现文本编辑器。 | 近期活跃热门仓库 | 14,473 | C++ | macOS 安装包：[NotepadNext-v0.14.dmg](https://github.com/dail8859/NotepadNext/releases/download/v0.14/NotepadNext-v0.14.dmg)；Windows 安装包：[NotepadNext-v0.14-Installer.exe](https://github.com/dail8859/NotepadNext/releases/download/v0.14/NotepadNext-v0.14-Installer.exe) |
+| <a id="project-row-45"></a>[#45 ↘️](#project-detail-45) | — | [mltframework/shotcut](https://github.com/mltframework/shotcut) | 跨平台开源视频编辑器，基于Qt和GPLv3。 | 近期活跃热门仓库 | 14,924 | C++ | macOS 安装包：[shotcut-macos-26.8.1.dmg](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-macos-26.8.1.dmg)、[shotcut-macos-unsigned-26.8.1.dmg](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-macos-unsigned-26.8.1.dmg)；Windows 安装包：[shotcut-win64-26.8.1.exe](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-win64-26.8.1.exe)、[shotcut-win_ARM-26.8.1.exe](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-win_ARM-26.8.1.exe) |
+| <a id="project-row-46"></a>[#46 ↘️](#project-detail-46) | — | [getpaseo/paseo](https://github.com/getpaseo/paseo) | 桌面和移动端多智能体编程协调工具。 | 近期活跃热门仓库 | 13,827 | TypeScript | macOS 安装包：[Paseo-0.4.0-arm64.dmg](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-0.4.0-arm64.dmg)、[Paseo-0.4.0-x64.dmg](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-0.4.0-x64.dmg)；Windows 安装包：[Paseo-Setup-0.4.0-arm64.exe](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-Setup-0.4.0-arm64.exe)、[Paseo-Setup-0.4.0-x64.exe](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-Setup-0.4.0-x64.exe) |
+| <a id="project-row-47"></a>[#47 ↘️](#project-detail-47) | — | [Termix-SSH/Termix](https://github.com/Termix-SSH/Termix) | 自托管的SSH和远程桌面管理工具。 | 近期活跃热门仓库 | 14,790 | TypeScript | macOS 安装包：[termix_macos_arm64_dmg.dmg](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_macos_arm64_dmg.dmg)、[termix_macos_universal_dmg.dmg](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_macos_universal_dmg.dmg)；Windows 安装包：[termix_windows_ia32_msi.msi](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_windows_ia32_msi.msi)、[termix_windows_ia32_nsis.exe](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_windows_ia32_nsis.exe) |
+| <a id="project-row-48"></a>[#48 ↘️](#project-detail-48) | — | [streetwriters/notesnook](https://github.com/streetwriters/notesnook) | 完全开源且端到端加密的笔记软件，Evernote替代品。 | 近期活跃热门仓库 | 14,416 | TypeScript | macOS 安装包：[notesnook_mac_arm64.dmg](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_mac_arm64.dmg)、[notesnook_mac_x64.dmg](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_mac_x64.dmg)；Windows 安装包：[notesnook_win.exe](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_win.exe)、[notesnook_win_arm64.exe](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_win_arm64.exe) |
+| <a id="project-row-49"></a>[#49 ↘️](#project-detail-49) | — | [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr) | 一站式出版工作平台。 | 近期活跃热门仓库 | 13,384 | TypeScript | macOS 安装包：[Zettlr-4.7.0-arm64.dmg](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-arm64.dmg)、[Zettlr-4.7.0-x64.dmg](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-x64.dmg)；Windows 安装包：[Zettlr-4.7.0-x64.exe](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-x64.exe) |
+| <a id="project-row-50"></a>[#50 ↘️](#project-detail-50) | — | [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha) | 本地优先的跨平台桌面工作空间，支持多智能体和多模型。 | 近期活跃热门仓库 | 14,130 | TypeScript | macOS 安装包：[Claude-Code-Haha-0.5.4-mac-arm64.dmg](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-mac-arm64.dmg)、[Claude-Code-Haha-0.5.4-mac-x64.dmg](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-mac-x64.dmg)；Windows 安装包：[Claude-Code-Haha-0.5.4-win-arm64.exe](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-win-arm64.exe)、[Claude-Code-Haha-0.5.4-win-x64.exe](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-win-x64.exe) |
+| <a id="project-row-51"></a>[#51 ↘️](#project-detail-51) | — | [codexu/note-gen](https://github.com/codexu/note-gen) | 本地优先的 Markdown 应用，用 AI 将零散记录整理成清晰笔记。 | 近期活跃热门仓库 | 12,635 | TypeScript | macOS 安装包：[NoteGen_0.34.1_aarch64.dmg](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_aarch64.dmg)、[NoteGen_0.34.1_x64.dmg](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_x64.dmg)；Windows 安装包：[NoteGen_0.34.1_x64-setup.exe](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_x64-setup.exe)、[NoteGen_0.34.1_x64_en-US.msi](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_x64_en-US.msi) |
+| <a id="project-row-52"></a>[#52 ↘️](#project-detail-52) | — | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 功能丰富的剪贴板管理器。 | 近期活跃热门仓库 | 12,125 | C++ | macOS 安装包：[CopyQ-16.0.0-macos-12-m1.dmg](https://github.com/hluk/CopyQ/releases/download/v16.0.0/CopyQ-16.0.0-macos-12-m1.dmg)、[CopyQ-16.0.0-macos-13.dmg](https://github.com/hluk/CopyQ/releases/download/v16.0.0/CopyQ-16.0.0-macos-13.dmg)；Windows 安装包：[copyq-16.0.0-setup.exe](https://github.com/hluk/CopyQ/releases/download/v16.0.0/copyq-16.0.0-setup.exe) |
+| <a id="project-row-53"></a>[#53 ↘️](#project-detail-53) | — | [ai-shifu/ChatALL](https://github.com/ai-shifu/ChatALL) | 同时与 ChatGPT、Bing Chat、Claude 等模型对话，找出最佳答案 | 近期活跃热门仓库 | 16,470 | JavaScript | macOS 安装包：[ChatALL-1.85.110-mac-arm64.dmg](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-mac-arm64.dmg)、[ChatALL-1.85.110-mac-x64.dmg](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-mac-x64.dmg)；Windows 安装包：[ChatALL-1.85.110-win-arm64.exe](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-win-arm64.exe)、[ChatALL-1.85.110-win-x64.exe](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-win-x64.exe) |
+| <a id="project-row-54"></a>[#54 ↘️](#project-detail-54) | — | [marktext/marktext](https://github.com/marktext/marktext) | 简洁优雅的跨平台Markdown编辑器。 | 近期活跃热门仓库 | 60,098 | TypeScript | macOS 安装包：[marktext-mac-arm64-0.19.1.dmg](https://github.com/marktext/marktext/releases/download/v0.19.1/marktext-mac-arm64-0.19.1.dmg)、[marktext-mac-x64-0.19.1.dmg](https://github.com/marktext/marktext/releases/download/v0.19.1/marktext-mac-x64-0.19.1.dmg)；Windows 安装包：[marktext-win-arm64-0.19.1-setup.exe](https://github.com/marktext/marktext/releases/download/v0.19.1/marktext-win-arm64-0.19.1-setup.exe)、[marktext-win-x64-0.19.1-setup.exe](https://github.com/marktext/marktext/releases/download/v0.19.1/marktext-win-x64-0.19.1-setup.exe) |
+| <a id="project-row-55"></a>[#55 ↘️](#project-detail-55) | — | [aandrew-me/ytDownloader](https://github.com/aandrew-me/ytDownloader) | 可从数百个网站下载音频和视频的桌面应用 | 近期活跃热门仓库 | 10,151 | JavaScript | macOS 安装包：[YTDownloader_Mac_arm64.dmg](https://github.com/aandrew-me/ytDownloader/releases/download/v3.22.0/YTDownloader_Mac_arm64.dmg)、[YTDownloader_Mac_x64.dmg](https://github.com/aandrew-me/ytDownloader/releases/download/v3.22.0/YTDownloader_Mac_x64.dmg)；Windows 安装包：[YTDownloader_Win.exe](https://github.com/aandrew-me/ytDownloader/releases/download/v3.22.0/YTDownloader_Win.exe)、[YTDownloader_Win.msi](https://github.com/aandrew-me/ytDownloader/releases/download/v3.22.0/YTDownloader_Win.msi) |
+| <a id="project-row-56"></a>[#56 ↘️](#project-detail-56) | — | [jeffvli/feishin](https://github.com/jeffvli/feishin) | 现代自托管音乐播放器。 | 近期活跃热门仓库 | 9,497 | TypeScript | macOS 安装包：[Feishin-1.15.1-mac-arm64.dmg](https://github.com/jeffvli/feishin/releases/download/v1.15.1/Feishin-1.15.1-mac-arm64.dmg)、[Feishin-1.15.1-mac-x64.dmg](https://github.com/jeffvli/feishin/releases/download/v1.15.1/Feishin-1.15.1-mac-x64.dmg)；Windows 安装包：[Feishin-1.15.1-win-arm64.exe](https://github.com/jeffvli/feishin/releases/download/v1.15.1/Feishin-1.15.1-win-arm64.exe)、[Feishin-1.15.1-win-x64.exe](https://github.com/jeffvli/feishin/releases/download/v1.15.1/Feishin-1.15.1-win-x64.exe) |
+| <a id="project-row-57"></a>[#57 ↘️](#project-detail-57) | — | [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW) | 高性能GPU加速的非破坏性RAW图像编辑器。 | 近期活跃热门仓库 | 9,329 | TypeScript | macOS 安装包：[02_RapidRAW_v1.6.1_macos-14_aarch64.dmg](https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.1/02_RapidRAW_v1.6.1_macos-14_aarch64.dmg)、[02_RapidRAW_v1.6.1_macos-15-intel_x64.dmg](https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.1/02_RapidRAW_v1.6.1_macos-15-intel_x64.dmg)；Windows 安装包：[01_RapidRAW_v1.6.1_windows-11-arm_arm64.exe](https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.1/01_RapidRAW_v1.6.1_windows-11-arm_arm64.exe)、[01_RapidRAW_v1.6.1_windows-11-arm_arm64.msi](https://github.com/CyberTimon/RapidRAW/releases/download/v1.6.1/01_RapidRAW_v1.6.1_windows-11-arm_arm64.msi) |
+| <a id="project-row-58"></a>[#58 ↘️](#project-detail-58) | — | [crynta/terax-ai](https://github.com/crynta/terax-ai) | 轻量级终端优先的AI开发工作空间。 | 近期活跃热门仓库 | 8,997 | TypeScript | macOS 安装包：[Terax_0.8.6_aarch64.dmg](https://github.com/crynta/terax-ai/releases/download/v0.8.6/Terax_0.8.6_aarch64.dmg)、[Terax_0.8.6_x64.dmg](https://github.com/crynta/terax-ai/releases/download/v0.8.6/Terax_0.8.6_x64.dmg)；Windows 安装包：[Terax_0.8.6_x64-setup.exe](https://github.com/crynta/terax-ai/releases/download/v0.8.6/Terax_0.8.6_x64-setup.exe)、[Terax_0.8.6_x64_en-US.msi](https://github.com/crynta/terax-ai/releases/download/v0.8.6/Terax_0.8.6_x64_en-US.msi) |
+| <a id="project-row-59"></a>[#59 ↘️](#project-detail-59) | — | [mediago-dev/mediago](https://github.com/mediago-dev/mediago) | 跨平台视频下载器，支持m3u8/HLS及主流视频网站。 | 近期活跃热门仓库 | 9,125 | TypeScript | macOS 安装包：[mediago-community-setup-darwin-arm64-3.5.0.dmg](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-darwin-arm64-3.5.0.dmg)、[mediago-community-setup-darwin-x64-3.5.0.dmg](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-darwin-x64-3.5.0.dmg)；Windows 安装包：[mediago-community-portable-win32-x64-3.5.0.exe](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-portable-win32-x64-3.5.0.exe)、[mediago-community-setup-win32-x64-3.5.0.exe](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-win32-x64-3.5.0.exe) |
+| <a id="project-row-60"></a>[#60 ↘️](#project-detail-60) | — | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | 一款集多种下载功能于一体的下载器。 | 近期活跃热门仓库 | 8,325 | Python | macOS 安装包：[Ghost-Downloader-v4.2.6-macOS-arm64.dmg](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-macOS-arm64.dmg)、[Ghost-Downloader-v4.2.6-macOS-x86_64.dmg](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-macOS-x86_64.dmg)；Windows 安装包：[Ghost-Downloader-v4.2.6-Windows-arm64-Setup.exe](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-Windows-arm64-Setup.exe)、[Ghost-Downloader-v4.2.6-Windows-x86_64-Setup.exe](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-Windows-x86_64-Setup.exe) |
+| <a id="project-row-61"></a>[#61 ↘️](#project-detail-61) | — | [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) | 无需云存储，全球传输任意大小文件的工具。 | 近期活跃热门仓库 | 9,066 | TypeScript | macOS 安装包：[DashBeam_0.6.2_aarch64.dmg](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_aarch64.dmg)、[DashBeam_0.6.2_universal.dmg](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_universal.dmg)；Windows 安装包：[DashBeam_0.6.2_arm64-setup.exe](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_arm64-setup.exe)、[DashBeam_0.6.2_x64-setup.exe](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_x64-setup.exe) |
+| <a id="project-row-62"></a>[#62 ↘️](#project-detail-62) | — | [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) | 免费开源的自动化时间追踪器。 | 近期活跃热门仓库 | 18,602 | Python | macOS 安装包：[activitywatch-v0.13.2-macos-x86_64.dmg](https://github.com/ActivityWatch/activitywatch/releases/download/v0.13.2/activitywatch-v0.13.2-macos-x86_64.dmg)；Windows 安装包：[activitywatch-v0.13.2-windows-x86_64-setup.exe](https://github.com/ActivityWatch/activitywatch/releases/download/v0.13.2/activitywatch-v0.13.2-windows-x86_64-setup.exe) |
+| <a id="project-row-63"></a>[#63 ↘️](#project-detail-63) | — | [mockoon/mockoon](https://github.com/mockoon/mockoon) | 本地快速运行模拟API的开源工具，无需账号。 | 近期活跃热门仓库 | 8,362 | TypeScript | macOS 安装包：[mockoon.setup.9.8.0.arm64.dmg](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.setup.9.8.0.arm64.dmg)、[mockoon.setup.9.8.0.universal.dmg](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.setup.9.8.0.universal.dmg)；Windows 安装包：[mockoon.portable.9.8.0.exe](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.portable.9.8.0.exe)、[mockoon.setup.9.8.0.exe](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.setup.9.8.0.exe) |
+| <a id="project-row-64"></a>[#64 ↘️](#project-detail-64) | — | [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) | 开源AI设计编辑器，Figma替代方案。 | 近期活跃热门仓库 | 7,800 | TypeScript | macOS 安装包：[OpenPencil_0.14.0_aarch64.dmg](https://github.com/open-pencil/open-pencil/releases/download/v0.14.0/OpenPencil_0.14.0_aarch64.dmg)、[OpenPencil_0.14.0_x64.dmg](https://github.com/open-pencil/open-pencil/releases/download/v0.14.0/OpenPencil_0.14.0_x64.dmg)；Windows 安装包：[OpenPencil_0.14.0_arm64-setup.exe](https://github.com/open-pencil/open-pencil/releases/download/v0.14.0/OpenPencil_0.14.0_arm64-setup.exe)、[OpenPencil_0.14.0_arm64_en-US.msi](https://github.com/open-pencil/open-pencil/releases/download/v0.14.0/OpenPencil_0.14.0_arm64_en-US.msi) |
+| <a id="project-row-65"></a>[#65 ↘️](#project-detail-65) | — | [raphamorim/rio](https://github.com/raphamorim/rio) | 硬件加速GPU终端模拟器，支持桌面和浏览器运行。 | 近期活跃热门仓库 | 7,352 | Rust | macOS 安装包：[rio.dmg](https://github.com/raphamorim/rio/releases/download/v0.5.25/rio.dmg)；Windows 安装包：[rio-installer-aarch64.msi](https://github.com/raphamorim/rio/releases/download/v0.5.25/rio-installer-aarch64.msi)、[rio-installer-x86_64.msi](https://github.com/raphamorim/rio/releases/download/v0.5.25/rio-installer-x86_64.msi) |
+| <a id="project-row-66"></a>[#66 ↘️](#project-detail-66) | — | [HuLaSpark/HuLa](https://github.com/HuLaSpark/HuLa) | 是一款基于Rust+Vue3的跨平台高性能即时通讯桌面应用，支持多系统。 | 近期活跃热门仓库 | 7,569 | Vue | macOS 安装包：[HuLa_3.0.9_aarch64.dmg](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_aarch64.dmg)、[HuLa_3.0.9_x64.dmg](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64.dmg)；Windows 安装包：[HuLa_3.0.9_x64-setup.exe](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64-setup.exe)、[HuLa_3.0.9_x64_zh-CN.msi](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64_zh-CN.msi) |
+| <a id="project-row-67"></a>[#67 ↘️](#project-detail-67) | — | [webtorrent/webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) | 支持Mac、Windows和Linux的流媒体种子客户端。 | 近期活跃热门仓库 | 10,107 | JavaScript | macOS 安装包：[WebTorrent-v0.24.0.dmg](https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrent-v0.24.0.dmg)；Windows 安装包：[WebTorrentSetup-v0.24.0.exe](https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrentSetup-v0.24.0.exe) |
+| <a id="project-row-68"></a>[#68 ↘️](#project-detail-68) | — | [rancher-sandbox/rancher-desktop](https://github.com/rancher-sandbox/rancher-desktop) | 桌面容器管理和Kubernetes工具。 | 近期活跃热门仓库 | 7,291 | TypeScript | macOS 安装包：[Rancher.Desktop-1.24.0.aarch64.dmg](https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.24.0/Rancher.Desktop-1.24.0.aarch64.dmg)、[Rancher.Desktop-1.24.0.x86_64.dmg](https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.24.0/Rancher.Desktop-1.24.0.x86_64.dmg)；Windows 安装包：[Rancher.Desktop.Setup.1.24.0.msi](https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.24.0/Rancher.Desktop.Setup.1.24.0.msi) |
+| <a id="project-row-69"></a>[#69 ↘️](#project-detail-69) | — | [4gray/iptvnator](https://github.com/4gray/iptvnator) | 跨平台IPTV播放器，支持m3u/m3u8播放列表、收藏、电视指南和回看等功能。 | 近期活跃热门仓库 | 6,822 | TypeScript | macOS 安装包：[iptvnator-0.22.0-mac-arm64.dmg](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-mac-arm64.dmg)、[iptvnator-0.22.0-mac-x64.dmg](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-mac-x64.dmg)；Windows 安装包：[iptvnator-0.22.0-windows-x64-setup.exe](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-windows-x64-setup.exe) |
+| <a id="project-row-70"></a>[#70 ↘️](#project-detail-70) | — | [op7418/CodePilot](https://github.com/op7418/CodePilot) | 多模型AI代理桌面客户端，支持多AI服务和手机远程控制。 | 近期活跃热门仓库 | 6,392 | TypeScript | macOS 安装包：[CodePilot-0.67.1-arm64.dmg](https://github.com/op7418/CodePilot/releases/download/v0.67.1/CodePilot-0.67.1-arm64.dmg)、[CodePilot-0.67.1-x64.dmg](https://github.com/op7418/CodePilot/releases/download/v0.67.1/CodePilot-0.67.1-x64.dmg)；Windows 安装包：[CodePilot.Setup.0.67.1.exe](https://github.com/op7418/CodePilot/releases/download/v0.67.1/CodePilot.Setup.0.67.1.exe) |
+| <a id="project-row-71"></a>[#71 ↘️](#project-detail-71) | — | [KunAgent/Kun](https://github.com/KunAgent/Kun) | 本地优先的 AI 智能体工作空间，统一支持桌面 GUI 与 TUI | 近期活跃热门仓库 | 6,122 | TypeScript | macOS 安装包：[Kun-0.3.3-mac-arm64.dmg](https://github.com/KunAgent/Kun/releases/download/v0.3.3/Kun-0.3.3-mac-arm64.dmg)、[Kun-0.3.3-mac-x64.dmg](https://github.com/KunAgent/Kun/releases/download/v0.3.3/Kun-0.3.3-mac-x64.dmg)；Windows 安装包：[Kun-0.3.3-win-x64.exe](https://github.com/KunAgent/Kun/releases/download/v0.3.3/Kun-0.3.3-win-x64.exe) |
+| <a id="project-row-72"></a>[#72 ↘️](#project-detail-72) | — | [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat) | 智能助手DeepChat，连接强大AI服务，助力个人应用。 | 近期活跃热门仓库 | 6,222 | TypeScript | macOS 安装包：[DeepChat-1.1.0-mac-arm64.dmg](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-mac-arm64.dmg)、[DeepChat-1.1.0-mac-x64.dmg](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-mac-x64.dmg)；Windows 安装包：[DeepChat-1.1.0-windows-arm64.exe](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-windows-arm64.exe)、[DeepChat-1.1.0-windows-x64.exe](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-windows-x64.exe) |
+| <a id="project-row-73"></a>[#73 ↘️](#project-detail-73) | — | [PixiEditor/PixiEditor](https://github.com/PixiEditor/PixiEditor) | 通用2D图像编辑器。 | 近期活跃热门仓库 | 7,975 | C# | macOS 安装包：[PixiEditor-2.1.2.1-universal-macos.dmg](https://github.com/PixiEditor/PixiEditor/releases/download/2.1.2.1/PixiEditor-2.1.2.1-universal-macos.dmg)；Windows 安装包：[PixiEditor-2.1.2.1-setup-x64-win.exe](https://github.com/PixiEditor/PixiEditor/releases/download/2.1.2.1/PixiEditor-2.1.2.1-setup-x64-win.exe) |
+| <a id="project-row-74"></a>[#74 ↘️](#project-detail-74) | — | [MoeKoeMusic/MoeKoeMusic](https://github.com/MoeKoeMusic/MoeKoeMusic) | 是开源简洁美观的酷狗第三方客户端，支持多平台。 | 近期活跃热门仓库 | 6,103 | Vue | macOS 安装包：[MoeKoe_Music_v1.6.9-arm64.dmg](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.6.9/MoeKoe_Music_v1.6.9-arm64.dmg)、[MoeKoe_Music_v1.6.9-x64.dmg](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.6.9/MoeKoe_Music_v1.6.9-x64.dmg)；Windows 安装包：[MoeKoe_Music_Setup_v1.6.9-ia32.exe](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.6.9/MoeKoe_Music_Setup_v1.6.9-ia32.exe)、[MoeKoe_Music_Setup_v1.6.9-x64.exe](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.6.9/MoeKoe_Music_Setup_v1.6.9-x64.exe) |
+| <a id="project-row-75"></a>[#75 ↘️](#project-detail-75) | — | [dbgate/dbgate](https://github.com/dbgate/dbgate) | 支持多种数据库的管理工具，跨Windows、Linux、Mac及网页端。 | 近期活跃热门仓库 | 7,214 | JavaScript | macOS 安装包：[dbgate-7.2.5-mac_arm64.dmg](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-mac_arm64.dmg)、[dbgate-7.2.5-mac_universal.dmg](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-mac_universal.dmg)；Windows 安装包：[dbgate-7.2.5-win.exe](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-win.exe)、[dbgate-7.2.5-win_arm64.exe](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-win_arm64.exe) |
+| <a id="project-row-76"></a>[#76 ↘️](#project-detail-76) | — | [rullerzhou-afk/clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) | 像素风桌面宠物，监控多种AI编程助手。 | 近期活跃热门仓库 | 5,948 | JavaScript | macOS 安装包：[Clawd-on-Desk-0.15.0-arm64.dmg](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-0.15.0-arm64.dmg)、[Clawd-on-Desk-0.15.0-x64.dmg](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-0.15.0-x64.dmg)；Windows 安装包：[Clawd-on-Desk-Setup-0.15.0-arm64.exe](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-Setup-0.15.0-arm64.exe)、[Clawd-on-Desk-Setup-0.15.0-x64.exe](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-Setup-0.15.0-x64.exe) |
+| <a id="project-row-77"></a>[#77 ↘️](#project-detail-77) | — | [JannisX11/blockbench](https://github.com/JannisX11/blockbench) | 低多边形3D模型编辑器。 | 近期活跃热门仓库 | 5,790 | JavaScript | macOS 安装包：[Blockbench_arm64_5.1.6.dmg](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_arm64_5.1.6.dmg)、[Blockbench_x64_5.1.6.dmg](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_x64_5.1.6.dmg)；Windows 安装包：[Blockbench_5.1.6.exe](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_5.1.6.exe)、[Blockbench_5.1.6_portable.exe](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_5.1.6_portable.exe) |
+| <a id="project-row-78"></a>[#78 ↘️](#project-detail-78) | — | [hovancik/stretchly](https://github.com/hovancik/stretchly) | 休息时间提醒应用 | 近期活跃热门仓库 | 6,471 | JavaScript | macOS 安装包：[Stretchly-1.22.1-arm64.dmg](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-1.22.1-arm64.dmg)、[Stretchly-1.22.1.dmg](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-1.22.1.dmg)；Windows 安装包：[Stretchly-Portable-1.22.1.exe](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-Portable-1.22.1.exe)、[Stretchly-Setup-1.22.1.exe](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-Setup-1.22.1.exe) |
+| <a id="project-row-79"></a>[#79 ↘️](#project-detail-79) | — | [EcoPasteHub/EcoPaste](https://github.com/EcoPasteHub/EcoPaste) | 🎉跨平台的剪贴板管理工具 | 近期活跃热门仓库 | 7,301 | Rust | macOS 安装包：[EcoPaste_1.1.0_aarch64.dmg](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_aarch64.dmg)、[EcoPaste_1.1.0_x64.dmg](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_x64.dmg)；Windows 安装包：[EcoPaste_1.1.0_arm64-setup.exe](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_arm64-setup.exe)、[EcoPaste_1.1.0_x64-setup.exe](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_x64-setup.exe) |
+| <a id="project-row-80"></a>[#80 ↘️](#project-detail-80) | — | [Sylinko/Everywhere](https://github.com/Sylinko/Everywhere) | 基于当前应用上下文的桌面AI助手，支持多模型和工具。 | 近期活跃热门仓库 | 6,236 | C# | macOS 安装包：[Everywhere-macOS-arm64-v0.8.0.pkg](https://github.com/Sylinko/Everywhere/releases/download/v0.8.0/Everywhere-macOS-arm64-v0.8.0.pkg)、[Everywhere-macOS-x64-v0.8.0.pkg](https://github.com/Sylinko/Everywhere/releases/download/v0.8.0/Everywhere-macOS-x64-v0.8.0.pkg)；Windows 安装包：[Everywhere-Windows-x64-Setup-v0.8.0.exe](https://github.com/Sylinko/Everywhere/releases/download/v0.8.0/Everywhere-Windows-x64-Setup-v0.8.0.exe) |
+| <a id="project-row-81"></a>[#81 ↘️](#project-detail-81) | — | [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | 隐私优先的跨平台语音转文字应用，支持本地和云端模型。 | 近期活跃热门仓库 | 5,493 | JavaScript | macOS 安装包：[OpenWhispr-1.8.3-arm64.dmg](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3-arm64.dmg)、[OpenWhispr-1.8.3.dmg](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3.dmg)；Windows 安装包：[OpenWhispr-1.8.3.exe](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3.exe)、[OpenWhispr-Setup-1.8.3.exe](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-Setup-1.8.3.exe) |
+| <a id="project-row-82"></a>[#82 ↘️](#project-detail-82) | — | [altair-graphql/altair](https://github.com/altair-graphql/altair) | 功能丰富的跨平台GraphQL客户端。 | 近期活跃热门仓库 | 5,426 | TypeScript | macOS 安装包：[altair_8.5.7_arm64_mac.dmg](https://github.com/altair-graphql/altair/releases/download/v8.5.7/altair_8.5.7_arm64_mac.dmg)、[altair_8.5.7_x64_mac.dmg](https://github.com/altair-graphql/altair/releases/download/v8.5.7/altair_8.5.7_x64_mac.dmg)；Windows 安装包：[altair_8.5.7_x64_win.exe](https://github.com/altair-graphql/altair/releases/download/v8.5.7/altair_8.5.7_x64_win.exe) |
+| <a id="project-row-83"></a>[#83 ↘️](#project-detail-83) | — | [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI) | 开源桌面级AI代理，支持数据分析、文档制作和多平台远程控制。 | 近期活跃热门仓库 | 5,891 | TypeScript | macOS 安装包：[LobsterAI--mac-arm64.dmg](https://github.com/netease-youdao/LobsterAI/releases/download/2026.8.14/LobsterAI--mac-arm64.dmg)、[LobsterAI--mac-x64.dmg](https://github.com/netease-youdao/LobsterAI/releases/download/2026.8.14/LobsterAI--mac-x64.dmg)；Windows 安装包：[LobsterAI--win-x64.exe](https://github.com/netease-youdao/LobsterAI/releases/download/2026.8.14/LobsterAI--win-x64.exe) |
+| <a id="project-row-84"></a>[#84 ↘️](#project-detail-84) | — | [generalaction/emdash](https://github.com/generalaction/emdash) | 开源多代理开发环境，支持并行运行多种编码代理。 | 近期活跃热门仓库 | 5,413 | TypeScript | macOS 安装包：[emdash-arm64.dmg](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-arm64.dmg)、[emdash-x64.dmg](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.dmg)；Windows 安装包：[emdash-x64.exe](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.exe)、[emdash-x64.msi](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.msi) |
+| <a id="project-row-85"></a>[#85 ↘️](#project-detail-85) | — | [purocean/yn](https://github.com/purocean/yn) | 高度可扩展的Markdown编辑器，集成版本控制和AI助手。 | 近期活跃热门仓库 | 6,722 | TypeScript | macOS 安装包：[Yank-Note-mac-arm64-3.92.1.dmg](https://github.com/purocean/yn/releases/download/v3.92.1/Yank-Note-mac-arm64-3.92.1.dmg)、[Yank-Note-mac-x64-3.92.1.dmg](https://github.com/purocean/yn/releases/download/v3.92.1/Yank-Note-mac-x64-3.92.1.dmg)；Windows 安装包：[Yank-Note-win-x64-3.92.1.exe](https://github.com/purocean/yn/releases/download/v3.92.1/Yank-Note-win-x64-3.92.1.exe) |
+| <a id="project-row-86"></a>[#86 ↘️](#project-detail-86) | — | [lightningpixel/modly](https://github.com/lightningpixel/modly) | 使用本地 AI 从图片或提示词生成 3D 模型，完全由 GPU 运行的桌面应用 | 近期活跃热门仓库 | 6,120 | TypeScript | macOS 安装包：[Modly-0.4.1-arm64.dmg](https://github.com/lightningpixel/modly/releases/download/v0.4.1/Modly-0.4.1-arm64.dmg)；Windows 安装包：[Modly-Setup-0.4.1.exe](https://github.com/lightningpixel/modly/releases/download/v0.4.1/Modly-Setup-0.4.1.exe) |
+| <a id="project-row-87"></a>[#87 ↘️](#project-detail-87) | — | [IsmaelMartinez/teams-for-linux](https://github.com/IsmaelMartinez/teams-for-linux) | 非官方Linux版微软Teams客户端。 | 近期活跃热门仓库 | 4,934 | JavaScript | macOS 安装包：[teams-for-linux-2.15.0.dmg](https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.15.0/teams-for-linux-2.15.0.dmg)；Windows 安装包：[teams-for-linux-Setup-2.15.0.exe](https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.15.0/teams-for-linux-Setup-2.15.0.exe) |
+| <a id="project-row-88"></a>[#88 ↘️](#project-detail-88) | — | [binaricat/Netcatty](https://github.com/binaricat/Netcatty) | 集成SSH、SFTP和终端的工作空间工具。 | 近期活跃热门仓库 | 5,091 | TypeScript | macOS 安装包：[Netcatty-1.1.80-mac-arm64.dmg](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-mac-arm64.dmg)、[Netcatty-1.1.80-mac-x64.dmg](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-mac-x64.dmg)；Windows 安装包：[Netcatty-1.1.80-portable-win-x64.exe](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-portable-win-x64.exe)、[Netcatty-1.1.80-win-x64.exe](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-win-x64.exe) |
+| <a id="project-row-89"></a>[#89 ↘️](#project-detail-89) | — | [domcyrus/rustnet](https://github.com/domcyrus/rustnet) | 支持深度包检测的跨平台终端网络监控工具。 | 近期活跃热门仓库 | 4,853 | Rust | macOS 安装包：[Rustnet_macOS_AppleSilicon.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_macOS_AppleSilicon.dmg)、[Rustnet_macOS_Intel.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_macOS_Intel.dmg)；Windows 安装包：[Rustnet_Windows_32-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_Windows_32-bit.msi)、[Rustnet_Windows_64-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_Windows_64-bit.msi) |
+| <a id="project-row-90"></a>[#90 ↘️](#project-detail-90) | — | [caamer20/Telegram-Drive](https://github.com/caamer20/Telegram-Drive) | 将Telegram账号变成无限安全云存储的开源桌面应用。 | 近期活跃热门仓库 | 4,733 | TypeScript | macOS 安装包：[Telegram.Drive_2.5.2_aarch64.dmg](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.2/Telegram.Drive_2.5.2_aarch64.dmg)、[Telegram.Drive_2.5.2_x64.dmg](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.2/Telegram.Drive_2.5.2_x64.dmg)；Windows 安装包：[Telegram.Drive_2.5.2_x64-setup.exe](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.2/Telegram.Drive_2.5.2_x64-setup.exe) |
+| <a id="project-row-91"></a>[#91 ↘️](#project-detail-91) | — | [algerkong/AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer) | 一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制 | 近期活跃热门仓库 | 16,421 | Vue | macOS 安装包：[AlgerMusicPlayer-5.1.0-mac-arm64.dmg](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-mac-arm64.dmg)、[AlgerMusicPlayer-5.1.0-mac-x64.dmg](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-mac-x64.dmg)；Windows 安装包：[AlgerMusicPlayer-5.1.0-win-arm64.exe](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-win-arm64.exe)、[AlgerMusicPlayer-5.1.0-win-ia32.exe](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-win-ia32.exe) |
+| <a id="project-row-92"></a>[#92 ↘️](#project-detail-92) | — | [freeplane/freeplane](https://github.com/freeplane/freeplane) | 是一款用于思维导图、知识管理和项目管理的应用，助你高效组织和传达想法。 | 近期活跃热门仓库 | 4,294 | Java | macOS 安装包：[Freeplane-1.13.3-apple.dmg](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-1.13.3-apple.dmg)、[Freeplane-1.13.3-intel.dmg](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-1.13.3-intel.dmg)；Windows 安装包：[Freeplane-Setup-1.13.3.exe](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-Setup-1.13.3.exe)、[Freeplane-Setup-touchscreen-1.13.3.exe](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-Setup-touchscreen-1.13.3.exe) |
+| <a id="project-row-93"></a>[#93 ↘️](#project-detail-93) | — | [graphif/project-graph](https://github.com/graphif/project-graph) | 是一个基于节点的非线性思维和笔记可视化工具。 | 近期活跃热门仓库 | 4,311 | TypeScript | macOS 安装包：[Project.Graph_4.2.3_universal.dmg](https://github.com/graphif/project-graph/releases/download/v4.2.3/Project.Graph_4.2.3_universal.dmg)；Windows 安装包：[Project.Graph_4.2.3_x64-setup-gpu.exe](https://github.com/graphif/project-graph/releases/download/v4.2.3/Project.Graph_4.2.3_x64-setup-gpu.exe) |
+| <a id="project-row-94"></a>[#94 ↘️](#project-detail-94) | — | [RICHQAQ/PasteMD](https://github.com/RICHQAQ/PasteMD) | 一键将 Markdown 和 AI 对话粘贴到 Word、WPS 和 Excel。 | 近期活跃热门仓库 | 5,196 | Python | macOS 安装包：[PasteMD-0.1.7.4.dmg](https://github.com/RICHQAQ/PasteMD/releases/download/v0.1.7.4/PasteMD-0.1.7.4.dmg)；Windows 安装包：[PasteMD_pandoc-Setup_v0.1.7.4.exe](https://github.com/RICHQAQ/PasteMD/releases/download/v0.1.7.4/PasteMD_pandoc-Setup_v0.1.7.4.exe) |
+| <a id="project-row-95"></a>[#95 ↘️](#project-detail-95) | — | [luckjiawei/frpc-desktop](https://github.com/luckjiawei/frpc-desktop) | 跨平台 FRP 桌面客户端，支持可视化配置，轻松实现内网穿透 | 近期活跃热门仓库 | 6,830 | TypeScript | macOS 安装包：[Frpc-Desktop-1.2.6-arm64.dmg](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6-arm64.dmg)、[Frpc-Desktop-1.2.6-universal.dmg](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6-universal.dmg)；Windows 安装包：[Frpc-Desktop-1.2.6.exe](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6.exe)、[Frpc-Desktop-Setup-1.2.6.exe](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-Setup-1.2.6.exe) |
+| <a id="project-row-96"></a>[#96 ↘️](#project-detail-96) | — | [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) | Double Commander是一个免费开源的跨平台双面板文件管理器。 | 近期活跃热门仓库 | 4,407 | Pascal | macOS 安装包：[doublecmd-1.2.8.cocoa.aarch64.dmg](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.cocoa.aarch64.dmg)、[doublecmd-1.2.8.cocoa.x86_64.dmg](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.cocoa.x86_64.dmg)；Windows 安装包：[doublecmd-1.2.8.i386-win32.exe](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.i386-win32.exe)、[doublecmd-1.2.8.i386-win32.msi](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.i386-win32.msi) |
+| <a id="project-row-97"></a>[#97 ↘️](#project-detail-97) | — | [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis) | 支持多种数据库的开源桌面SQL工作台，内置MCP服务器和可视化EXPLAIN功能。 | 近期活跃热门仓库 | 4,096 | TypeScript | macOS 安装包：[tabularis_0.19.0_aarch64.dmg](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_aarch64.dmg)、[tabularis_0.19.0_x64.dmg](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64.dmg)；Windows 安装包：[tabularis_0.19.0_x64-portable.exe](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64-portable.exe)、[tabularis_0.19.0_x64-setup.exe](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64-setup.exe) |
+| <a id="project-row-98"></a>[#98 ↘️](#project-detail-98) | — | [reqable/reqable-app](https://github.com/reqable/reqable-app) | Reqable问题跟踪仓库。 | 近期活跃热门仓库 | 6,646 | 未知 | macOS 安装包：[reqable-app-macos-arm64.dmg](https://github.com/reqable/reqable-app/releases/download/3.2.23/reqable-app-macos-arm64.dmg)、[reqable-app-macos-x86_64.dmg](https://github.com/reqable/reqable-app/releases/download/3.2.23/reqable-app-macos-x86_64.dmg)；Windows 安装包：[reqable-app-windows-x86_64.exe](https://github.com/reqable/reqable-app/releases/download/3.2.23/reqable-app-windows-x86_64.exe) |
+| <a id="project-row-99"></a>[#99 ↘️](#project-detail-99) | — | [emqx/MQTTX](https://github.com/emqx/MQTTX) | 面向桌面端、命令行和 WebSocket 的一站式 MQTT 5.0 客户端工具箱 | 近期活跃热门仓库 | 5,022 | TypeScript | macOS 安装包：[MQTTX-1.13.0-arm64.dmg](https://github.com/emqx/MQTTX/releases/download/v1.13.0/MQTTX-1.13.0-arm64.dmg)、[MQTTX-1.13.0.dmg](https://github.com/emqx/MQTTX/releases/download/v1.13.0/MQTTX-1.13.0.dmg)；Windows 安装包：[mqttx-cli-win-arm64.exe](https://github.com/emqx/MQTTX/releases/download/v1.13.0/mqttx-cli-win-arm64.exe)、[mqttx-cli-win-x64.exe](https://github.com/emqx/MQTTX/releases/download/v1.13.0/mqttx-cli-win-x64.exe) |
 
 ## 项目详情
 
 <a id="project-detail-1"></a>
 
-### 1. [lightningpixel/modly](https://github.com/lightningpixel/modly)
+### 1. [unslothai/unsloth](https://github.com/unslothai/unsloth)
 
 [↖️ 返回表格中的 #1](#project-row-1)
 
 #### 中文分析
 
-把一张照片转成可继续处理的 3D mesh，是 Modly Local 贯穿始终的工作主线：开源 AI 模型完全在本机 GPU 上运行，桌面端覆盖 Windows、Linux 与 Apple Silicon macOS，可从 Releases page 获取安装包，也能克隆仓库后依次安装 JS dependencies、配置 Python backend，再以开发模式启动和测试。生成之外，工作区还允许对 imported meshes 执行 smoothing 和 decimation，并将优化结果写回当前 workspace。它尤其重视流程编辑的连续性：运行前会校验 workflow wiring，发现 invalid graphs 时保留现有图与 mesh 视图，通过 inline/toast warnings 提示，而不是直接丢弃工作状态。扩展体系则把模型和处理过程拆成外部 GitHub 仓库，每个扩展携带 manifest.json 及对应类型所需的运行入口；官方选择涵盖 Hunyuan3D 2 Mini、TripoSG 与 Trellis2 GGUF，用户可从 Models page 安装，按需替换或增加本地生成后端。
+下载 Unsloth Desktop、载入模型并在项目目录执行 unsloth start claude，就能让 Claude Code 接入本地模型；同一入口也为 Codex 等代理提供连接方式，支持 tool calling 和 code execution。桌面环境并不限于聊天模型，它把 LLMs、diffusion、embedding 与 audio models 的运行、训练和部署放在一起，列出的模型包含 Kimi K3、Qwen3.8、DeepSeek V4 和 Gemma 4。训练路径覆盖 LoRA、QLoRA、full fine tuning、GRPO、DPO 与 FP8，完成后还能导出 GGUF、NVFP4 等格式，或通过 OpenAI Compatible API 对外提供服务。资料准备可用 Data Recipes 从 PDFs、CSVs、DOCX files 等来源构建 datasets；检索侧则提供 web search、deep research 与 RAG。硬件范围从 CPU、NVIDIA、AMD、Intel、macOS 延伸到 multi GPU setups，并可借助 Cloudflare HTTPS 安全地远程访问本机模型。
 
 #### 项目概况
 
-- 热度：Daily Trending #9，今日 +579 Stars；累计 5,931 个星标 / 602 次复刻
-- 主要语言：TypeScript；许可证：NOASSERTION
-- 主题标签：3d、ai-local、ai-tools、desktop-app、modly、open-source、self-hosted
-- 仓库创建：2026-03-17T18:02:35Z
-- 最近推送：2026-08-13T14:38:25Z
-- 项目主页：[https://modly3d.app](https://modly3d.app)
+- 热度：Daily Trending #5，今日 +434 Stars；累计 72,045 个星标 / 6,493 次复刻
+- 主要语言：Python；许可证：Apache-2.0
+- 主题标签：agent、ai、chatgpt、deepseek、fine-tuning、gemma、image-generation、llama、llm、llms
+- 仓库创建：2023-11-29T16:50:09Z
+- 最近推送：2026-08-15T16:49:07Z
+- 项目主页：[https://unsloth.ai/docs](https://unsloth.ai/docs)
 
 #### 最新发布与安装
 
-- 最新版本：[v0.4.1](https://github.com/lightningpixel/modly/releases/tag/v0.4.1)；发布时间：2026-07-16T16:25:23Z
-- macOS 安装包：[Modly-0.4.1-arm64.dmg](https://github.com/lightningpixel/modly/releases/download/v0.4.1/Modly-0.4.1-arm64.dmg)
-- Windows 安装包：[Modly-Setup-0.4.1.exe](https://github.com/lightningpixel/modly/releases/download/v0.4.1/Modly-Setup-0.4.1.exe)
+- 最新版本：[v0.1.800-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.800-beta)；发布时间：2026-08-14T14:18:49Z
+- macOS 安装包：[Unsloth-Desktop-0_1_800_beta-MacOS.dmg](https://github.com/unslothai/unsloth/releases/download/v0.1.800-beta/Unsloth-Desktop-0_1_800_beta-MacOS.dmg)
+- Windows 安装包：[Unsloth-Desktop-0_1_800_beta-Windows.exe](https://github.com/unslothai/unsloth/releases/download/v0.1.800-beta/Unsloth-Desktop-0_1_800_beta-Windows.exe)
 
 <a id="project-detail-2"></a>
 
-### 2. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
+### 2. [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
 
 [↖️ 返回表格中的 #2](#project-row-2)
+
+#### 中文分析
+
+在 Claude Code、Claude Desktop、Codex、Gemini CLI、Grok Build、OpenCode、OpenClaw 与 Hermes Agent 之间分别维护模型接入信息容易变得零散，CC Switch 将自己定位为这些工具的 All-in-One Manager，重点是集中配置并切换可用服务。README 展示的直接体验之一，是让用户更容易把 Kimi 配置到不同的 agentic tools 中，而不是逐个工具重复处理；其列出的生态还覆盖多种兼容 OpenAI 或 Anthropic 协议的 API 服务以及聚合网关，体现了统一管理多工具、多模型入口的用途。项目同时明确 ccswitch.io 是 The Only Official Website，并提供 English、中文、日本語和 Deutsch 入口以及 Changelog。README 摘要的大部分篇幅用于列出赞助服务、充值优惠、协议兼容性、模型来源与价格宣传，这些内容属于第三方供应商说明，并不等同于 CC Switch 自身的功能承诺；从摘要能够确认的产品边界，主要是为上述桌面端和命令行智能体工具提供集中管理、配置与切换入口。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 127,422 个星标 / 8,697 次复刻
+- 主要语言：Rust；许可证：MIT
+- 主题标签：ai-tools、claude-code、codex、desktop-app、grok、grokbuild、hermes、hermes-agent、mcp、open-source
+- 仓库创建：2025-08-04T14:16:16Z
+- 最近推送：2026-08-15T04:37:39Z
+- 项目主页：[https://ccswitch.io](https://ccswitch.io)
+
+#### 最新发布与安装
+
+- 最新版本：[v3.19.2](https://github.com/farion1231/cc-switch/releases/tag/v3.19.2)；发布时间：2026-08-06T04:39:34Z
+- macOS 安装包：[CC-Switch-v3.19.2-macOS.dmg](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-macOS.dmg)
+- Windows 安装包：[CC-Switch-v3.19.2-Windows-arm64.msi](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-Windows-arm64.msi)；[CC-Switch-v3.19.2-Windows.msi](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-Windows.msi)
+
+<a id="project-detail-3"></a>
+
+### 3. [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk)
+
+[↖️ 返回表格中的 #3](#project-row-3)
 
 #### 中文分析
 
@@ -150,7 +175,7 @@
 
 #### 项目概况
 
-- 热度：Daily Trending #14，今日 +143 Stars；累计 120,622 个星标 / 18,457 次复刻
+- 热度：近期活跃热门仓库；累计 120,889 个星标 / 18,478 次复刻
 - 主要语言：Rust；许可证：AGPL-3.0
 - 主题标签：android、anydesk、dart、flatpak、flutter、flutter-apps、ios、linux、macos、p2p
 - 仓库创建：2020-09-28T15:36:08Z
@@ -163,73 +188,23 @@
 - macOS 安装包：[rustdesk-1.4.9-aarch64.dmg](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.dmg)；[rustdesk-1.4.9-x86_64.dmg](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-x86_64.dmg)
 - Windows 安装包：[rustdesk-1.4.9-aarch64.exe](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.exe)；[rustdesk-1.4.9-aarch64.msi](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-aarch64.msi)；[rustdesk-1.4.9-x86-sciter.exe](https://github.com/rustdesk/rustdesk/releases/download/1.4.9/rustdesk-1.4.9-x86-sciter.exe)
 
-<a id="project-detail-3"></a>
-
-### 3. [unslothai/unsloth](https://github.com/unslothai/unsloth)
-
-[↖️ 返回表格中的 #3](#project-row-3)
-
-#### 中文分析
-
-下载 Unsloth Desktop、载入模型并在项目目录执行 unsloth start claude，就能让 Claude Code 接入本地模型；同一入口也为 Codex 等代理提供连接方式，支持 tool calling 和 code execution。桌面环境并不限于聊天模型，它把 LLMs、diffusion、embedding 与 audio models 的运行、训练和部署放在一起，列出的模型包含 Kimi K3、Qwen3.8、DeepSeek V4 和 Gemma 4。训练路径覆盖 LoRA、QLoRA、full fine tuning、GRPO、DPO 与 FP8，完成后还能导出 GGUF、NVFP4 等格式，或通过 OpenAI Compatible API 对外提供服务。资料准备可用 Data Recipes 从 PDFs、CSVs、DOCX files 等来源构建 datasets；检索侧则提供 web search、deep research 与 RAG。硬件范围从 CPU、NVIDIA、AMD、Intel、macOS 延伸到 multi GPU setups，并可借助 Cloudflare HTTPS 安全地远程访问本机模型。
-
-#### 项目概况
-
-- 热度：Daily Trending #16，今日 +501 Stars；累计 71,502 个星标 / 6,449 次复刻
-- 主要语言：Python；许可证：Apache-2.0
-- 主题标签：agent、ai、chatgpt、deepseek、fine-tuning、gemma、image-generation、llama、llm、llms
-- 仓库创建：2023-11-29T16:50:09Z
-- 最近推送：2026-08-15T00:23:55Z
-- 项目主页：[https://unsloth.ai/docs](https://unsloth.ai/docs)
-
-#### 最新发布与安装
-
-- 最新版本：[v0.1.800-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.800-beta)；发布时间：2026-08-14T14:18:49Z
-- macOS 安装包：[Unsloth-Desktop-0_1_800_beta-MacOS.dmg](https://github.com/unslothai/unsloth/releases/download/v0.1.800-beta/Unsloth-Desktop-0_1_800_beta-MacOS.dmg)
-- Windows 安装包：[Unsloth-Desktop-0_1_800_beta-Windows.exe](https://github.com/unslothai/unsloth/releases/download/v0.1.800-beta/Unsloth-Desktop-0_1_800_beta-Windows.exe)
-
 <a id="project-detail-4"></a>
 
-### 4. [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
+### 4. [nexu-io/open-design](https://github.com/nexu-io/open-design)
 
 [↖️ 返回表格中的 #4](#project-row-4)
 
 #### 中文分析
 
-在 Claude Code、Claude Desktop、Codex、Gemini CLI、Grok Build、OpenCode、OpenClaw 与 Hermes Agent 之间分别维护模型接入信息容易变得零散，CC Switch 将自己定位为这些工具的 All-in-One Manager，重点是集中配置并切换可用服务。README 展示的直接体验之一，是让用户更容易把 Kimi 配置到不同的 agentic tools 中，而不是逐个工具重复处理；其列出的生态还覆盖多种兼容 OpenAI 或 Anthropic 协议的 API 服务以及聚合网关，体现了统一管理多工具、多模型入口的用途。项目同时明确 ccswitch.io 是 The Only Official Website，并提供 English、中文、日本語和 Deutsch 入口以及 Changelog。README 摘要的大部分篇幅用于列出赞助服务、充值优惠、协议兼容性、模型来源与价格宣传，这些内容属于第三方供应商说明，并不等同于 CC Switch 自身的功能承诺；从摘要能够确认的产品边界，主要是为上述桌面端和命令行智能体工具提供集中管理、配置与切换入口。
+Open Design 把编码智能体直接变成设计引擎：用户先让智能体理解 brief、确定方向，再持续生成、审阅并交付真实产物，而不是在传统画布中逐像素操作。它以本地原生桌面应用运行于 macOS 和 Windows，将功能拆成可组合 skills、渲染模板、插件以及 DESIGN.md 设计系统；后者可以作为团队的品牌约定，被智能体读取、修改和复用。工作范围覆盖网页、桌面与移动端原型、实时 dashboards、演示文稿、图片、视频和 HyperFrames 动效，预览放在 Sandboxed iframe 中，结果可导出为 HTML、PDF、PPTX 或 MP4。底层既能调用 Claude Code、Codex、Cursor、OpenCode 等本机 CLI，也支持通过 BYOK 连接 OpenAI compatible endpoint，因此已有命令行工具和模型账号可以继续使用。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 127,269 个星标 / 8,687 次复刻
-- 主要语言：Rust；许可证：MIT
-- 主题标签：ai-tools、claude-code、codex、desktop-app、grok、grokbuild、hermes、hermes-agent、mcp、open-source
-- 仓库创建：2025-08-04T14:16:16Z
-- 最近推送：2026-08-14T16:32:54Z
-- 项目主页：[https://ccswitch.io](https://ccswitch.io)
-
-#### 最新发布与安装
-
-- 最新版本：[v3.19.2](https://github.com/farion1231/cc-switch/releases/tag/v3.19.2)；发布时间：2026-08-06T04:39:34Z
-- macOS 安装包：[CC-Switch-v3.19.2-macOS.dmg](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-macOS.dmg)
-- Windows 安装包：[CC-Switch-v3.19.2-Windows-arm64.msi](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-Windows-arm64.msi)；[CC-Switch-v3.19.2-Windows.msi](https://github.com/farion1231/cc-switch/releases/download/v3.19.2/CC-Switch-v3.19.2-Windows.msi)
-
-<a id="project-detail-5"></a>
-
-### 5. [nexu-io/open-design](https://github.com/nexu-io/open-design)
-
-[↖️ 返回表格中的 #5](#project-row-5)
-
-#### 中文分析
-
-在 Open Design 里，设计过程不是围绕画布逐点绘制，而是让笔记本上的 coding agents 读取和改写一套文件化能力：先理解 brief、锁定方向，再持续生成 artifact、进行 critique，最后交付成品。Claude Code、Codex、Cursor、OpenCode、Qwen 等 26 种本地 CLI executable 都能充当设计引擎，也可以通过 BYOK 连接任意 OpenAI compatible endpoint；官方 Open Design Cloud 则提供 GPT、Claude、Gemini 与 DeepSeek 等模型的统一计费入口。产物范围从 web、desktop、mobile prototypes，到 live dashboards、decks、images、video 和 HyperFrames motion graphics，预览放在 Sandboxed iframe preview 中，最终可导出 HTML / PDF / PPTX / MP4。它最鲜明的组织方式是把 composable skills、rendering design templates、plugins 与 DESIGN.md 放进文件系统，其中 DESIGN.md 充当团队的 brand contract，让现有代理能够读取、组合并复用品牌级设计规则。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 86,326 个星标 / 10,070 次复刻
+- 热度：近期活跃热门仓库；累计 86,933 个星标 / 10,115 次复刻
 - 主要语言：TypeScript；许可证：Apache-2.0
 - 主题标签：agent-skills、ai-agents、ai-design、byok、claude-code-for-design、claude-design、codex-design、coding-agents、cursor-design、deepseek-harness
 - 仓库创建：2026-04-28T04:25:20Z
-- 最近推送：2026-08-14T18:27:38Z
+- 最近推送：2026-08-15T16:05:47Z
 - 项目主页：[https://open-design.ai](https://open-design.ai)
 
 #### 最新发布与安装
@@ -238,11 +213,11 @@
 - macOS 安装包：[open-design-0.19.2-mac-arm64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.19.2/open-design-0.19.2-mac-arm64.dmg)；[open-design-0.19.2-mac-x64.dmg](https://github.com/nexu-io/open-design/releases/download/open-design-v0.19.2/open-design-0.19.2-mac-x64.dmg)
 - Windows 安装包：[open-design-0.19.2-win-x64-setup.exe](https://github.com/nexu-io/open-design/releases/download/open-design-v0.19.2/open-design-0.19.2-win-x64-setup.exe)
 
-<a id="project-detail-6"></a>
+<a id="project-detail-5"></a>
 
-### 6. [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)
+### 5. [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)
 
-[↖️ 返回表格中的 #6](#project-row-6)
+[↖️ 返回表格中的 #5](#project-row-5)
 
 #### 中文分析
 
@@ -250,11 +225,11 @@ Agent Canvas 把散落在终端、容器和云端的编码代理汇集为一个�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 84,060 个星标 / 10,896 次复刻
+- 热度：近期活跃热门仓库；累计 84,144 个星标 / 10,918 次复刻
 - 主要语言：TypeScript；许可证：MIT
 - 主题标签：agent、artificial-intelligence、chatgpt、claude-ai、cli、developer-tools、gpt、llm、openai
 - 仓库创建：2024-03-13T03:33:31Z
-- 最近推送：2026-08-15T00:28:50Z
+- 最近推送：2026-08-15T18:02:33Z
 - 项目主页：[https://openhands.dev](https://openhands.dev)
 
 #### 最新发布与安装
@@ -263,11 +238,11 @@ Agent Canvas 把散落在终端、容器和云端的编码代理汇集为一个�
 - macOS 安装包：[OpenHands-Agent-Canvas-1.13.0-arm64.dmg](https://github.com/OpenHands/OpenHands/releases/download/v1.13.0/OpenHands-Agent-Canvas-1.13.0-arm64.dmg)
 - Windows 安装包：[OpenHands-Agent-Canvas-Setup-1.13.0.exe](https://github.com/OpenHands/OpenHands/releases/download/v1.13.0/OpenHands-Agent-Canvas-Setup-1.13.0.exe)
 
-<a id="project-detail-7"></a>
+<a id="project-detail-6"></a>
 
-### 7. [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
+### 6. [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
 
-[↖️ 返回表格中的 #7](#project-row-7)
+[↖️ 返回表格中的 #6](#project-row-6)
 
 #### 中文分析
 
@@ -275,11 +250,11 @@ Agent Canvas 把散落在终端、容器和云端的编码代理汇集为一个�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 71,552 个星标 / 5,145 次复刻
+- 热度：近期活跃热门仓库；累计 71,569 个星标 / 5,147 次复刻
 - 主要语言：TypeScript；许可证：NOASSERTION
 - 主题标签：app、crdt、editor、electron、knowledge-base、markdown、miro、notes、notion、notion-alternative
 - 仓库创建：2022-07-31T18:45:21Z
-- 最近推送：2026-08-14T09:50:48Z
+- 最近推送：2026-08-16T00:04:22Z
 - 项目主页：[https://affine.pro](https://affine.pro)
 
 #### 最新发布与安装
@@ -288,11 +263,85 @@ Agent Canvas 把散落在终端、容器和云端的编码代理汇集为一个�
 - macOS 安装包：[affine-0.27.3-stable-macos-arm64.dmg](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-macos-arm64.dmg)；[affine-0.27.3-stable-macos-x64.dmg](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-macos-x64.dmg)
 - Windows 安装包：[affine-0.27.3-stable-windows-arm64.exe](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-windows-arm64.exe)；[affine-0.27.3-stable-windows-arm64.nsis.exe](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-windows-arm64.nsis.exe)；[affine-0.27.3-stable-windows-x64.exe](https://github.com/toeverything/AFFiNE/releases/download/v0.27.3/affine-0.27.3-stable-windows-x64.exe)
 
+<a id="project-detail-7"></a>
+
+### 7. [tw93/Pake](https://github.com/tw93/Pake)
+
+[↖️ 返回表格中的 #7](#project-row-7)
+
+#### 中文分析
+
+把网页变成桌面应用时，Pake 提供了从免配置成品下载到深度定制的多条路径：新手可以直接获取 WeRead、ChatGPT、YouTube Music 等 Popular Packages，或通过 Online Building 在线构建；开发者安装 Pake CLI 后，运行“pake https://github.com --name GitHub”即可自动获取网站图标并完成打包，也能通过 --icon、--width、--height、--hide-title-bar 调整图标和窗口。它基于 Rust Tauri，安装包通常低于 10M，并支持 macOS、Windows 和 Linux，除快捷键、缩放、前后导航和隐藏窗口外，还提供沉浸式窗口、拖放、样式定制及广告移除。脚本或 AI agent 可配合 --json 获取机器可读结果，用 --config app.json 声明应用，或直接将 ./dist 本地构建产物封装为桌面程序。需要修改源码时，可依次执行 pnpm i、pnpm run dev 和 pnpm run build；首次打包需要准备环境，因此会慢一些，后续构建则更快。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 60,732 个星标 / 12,435 次复刻
+- 主要语言：Rust；许可证：GPL-3.0
+- 主题标签：chatgpt、claude、desktop、gemini、hight-performance、linux、macos、no-electron、package、rust
+- 仓库创建：2022-10-14T09:32:57Z
+- 最近推送：2026-08-15T14:51:04Z
+
+#### 最新发布与安装
+
+- 最新版本：[V3.15.6](https://github.com/tw93/Pake/releases/tag/V3.15.6)；发布时间：2026-08-08T12:40:13Z
+- macOS 安装包：[ChatGPT.dmg](https://github.com/tw93/Pake/releases/download/V3.15.6/ChatGPT.dmg)；[DeepSeek.dmg](https://github.com/tw93/Pake/releases/download/V3.15.6/DeepSeek.dmg)；[Excalidraw.dmg](https://github.com/tw93/Pake/releases/download/V3.15.6/Excalidraw.dmg)
+- Windows 安装包：[ChatGPT_x64.msi](https://github.com/tw93/Pake/releases/download/V3.15.6/ChatGPT_x64.msi)；[DeepSeek_x64.msi](https://github.com/tw93/Pake/releases/download/V3.15.6/DeepSeek_x64.msi)；[Excalidraw_x64.msi](https://github.com/tw93/Pake/releases/download/V3.15.6/Excalidraw_x64.msi)
+
 <a id="project-detail-8"></a>
 
-### 8. [Eugeny/tabby](https://github.com/Eugeny/tabby)
+### 8. [WerWolv/ImHex](https://github.com/WerWolv/ImHex)
 
 [↖️ 返回表格中的 #8](#project-row-8)
+
+#### 中文分析
+
+深夜分析二进制文件时，ImHex 把十六进制编辑、结构解析和可视化集中在一套默认深色、支持多工作区与可拆分窗口的界面中。它的十六进制视图允许 Byte patching、补丁管理、无限撤销与重做，并能把选中字节复制成 C、C++、Rust、Python、Java 或 JavaScript 数组；搜索范围可覆盖整个文件或选区，支持字符串、正则表达式、带通配符的字节模式以及指定大小、字节序和数值范围的整数或浮点数。最有辨识度的是 Pattern Language：用户以类似 C 的语法定义数组、指针、结构体、联合体、枚举、位域和条件逻辑，再据此解析并高亮文件内容，还可按 MIME 类型和 magic values 自动加载格式模式。数据源不限于本地文件，亦可读取 Raw Disks、Process Memory、GDB Server、UDP Packets，以及通过 SSH 和 SFTP 获取的远程文件；节点式预处理器还能在不改动底层来源的情况下先修改、解密或解码数据。分析结果可以继续交给 Data Inspector、熵与字节分布图、差异比较、YARA Rule 扫描或基于 Capstone 的集成反汇编器，并用书签、注释和 Markdown reports 整理发现。ImHex 通常要求 OpenGL 3.0，超大文件采用分页和高效加载；没有可用 GPU 时也能选择带 -NoGPU 后缀的软件渲染版本，但速度会明显较慢。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 54,474 个星标 / 2,445 次复刻
+- 主要语言：C++；许可证：GPL-2.0
+- 主题标签：analyzer、binary-analysis、c-plus-plus、cpp、cybersecurity、dark-mode、dear-imgui、disassembler、forensics、hacking
+- 仓库创建：2020-11-10T14:27:00Z
+- 最近推送：2026-08-16T00:22:11Z
+- 项目主页：[https://imhex.werwolv.net/](https://imhex.werwolv.net/)
+
+#### 最新发布与安装
+
+- 最新版本：[v1.38.1](https://github.com/WerWolv/ImHex/releases/tag/v1.38.1)；发布时间：2025-12-21T18:57:18Z
+- macOS 安装包：[imhex-1.38.1-macOS-arm64.dmg](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-arm64.dmg)；[imhex-1.38.1-macOS-NoGPU-x86_64.dmg](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-NoGPU-x86_64.dmg)；[imhex-1.38.1-macOS-x86_64.dmg](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-x86_64.dmg)
+- Windows 安装包：[imhex-1.38.1-Windows-arm64.msi](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-arm64.msi)；[imhex-1.38.1-Windows-x86_64.msi](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-x86_64.msi)
+
+<a id="project-detail-9"></a>
+
+### 9. [agalwood/Motrix](https://github.com/agalwood/Motrix)
+
+[↖️ 返回表格中的 #9](#project-row-9)
+
+#### 中文分析
+
+Motrix 将 HTTP、FTP、BitTorrent 和 magnet links 下载集中在简洁的桌面界面中，同时把下载内核与 UI 分离。浏览器扩展和命令行工具通过基于 JSON RPC 2.0 的 MDXP 与应用通信，插件则在 QuickJS 隔离沙箱中运行并接受细粒度权限控制。用户既可在 macOS、Windows、Linux 上启动 Desktop app，也能在 Node.js 或 Docker 中运行 Headless server，再通过 web UI 管理 NAS 或家庭服务器上的任务。下载体验包含 BT 文件选择、tracker 自动更新与健康检查、UPnP 和 NAT PMP 映射、多档限速、完成通知，以及由 SQLite 保存并在重启后恢复的会话；Dashboard 还能展示传输统计与实时活动。Motrix Turbo v2 仍处于 beta，README 特别要求测试前备份 v1 数据，并尽量使用独立账户、设备或 Docker 数据目录并行试用。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 52,469 个星标 / 4,910 次复刻
+- 主要语言：TypeScript；许可证：NOASSERTION
+- 主题标签：aria2、bittorrent、bt、download、download-manager、electron、linux、mac、macos、magnet
+- 仓库创建：2018-12-18T11:45:05Z
+- 最近推送：2026-08-16T00:29:46Z
+- 项目主页：[https://motrix.app](https://motrix.app)
+
+#### 最新发布与安装
+
+- 最新版本：[v1.8.19](https://github.com/agalwood/Motrix/releases/tag/v1.8.19)；发布时间：2023-05-03T07:13:13Z
+- macOS 安装包：[Motrix-1.8.19-arm64.dmg](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-arm64.dmg)；[Motrix-1.8.19-universal.dmg](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-universal.dmg)；[Motrix-1.8.19.dmg](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19.dmg)
+- Windows 安装包：[Motrix-1.8.19-ia32.exe](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-ia32.exe)；[Motrix-1.8.19-x64.exe](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-x64.exe)；[Motrix-1.8.19.exe](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19.exe)
+
+<a id="project-detail-10"></a>
+
+### 10. [Eugeny/tabby](https://github.com/Eugeny/tabby)
+
+[↖️ 返回表格中的 #10](#project-row-10)
 
 #### 中文分析
 
@@ -300,7 +349,7 @@ Agent Canvas 把散落在终端、容器和云端的编码代理汇集为一个�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 73,924 个星标 / 4,203 次复刻
+- 热度：近期活跃热门仓库；累计 73,934 个星标 / 4,202 次复刻
 - 主要语言：TypeScript；许可证：MIT
 - 主题标签：serial、ssh-client、telnet-client、terminal、terminal-emulators
 - 仓库创建：2016-12-23T09:06:10Z
@@ -313,11 +362,11 @@ Agent Canvas 把散落在终端、容器和云端的编码代理汇集为一个�
 - macOS 安装包：[tabby-1.0.235-macos-arm64.dmg](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-macos-arm64.dmg)；[tabby-1.0.235-macos-x86_64.dmg](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-macos-x86_64.dmg)
 - Windows 安装包：[tabby-1.0.235-setup-arm64.exe](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-setup-arm64.exe)；[tabby-1.0.235-setup-x64.exe](https://github.com/Eugeny/tabby/releases/download/v1.0.235/tabby-1.0.235-setup-x64.exe)
 
-<a id="project-detail-9"></a>
+<a id="project-detail-11"></a>
 
-### 9. [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell)
+### 11. [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell)
 
-[↖️ 返回表格中的 #9](#project-row-9)
+[↖️ 返回表格中的 #11](#project-row-11)
 
 #### 中文分析
 
@@ -325,11 +374,11 @@ PowerShell 把交互式 command line shell、配套 scripting language 和处理
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 54,848 个星标 / 8,425 次复刻
+- 热度：近期活跃热门仓库；累计 54,873 个星标 / 8,425 次复刻
 - 主要语言：C#；许可证：MIT
 - 主题标签：command-line、hacktoberfest、linux、macos、netcore、powershell、shell、windows
 - 仓库创建：2016-01-13T23:41:35Z
-- 最近推送：2026-08-14T19:26:19Z
+- 最近推送：2026-08-15T03:12:08Z
 - 项目主页：[https://microsoft.com/PowerShell](https://microsoft.com/PowerShell)
 
 #### 最新发布与安装
@@ -338,11 +387,11 @@ PowerShell 把交互式 command line shell、配套 scripting language 和处理
 - macOS 安装包：[powershell-7.6.5-osx-arm64.pkg](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/powershell-7.6.5-osx-arm64.pkg)；[powershell-7.6.5-osx-x64.pkg](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/powershell-7.6.5-osx-x64.pkg)；[powershell-lts-7.6.5-osx-arm64.pkg](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/powershell-lts-7.6.5-osx-arm64.pkg)
 - Windows 安装包：[PowerShell-7.6.5-win-arm64.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/PowerShell-7.6.5-win-arm64.msi)；[PowerShell-7.6.5-win-x64.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/PowerShell-7.6.5-win-x64.msi)；[PowerShell-7.6.5-win-x86.msi](https://github.com/PowerShell/PowerShell/releases/download/v7.6.5/PowerShell-7.6.5-win-x86.msi)
 
-<a id="project-detail-10"></a>
+<a id="project-detail-12"></a>
 
-### 10. [laurent22/joplin](https://github.com/laurent22/joplin)
+### 12. [laurent22/joplin](https://github.com/laurent22/joplin)
 
-[↖️ 返回表格中的 #10](#project-row-10)
+[↖️ 返回表格中的 #12](#project-row-12)
 
 #### 中文分析
 
@@ -350,7 +399,7 @@ PowerShell 把交互式 command line shell、配套 scripting language 和处理
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 55,944 个星标 / 6,229 次复刻
+- 热度：近期活跃热门仓库；累计 55,955 个星标 / 6,230 次复刻
 - 主要语言：TypeScript；许可证：NOASSERTION
 - 主题标签：android、dropbox、electron、enex-files、evernote、javascript、joplin、nextcloud、nodejs、note-taking
 - 仓库创建：2017-01-16T21:49:41Z
@@ -362,56 +411,6 @@ PowerShell 把交互式 command line shell、配套 scripting language 和处理
 - 最新版本：[v3.6.15](https://github.com/laurent22/joplin/releases/tag/v3.6.15)；发布时间：2026-06-20T11:04:11Z
 - macOS 安装包：[Joplin-3.6.15-arm64.DMG](https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-3.6.15-arm64.DMG)；[Joplin-3.6.15.dmg](https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-3.6.15.dmg)
 - Windows 安装包：[Joplin-Setup-3.6.15.exe](https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-Setup-3.6.15.exe)；[JoplinPortable.exe](https://github.com/laurent22/joplin/releases/download/v3.6.15/JoplinPortable.exe)
-
-<a id="project-detail-11"></a>
-
-### 11. [WerWolv/ImHex](https://github.com/WerWolv/ImHex)
-
-[↖️ 返回表格中的 #11](#project-row-11)
-
-#### 中文分析
-
-深夜分析二进制文件时，ImHex 把十六进制编辑、结构解析和可视化集中在一套默认深色、支持多工作区与可拆分窗口的界面中。它的十六进制视图允许 Byte patching、补丁管理、无限撤销与重做，并能把选中字节复制成 C、C++、Rust、Python、Java 或 JavaScript 数组；搜索范围可覆盖整个文件或选区，支持字符串、正则表达式、带通配符的字节模式以及指定大小、字节序和数值范围的整数或浮点数。最有辨识度的是 Pattern Language：用户以类似 C 的语法定义数组、指针、结构体、联合体、枚举、位域和条件逻辑，再据此解析并高亮文件内容，还可按 MIME 类型和 magic values 自动加载格式模式。数据源不限于本地文件，亦可读取 Raw Disks、Process Memory、GDB Server、UDP Packets，以及通过 SSH 和 SFTP 获取的远程文件；节点式预处理器还能在不改动底层来源的情况下先修改、解密或解码数据。分析结果可以继续交给 Data Inspector、熵与字节分布图、差异比较、YARA Rule 扫描或基于 Capstone 的集成反汇编器，并用书签、注释和 Markdown reports 整理发现。ImHex 通常要求 OpenGL 3.0，超大文件采用分页和高效加载；没有可用 GPU 时也能选择带 -NoGPU 后缀的软件渲染版本，但速度会明显较慢。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 54,460 个星标 / 2,445 次复刻
-- 主要语言：C++；许可证：GPL-2.0
-- 主题标签：analyzer、binary-analysis、c-plus-plus、cpp、cybersecurity、dark-mode、dear-imgui、disassembler、forensics、hacking
-- 仓库创建：2020-11-10T14:27:00Z
-- 最近推送：2026-08-14T15:37:46Z
-- 项目主页：[https://imhex.werwolv.net/](https://imhex.werwolv.net/)
-
-#### 最新发布与安装
-
-- 最新版本：[v1.38.1](https://github.com/WerWolv/ImHex/releases/tag/v1.38.1)；发布时间：2025-12-21T18:57:18Z
-- macOS 安装包：[imhex-1.38.1-macOS-arm64.dmg](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-arm64.dmg)；[imhex-1.38.1-macOS-NoGPU-x86_64.dmg](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-NoGPU-x86_64.dmg)；[imhex-1.38.1-macOS-x86_64.dmg](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-macOS-x86_64.dmg)
-- Windows 安装包：[imhex-1.38.1-Windows-arm64.msi](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-arm64.msi)；[imhex-1.38.1-Windows-x86_64.msi](https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-x86_64.msi)
-
-<a id="project-detail-12"></a>
-
-### 12. [agalwood/Motrix](https://github.com/agalwood/Motrix)
-
-[↖️ 返回表格中的 #12](#project-row-12)
-
-#### 中文分析
-
-HTTP、FTP、BitTorrent、magnet links 等下载任务都能放进 Motrix 的简洁桌面界面中管理，并获得按文件选择、任务限速、自动更新 tracker、UPnP 与 NAT PMP 端口映射等能力。Motrix Turbo 以 Electron、React 和 TypeScript 重建，但把 download core 与 UI 分离：浏览器扩展和命令行工具通过基于 JSON RPC 2.0 的 MDXP (Motrix Download eXchange Protocol) 与应用通信，插件则在隔离沙箱中运行。同一核心既可驱动 macOS、Windows、Linux 桌面应用，也可作为 Node.js 或 Docker 中的 Headless server，为 NAS 和家庭服务器提供 web UI。SQLite backed sessions 会在重启后恢复任务，Dashboard 展示传输统计和实时活动；Chrome、Firefox 扩展可一键把下载交给 Motrix，@motrix/cli 则服务于日常 shell 与 AI agent。QuickJS based plugin sandboxing 配合细粒度权限和应用内市场，使 URL Resolver 等扩展不必直接侵入主程序。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 52,465 个星标 / 4,909 次复刻
-- 主要语言：TypeScript；许可证：NOASSERTION
-- 主题标签：aria2、bittorrent、bt、download、download-manager、electron、linux、mac、macos、magnet
-- 仓库创建：2018-12-18T11:45:05Z
-- 最近推送：2026-08-14T05:46:49Z
-- 项目主页：[https://motrix.app](https://motrix.app)
-
-#### 最新发布与安装
-
-- 最新版本：[v1.8.19](https://github.com/agalwood/Motrix/releases/tag/v1.8.19)；发布时间：2023-05-03T07:13:13Z
-- macOS 安装包：[Motrix-1.8.19-arm64.dmg](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-arm64.dmg)；[Motrix-1.8.19-universal.dmg](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-universal.dmg)；[Motrix-1.8.19.dmg](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19.dmg)
-- Windows 安装包：[Motrix-1.8.19-ia32.exe](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-ia32.exe)；[Motrix-1.8.19-x64.exe](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19-x64.exe)；[Motrix-1.8.19.exe](https://github.com/agalwood/Motrix/releases/download/v1.8.19/Motrix-1.8.19.exe)
 
 <a id="project-detail-13"></a>
 
@@ -425,11 +424,11 @@ Spotube 把音乐平台的元数据、播放列表和音频来源交给插件决
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 48,359 个星标 / 2,241 次复刻
+- 热度：近期活跃热门仓库；累计 48,384 个星标 / 2,246 次复刻
 - 主要语言：Dart；许可证：NOASSERTION
 - 主题标签：android、android-client、android-music-player、desktop-client、fdroid、flutter、flutter-desktop、linux、macos、music
 - 仓库创建：2021-02-14T03:17:58Z
-- 最近推送：2026-08-14T15:41:14Z
+- 最近推送：2026-08-15T16:02:00Z
 - 项目主页：[https://spotube.cc/](https://spotube.cc/)
 
 #### 最新发布与安装
@@ -446,22 +445,22 @@ Spotube 把音乐平台的元数据、播放列表和音频来源交给插件决
 
 #### 中文分析
 
-当多个编码代理同时处理同一仓库时，Orca 用 Parallel Worktrees 隔离它们的修改：一条提示可同时分发给五个代理，每个代理进入自己的 git worktree，用户比较结果后再合并胜出方案。Codex、ClaudeCode、OpenCode 与 Pi 可以并排运行，状态集中追踪；Mobile Companion 允许从手机查看进度、接收完成通知并继续发送 follow ups。工作区内置支持无限分屏和持久 scrollback 的 Ghostty class terminals，也能原生浏览 GitHub、Linear 的 PR、issue 与项目板，从任务直接创建 worktree。Design Mode 可在真实 Chromium 页面中点选 UI 元素，把对应 HTML、CSS 和裁剪截图送入代理提示；Annotate AI Diffs 则让用户逐行评论差异，再把反馈交还代理修改。远程重型任务可通过 SSH Worktrees 执行，包含自动重连、文件编辑、git、终端和端口转发；orca worktree create、snapshot、click、fill 等 CLI 命令还让代理能够反向操作 Orca 工作流。
+Orca 围绕“同时驱动多个编码智能体”组织开发现场：同一个提示可以分发给五个 agent，每个 agent 位于独立 git worktree，完成后统一比较结果并合并胜出版本。工作区可并排运行 Codex、ClaudeCode、OpenCode 或 Pi，并用支持 WebGL 渲染、无限分屏和重启后保留滚动记录的 Ghostty class terminals 承载终端操作。Design Mode 允许在真实 Chromium 页面中点选元素，把对应 HTML、CSS 和裁剪截图送进提示；审查阶段则能在 AI diff 的具体行上批注，再交还智能体修改、提交。GitHub 与 Linear 的 PR、issue 和项目板可在应用内浏览，远程任务还能借助 SSH Worktrees 获得文件编辑、端口转发和自动重连。手机端负责监控、接收完成通知及发送 follow ups，而 Orca CLI 提供 orca worktree create、snapshot、click、fill 等命令，让智能体也能脚本化操控 Orca。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 45,677 个星标 / 3,184 次复刻
+- 热度：近期活跃热门仓库；累计 46,110 个星标 / 3,225 次复刻
 - 主要语言：TypeScript；许可证：MIT
 - 主题标签：ade、agent-ide、ai-agents、claude-code、cli、codex、cursor-agent、devtools、ghostty、ide
 - 仓库创建：2026-03-17T03:28:57Z
-- 最近推送：2026-08-15T00:30:49Z
+- 最近推送：2026-08-16T00:29:27Z
 - 项目主页：[https://onOrca.dev](https://onOrca.dev)
 
 #### 最新发布与安装
 
-- 最新版本：[v1.4.182](https://github.com/stablyai/orca/releases/tag/v1.4.182)；发布时间：2026-08-13T17:09:04Z
-- macOS 安装包：[orca-macos-arm64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.182/orca-macos-arm64.dmg)；[orca-macos-x64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.182/orca-macos-x64.dmg)
-- Windows 安装包：[orca-windows-setup.exe](https://github.com/stablyai/orca/releases/download/v1.4.182/orca-windows-setup.exe)
+- 最新版本：[v1.4.183](https://github.com/stablyai/orca/releases/tag/v1.4.183)；发布时间：2026-08-15T03:53:53Z
+- macOS 安装包：[orca-macos-arm64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.183/orca-macos-arm64.dmg)；[orca-macos-x64.dmg](https://github.com/stablyai/orca/releases/download/v1.4.183/orca-macos-x64.dmg)
+- Windows 安装包：[orca-windows-setup.exe](https://github.com/stablyai/orca/releases/download/v1.4.183/orca-windows-setup.exe)
 
 <a id="project-detail-15"></a>
 
@@ -475,11 +474,11 @@ Spotube 把音乐平台的元数据、播放列表和音频来源交给插件决
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 45,802 个星标 / 2,950 次复刻
+- 热度：近期活跃热门仓库；累计 45,824 个星标 / 2,947 次复刻
 - 主要语言：TypeScript；许可证：AGPL-3.0
 - 主题标签：agentic-ai、ai-agent、digital-garden、electron、knowledge-base、knowledge-graph、local-first、markdown、mcp、note-taking
 - 仓库创建：2020-08-30T09:21:35Z
-- 最近推送：2026-08-14T23:12:33Z
+- 最近推送：2026-08-15T12:32:28Z
 - 项目主页：[https://b3log.org/siyuan](https://b3log.org/siyuan)
 
 #### 最新发布与安装
@@ -500,7 +499,7 @@ Bruno 将 API 请求集合直接保存在本地文件夹，并用纯文本 Bru �
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 46,350 个星标 / 2,783 次复刻
+- 热度：近期活跃热门仓库；累计 46,360 个星标 / 2,784 次复刻
 - 主要语言：JavaScript；许可证：MIT
 - 主题标签：api-client、api-testing、automation、developer-tools、git、graphql-client、http-client、javascript、openapi、openapi3
 - 仓库创建：2022-09-27T20:51:45Z
@@ -525,7 +524,7 @@ Bruno 将 API 请求集合直接保存在本地文件夹，并用纯文本 Bru �
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 45,820 个星标 / 8,862 次复刻
+- 热度：近期活跃热门仓库；累计 45,834 个星标 / 8,866 次复刻
 - 主要语言：Go；许可证：MIT
 - 主题标签：cli、git、github-api-v4、golang
 - 仓库创建：2019-10-03T15:24:53Z
@@ -540,9 +539,34 @@ Bruno 将 API 请求集合直接保存在本地文件夹，并用纯文本 Bru �
 
 <a id="project-detail-18"></a>
 
-### 18. [janhq/jan](https://github.com/janhq/jan)
+### 18. [LizardByte/Sunshine](https://github.com/LizardByte/Sunshine)
 
 [↖️ 返回表格中的 #18](#project-row-18)
+
+#### 中文分析
+
+把装有游戏的电脑变成可由 Moonlight 连接的串流主机，是 Sunshine 最直接的工作方式：主机负责捕获屏幕、编码画面并通过低延迟串流送往手机、平板或其他设备上的 Moonlight client。配置和客户端配对都可在 web UI 中完成，既能从本机浏览器操作，也能用移动设备发起配对。编码部分兼顾硬件与软件路径，AMD、Intel、Nvidia GPU 可分别利用 AMF、QuickSync、VAAPI、NVENC、Video Toolbox 或 Vulkan Video 等接口，无法使用硬件编码时仍有 Software encoding；实际可用组合取决于操作系统和显卡。捕获方案同样按平台区分，例如 Windows 可走 DXGI Desktop Duplication，macOS 使用 ScreenCaptureKit，Linux 与 FreeBSD 则覆盖 KMS/DRM、X11、Wayland、XDG Desktop Portal 和 KWin Screencast。README 还特别列出捕获方式与 VAAPI、Vulkan Video、NVENC 之间的兼容关系，便于判断一套 Linux/FreeBSD 环境能否形成完整链路。游戏手柄模拟也存在平台差异，支持类型涉及 DualSense、Nintendo Switch Pro、Xbox 360 与 Xbox One/Series。硬件表给出了最低、4K 和 HDR 三档参考，但其仍在完善中，不应仅凭该表购买设备；网络方面最低参考为主机和客户端都使用 5GHz 802.11ac，而 4K 与 HDR 更倾向 CAT5e ethernet 或更好的有线连接。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 40,202 个星标 / 2,023 次复刻
+- 主要语言：C++；许可证：GPL-3.0
+- 主题标签：cpm、cpp、docker、flathub-pkg、game-stream、game-streaming、game-streaming-server、geforce-experience、homebrew-pkg、maintainer-wanted
+- 仓库创建：2021-12-15T23:38:57Z
+- 最近推送：2026-08-16T00:28:49Z
+- 项目主页：[http://app.lizardbyte.dev/Sunshine/](http://app.lizardbyte.dev/Sunshine/)
+
+#### 最新发布与安装
+
+- 最新版本：[v2026.516.143833](https://github.com/LizardByte/Sunshine/releases/tag/v2026.516.143833)；发布时间：2026-05-16T18:37:51Z
+- macOS 安装包：[Sunshine-macOS-arm64.dmg](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-macOS-arm64.dmg)；[Sunshine-macOS-x86_64.dmg](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-macOS-x86_64.dmg)
+- Windows 安装包：[Sunshine-Windows-AMD64-installer.exe](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-Windows-AMD64-installer.exe)；[Sunshine-Windows-AMD64-installer.msi](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-Windows-AMD64-installer.msi)；[Sunshine-Windows-ARM64-installer.exe](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-Windows-ARM64-installer.exe)
+
+<a id="project-detail-19"></a>
+
+### 19. [janhq/jan](https://github.com/janhq/jan)
+
+[↖️ 返回表格中的 #19](#project-row-19)
 
 #### 中文分析
 
@@ -550,7 +574,7 @@ Jan 将下载、运行和调用大语言模型整合进桌面应用，让本地�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 43,998 个星标 / 2,969 次复刻
+- 热度：近期活跃热门仓库；累计 44,011 个星标 / 2,969 次复刻
 - 主要语言：TypeScript；许可证：NOASSERTION
 - 主题标签：chatgpt、gpt、llamacpp、llm、localai、open-source、self-hosted、tauri
 - 仓库创建：2023-08-17T02:17:10Z
@@ -562,31 +586,6 @@ Jan 将下载、运行和调用大语言模型整合进桌面应用，让本地�
 - 最新版本：[v0.8.4](https://github.com/janhq/jan/releases/tag/v0.8.4)；发布时间：2026-07-23T06:29:15Z
 - macOS 安装包：[Jan_0.8.4_universal.dmg](https://github.com/janhq/jan/releases/download/v0.8.4/Jan_0.8.4_universal.dmg)
 - Windows 安装包：[Jan_0.8.4_x64-setup.exe](https://github.com/janhq/jan/releases/download/v0.8.4/Jan_0.8.4_x64-setup.exe)
-
-<a id="project-detail-19"></a>
-
-### 19. [LizardByte/Sunshine](https://github.com/LizardByte/Sunshine)
-
-[↖️ 返回表格中的 #19](#project-row-19)
-
-#### 中文分析
-
-把装有游戏的电脑变成可由 Moonlight 连接的串流主机，是 Sunshine 最直接的工作方式：主机负责捕获屏幕、编码画面并通过低延迟串流送往手机、平板或其他设备上的 Moonlight client。配置和客户端配对都可在 web UI 中完成，既能从本机浏览器操作，也能用移动设备发起配对。编码部分兼顾硬件与软件路径，AMD、Intel、Nvidia GPU 可分别利用 AMF、QuickSync、VAAPI、NVENC、Video Toolbox 或 Vulkan Video 等接口，无法使用硬件编码时仍有 Software encoding；实际可用组合取决于操作系统和显卡。捕获方案同样按平台区分，例如 Windows 可走 DXGI Desktop Duplication，macOS 使用 ScreenCaptureKit，Linux 与 FreeBSD 则覆盖 KMS/DRM、X11、Wayland、XDG Desktop Portal 和 KWin Screencast。README 还特别列出捕获方式与 VAAPI、Vulkan Video、NVENC 之间的兼容关系，便于判断一套 Linux/FreeBSD 环境能否形成完整链路。游戏手柄模拟也存在平台差异，支持类型涉及 DualSense、Nintendo Switch Pro、Xbox 360 与 Xbox One/Series。硬件表给出了最低、4K 和 HDR 三档参考，但其仍在完善中，不应仅凭该表购买设备；网络方面最低参考为主机和客户端都使用 5GHz 802.11ac，而 4K 与 HDR 更倾向 CAT5e ethernet 或更好的有线连接。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 40,168 个星标 / 2,022 次复刻
-- 主要语言：C++；许可证：GPL-3.0
-- 主题标签：cpm、cpp、docker、flathub-pkg、game-stream、game-streaming、game-streaming-server、geforce-experience、homebrew-pkg、maintainer-wanted
-- 仓库创建：2021-12-15T23:38:57Z
-- 最近推送：2026-08-14T21:43:53Z
-- 项目主页：[http://app.lizardbyte.dev/Sunshine/](http://app.lizardbyte.dev/Sunshine/)
-
-#### 最新发布与安装
-
-- 最新版本：[v2026.516.143833](https://github.com/LizardByte/Sunshine/releases/tag/v2026.516.143833)；发布时间：2026-05-16T18:37:51Z
-- macOS 安装包：[Sunshine-macOS-arm64.dmg](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-macOS-arm64.dmg)；[Sunshine-macOS-x86_64.dmg](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-macOS-x86_64.dmg)
-- Windows 安装包：[Sunshine-Windows-AMD64-installer.exe](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-Windows-AMD64-installer.exe)；[Sunshine-Windows-AMD64-installer.msi](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-Windows-AMD64-installer.msi)；[Sunshine-Windows-ARM64-installer.exe](https://github.com/LizardByte/Sunshine/releases/download/v2026.516.143833/Sunshine-Windows-ARM64-installer.exe)
 
 <a id="project-detail-20"></a>
 
@@ -600,11 +599,11 @@ Jan 将下载、运行和调用大语言模型整合进桌面应用，让本地�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 37,416 个星标 / 2,507 次复刻
+- 热度：近期活跃热门仓库；累计 37,438 个星标 / 2,508 次复刻
 - 主要语言：TypeScript；许可证：AGPL-3.0
 - 主题标签：electron、electron-app、knowledge-base、knowledge-graph、knowledge-management、knowledge-management-graph、local-first、note-managment、note-taker、note-taking
 - 仓库创建：2017-05-23T00:30:20Z
-- 最近推送：2026-08-14T21:23:42Z
+- 最近推送：2026-08-16T00:27:37Z
 - 项目主页：[https://triliumnotes.org](https://triliumnotes.org)
 
 #### 最新发布与安装
@@ -615,9 +614,34 @@ Jan 将下载、运行和调用大语言模型整合进桌面应用，让本地�
 
 <a id="project-detail-21"></a>
 
-### 21. [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
+### 21. [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet)
 
 [↖️ 返回表格中的 #21](#project-row-21)
+
+#### 中文分析
+
+Sniffnet 用图形界面把实时抓包转化为容易检查的网络活动视图。开始监控时先选择电脑上的网络适配器，再为观察流量设置过滤条件；运行期间可以查看总体统计和流量强度曲线，搜索每条连接，并识别本地网络连接与远程主机。它会补充远端地址的 geographical location、domain name 和 ASN，还能辨认 6000+ upper layer services、协议、木马与蠕虫，并指出哪些程序正在消耗带宽。捕获结果可作为 PCAP files 导入或导出，便于继续分析或留档；常看的主机、服务和程序可以收藏，自定义通知会在指定网络事件发生时提醒，导入 IP 黑名单后还能突出潜在异常地址。应用支持多种桌面平台与处理器架构，并可在最小化后继续监控。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 40,555 个星标 / 1,921 次复刻
+- 主要语言：Rust；许可证：Apache-2.0
+- 主题标签：application、gui、iced、linux、macos、network、network-analysis、network-monitoring、networking、packet-analyser
+- 仓库创建：2022-07-31T21:55:56Z
+- 最近推送：2026-08-15T03:14:27Z
+- 项目主页：[https://sniffnet.app](https://sniffnet.app)
+
+#### 最新发布与安装
+
+- 最新版本：[v1.5.1](https://github.com/GyulyVGC/sniffnet/releases/tag/v1.5.1)；发布时间：2026-07-22T07:54:30Z
+- macOS 安装包：[Sniffnet_macOS_AppleSilicon.dmg](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_macOS_AppleSilicon.dmg)；[Sniffnet_macOS_Intel.dmg](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_macOS_Intel.dmg)
+- Windows 安装包：[Sniffnet_Windows_arm64.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_Windows_arm64.msi)；[Sniffnet_Windows_x64.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_Windows_x64.msi)；[Sniffnet_Windows_x86.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_Windows_x86.msi)
+
+<a id="project-detail-22"></a>
+
+### 22. [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)
+
+[↖️ 返回表格中的 #22](#project-row-22)
 
 #### 中文分析
 
@@ -625,7 +649,7 @@ Jan 将下载、运行和调用大语言模型整合进桌面应用，让本地�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 34,866 个星标 / 3,760 次复刻
+- 热度：近期活跃热门仓库；累计 34,903 个星标 / 3,761 次复刻
 - 主要语言：TypeScript；许可证：Apache-2.0
 - 主题标签：ai、diagrams、productivity
 - 仓库创建：2025-03-23T15:03:48Z
@@ -638,60 +662,11 @@ Jan 将下载、运行和调用大语言模型整合进桌面应用，让本地�
 - macOS 安装包：[Next-AI-Draw.io-0.4.16-arm64.dmg](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next-AI-Draw.io-0.4.16-arm64.dmg)；[Next-AI-Draw.io-0.4.16.dmg](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next-AI-Draw.io-0.4.16.dmg)
 - Windows 安装包：[Next.AI.Draw.io.0.4.16.exe](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next.AI.Draw.io.0.4.16.exe)；[Next.AI.Draw.io.Setup.0.4.16.exe](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/Next.AI.Draw.io.Setup.0.4.16.exe)
 
-<a id="project-detail-22"></a>
-
-### 22. [tw93/Pake](https://github.com/tw93/Pake)
-
-[↖️ 返回表格中的 #22](#project-row-22)
-
-#### 中文分析
-
-把网页变成桌面应用时，Pake 提供了从免配置成品下载到深度定制的多条路径：新手可以直接获取 WeRead、ChatGPT、YouTube Music 等 Popular Packages，或通过 Online Building 在线构建；开发者安装 Pake CLI 后，运行“pake https://github.com --name GitHub”即可自动获取网站图标并完成打包，也能通过 --icon、--width、--height、--hide-title-bar 调整图标和窗口。它基于 Rust Tauri，安装包通常低于 10M，并支持 macOS、Windows 和 Linux，除快捷键、缩放、前后导航和隐藏窗口外，还提供沉浸式窗口、拖放、样式定制及广告移除。脚本或 AI agent 可配合 --json 获取机器可读结果，用 --config app.json 声明应用，或直接将 ./dist 本地构建产物封装为桌面程序。需要修改源码时，可依次执行 pnpm i、pnpm run dev 和 pnpm run build；首次打包需要准备环境，因此会慢一些，后续构建则更快。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 60,716 个星标 / 12,431 次复刻
-- 主要语言：Rust；许可证：GPL-3.0
-- 主题标签：chatgpt、claude、desktop、gemini、hight-performance、linux、macos、no-electron、package、rust
-- 仓库创建：2022-10-14T09:32:57Z
-- 最近推送：2026-08-08T13:24:03Z
-
-#### 最新发布与安装
-
-- 最新版本：[V3.15.6](https://github.com/tw93/Pake/releases/tag/V3.15.6)；发布时间：2026-08-08T12:40:13Z
-- macOS 安装包：[ChatGPT.dmg](https://github.com/tw93/Pake/releases/download/V3.15.6/ChatGPT.dmg)；[DeepSeek.dmg](https://github.com/tw93/Pake/releases/download/V3.15.6/DeepSeek.dmg)；[Excalidraw.dmg](https://github.com/tw93/Pake/releases/download/V3.15.6/Excalidraw.dmg)
-- Windows 安装包：[ChatGPT_x64.msi](https://github.com/tw93/Pake/releases/download/V3.15.6/ChatGPT_x64.msi)；[DeepSeek_x64.msi](https://github.com/tw93/Pake/releases/download/V3.15.6/DeepSeek_x64.msi)；[Excalidraw_x64.msi](https://github.com/tw93/Pake/releases/download/V3.15.6/Excalidraw_x64.msi)
-
 <a id="project-detail-23"></a>
 
-### 23. [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet)
+### 23. [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop)
 
 [↖️ 返回表格中的 #23](#project-row-23)
-
-#### 中文分析
-
-Sniffnet 用图形界面把实时抓包转化为容易检查的网络活动视图。开始监控时先选择电脑上的网络适配器，再为观察流量设置过滤条件；运行期间可以查看总体统计和流量强度曲线，搜索每条连接，并识别本地网络连接与远程主机。它会补充远端地址的 geographical location、domain name 和 ASN，还能辨认 6000+ upper layer services、协议、木马与蠕虫，并指出哪些程序正在消耗带宽。捕获结果可作为 PCAP files 导入或导出，便于继续分析或留档；常看的主机、服务和程序可以收藏，自定义通知会在指定网络事件发生时提醒，导入 IP 黑名单后还能突出潜在异常地址。应用支持多种桌面平台与处理器架构，并可在最小化后继续监控。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 40,537 个星标 / 1,919 次复刻
-- 主要语言：Rust；许可证：Apache-2.0
-- 主题标签：application、gui、iced、linux、macos、network、network-analysis、network-monitoring、networking、packet-analyser
-- 仓库创建：2022-07-31T21:55:56Z
-- 最近推送：2026-08-12T18:16:53Z
-- 项目主页：[https://sniffnet.app](https://sniffnet.app)
-
-#### 最新发布与安装
-
-- 最新版本：[v1.5.1](https://github.com/GyulyVGC/sniffnet/releases/tag/v1.5.1)；发布时间：2026-07-22T07:54:30Z
-- macOS 安装包：[Sniffnet_macOS_AppleSilicon.dmg](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_macOS_AppleSilicon.dmg)；[Sniffnet_macOS_Intel.dmg](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_macOS_Intel.dmg)
-- Windows 安装包：[Sniffnet_Windows_arm64.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_Windows_arm64.msi)；[Sniffnet_Windows_x64.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_Windows_x64.msi)；[Sniffnet_Windows_x86.msi](https://github.com/GyulyVGC/sniffnet/releases/download/v1.5.1/Sniffnet_Windows_x86.msi)
-
-<a id="project-detail-24"></a>
-
-### 24. [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop)
-
-[↖️ 返回表格中的 #24](#project-row-24)
 
 #### 中文分析
 
@@ -699,7 +674,7 @@ Pear Desktop 把 YouTube Music 包装成具有原生观感的桌面体验，可�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 33,061 个星标 / 1,949 次复刻
+- 热度：近期活跃热门仓库；累计 33,072 个星标 / 1,950 次复刻
 - 主要语言：TypeScript；许可证：MIT
 - 主题标签：desktop-app、electron、linux、mac、macosx、music、music-player、music-player-application、music-player-extension、node
 - 仓库创建：2019-04-19T18:14:40Z
@@ -711,11 +686,11 @@ Pear Desktop 把 YouTube Music 包装成具有原生观感的桌面体验，可�
 - macOS 安装包：[YouTube-Music-3.12.0-arm64.dmg](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-3.12.0-arm64.dmg)；[YouTube-Music-3.12.0.dmg](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-3.12.0.dmg)
 - Windows 安装包：[YouTube-Music-3.12.0.exe](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-3.12.0.exe)；[YouTube-Music-Web-Setup-3.12.0.exe](https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/YouTube-Music-Web-Setup-3.12.0.exe)
 
-<a id="project-detail-25"></a>
+<a id="project-detail-24"></a>
 
-### 25. [cjpais/Handy](https://github.com/cjpais/Handy)
+### 24. [cjpais/Handy](https://github.com/cjpais/Handy)
 
-[↖️ 返回表格中的 #25](#project-row-25)
+[↖️ 返回表格中的 #24](#project-row-24)
 
 #### 中文分析
 
@@ -723,11 +698,11 @@ Pear Desktop 把 YouTube Music 包装成具有原生观感的桌面体验，可�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 29,515 个星标 / 2,614 次复刻
+- 热度：近期活跃热门仓库；累计 29,627 个星标 / 2,626 次复刻
 - 主要语言：Rust；许可证：MIT
 - 主题标签：accessibility、cross-platform、speech-to-text、tauri-v2
 - 仓库创建：2025-02-13T02:42:29Z
-- 最近推送：2026-08-14T05:28:06Z
+- 最近推送：2026-08-15T10:20:27Z
 - 项目主页：[https://handy.computer](https://handy.computer)
 
 #### 最新发布与安装
@@ -736,11 +711,11 @@ Pear Desktop 把 YouTube Music 包装成具有原生观感的桌面体验，可�
 - macOS 安装包：[Handy_0.9.5_aarch64.dmg](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_aarch64.dmg)；[Handy_0.9.5_x64.dmg](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_x64.dmg)
 - Windows 安装包：[Handy_0.9.5_arm64-setup.exe](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_arm64-setup.exe)；[Handy_0.9.5_arm64_en-US.msi](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_arm64_en-US.msi)；[Handy_0.9.5_x64-setup.exe](https://github.com/cjpais/Handy/releases/download/v0.9.5/Handy_0.9.5_x64-setup.exe)
 
-<a id="project-detail-26"></a>
+<a id="project-detail-25"></a>
 
-### 26. [Wox-launcher/Wox](https://github.com/Wox-launcher/Wox)
+### 25. [Wox-launcher/Wox](https://github.com/Wox-launcher/Wox)
 
-[↖️ 返回表格中的 #26](#project-row-26)
+[↖️ 返回表格中的 #25](#project-row-25)
 
 #### 中文分析
 
@@ -752,7 +727,7 @@ Pear Desktop 把 YouTube Music 包装成具有原生观感的桌面体验，可�
 - 主要语言：Go；许可证：GPL-3.0
 - 主题标签：alfred、launcher、launchy、productivity、productivity-tools、raycast、spotlight、wox、wox-launcher
 - 仓库创建：2013-12-19T15:49:32Z
-- 最近推送：2026-08-14T18:16:51Z
+- 最近推送：2026-08-15T18:03:19Z
 - 项目主页：[http://wox-launcher.github.io/Wox/](http://wox-launcher.github.io/Wox/)
 
 #### 最新发布与安装
@@ -761,11 +736,11 @@ Pear Desktop 把 YouTube Music 包装成具有原生观感的桌面体验，可�
 - macOS 安装包：[wox-mac-amd64.dmg](https://github.com/Wox-launcher/Wox/releases/download/v2.3.0/wox-mac-amd64.dmg)；[wox-mac-arm64.dmg](https://github.com/Wox-launcher/Wox/releases/download/v2.3.0/wox-mac-arm64.dmg)
 - Windows 安装包：[wox-windows-amd64.exe](https://github.com/Wox-launcher/Wox/releases/download/v2.3.0/wox-windows-amd64.exe)
 
-<a id="project-detail-27"></a>
+<a id="project-detail-26"></a>
 
-### 27. [VSCodium/vscodium](https://github.com/VSCodium/vscodium)
+### 26. [VSCodium/vscodium](https://github.com/VSCodium/vscodium)
 
-[↖️ 返回表格中的 #27](#project-row-27)
+[↖️ 返回表格中的 #26](#project-row-26)
 
 #### 中文分析
 
@@ -773,7 +748,7 @@ VSCodium 并未另起一套编辑器代码，也不是传统意义上的 fork；
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 32,819 个星标 / 1,846 次复刻
+- 热度：近期活跃热门仓库；累计 32,831 个星标 / 1,846 次复刻
 - 主要语言：Shell；许可证：MIT
 - 主题标签：editor、floss、ide、open-source-licensing、vscode
 - 仓库创建：2018-08-13T14:26:58Z
@@ -785,6 +760,31 @@ VSCodium 并未另起一套编辑器代码，也不是传统意义上的 fork；
 - 最新版本：[1.126.04524](https://github.com/VSCodium/vscodium/releases/tag/1.126.04524)；发布时间：2026-07-07T13:01:09Z
 - macOS 安装包：[VSCodium.arm64.1.126.04524.dmg](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium.arm64.1.126.04524.dmg)；[VSCodium.x64.1.126.04524.dmg](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium.x64.1.126.04524.dmg)
 - Windows 安装包：[VSCodium-x64-1.126.04524.msi](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium-x64-1.126.04524.msi)；[VSCodium-x64-updates-disabled-1.126.04524.msi](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodium-x64-updates-disabled-1.126.04524.msi)；[VSCodiumSetup-arm64-1.126.04524.exe](https://github.com/VSCodium/vscodium/releases/download/1.126.04524/VSCodiumSetup-arm64-1.126.04524.exe)
+
+<a id="project-detail-27"></a>
+
+### 27. [beekeeper-studio/beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio)
+
+[↖️ 返回表格中的 #27](#project-row-27)
+
+#### 中文分析
+
+打开 Beekeeper Studio 后，用户可以在 Linux、Mac 和 Windows 上通过统一的 SQL editor 与 database manager 连接多种数据系统；安装包可直接下载，免费功能无需 sign up、registration 或 credit card，另有按许可证收费的 premium features。README 用支持矩阵清楚区分数据库与版本覆盖：PostgreSQL、MySQL、SQLite、SQL Server、Amazon Redshift、CockroachDB、MariaDB、TiDB、Google BigQuery、Redis 和 GreengageDB 都标为 Full Support，且同时出现在 Community 与 Paid Editions；Oracle Database、Cassandra、Firebird、ClickHouse、DuckDB、MongoDB、Trino / Presto 等也获完整支持，但表中主要归入付费版本，ScyllaDB 则通过 Cassandra driver 接入。代码许可同样采用双层结构，大部分仓库内容使用 GPLv3，付费功能也保存在同一仓库中，不过采用 commercial source available license，贡献者因而能看到完整代码布局，同时需要留意不同部分的授权边界。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 23,437 个星标 / 1,609 次复刻
+- 主要语言：TypeScript；许可证：NOASSERTION
+- 主题标签：bigquery、cassandra、cockroachdb、database、electron、firebird、linux-app、mac-app、mariadb、mssql
+- 仓库创建：2019-07-23T18:12:33Z
+- 最近推送：2026-08-15T23:12:00Z
+- 项目主页：[https://www.beekeeperstudio.io](https://www.beekeeperstudio.io)
+
+#### 最新发布与安装
+
+- 最新版本：[v6.0.1](https://github.com/beekeeper-studio/beekeeper-studio/releases/tag/v6.0.1)；发布时间：2026-08-14T05:04:51Z
+- macOS 安装包：[Beekeeper-Studio-6.0.1-arm64.dmg](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1-arm64.dmg)；[Beekeeper-Studio-6.0.1.dmg](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1.dmg)
+- Windows 安装包：[Beekeeper-Studio-6.0.1-portable.exe](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1-portable.exe)；[Beekeeper-Studio-Setup-6.0.1.exe](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-Setup-6.0.1.exe)
 
 <a id="project-detail-28"></a>
 
@@ -798,7 +798,7 @@ VSCodium 并未另起一套编辑器代码，也不是传统意义上的 fork；
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 30,623 个星标 / 1,991 次复刻
+- 热度：近期活跃热门仓库；累计 30,626 个星标 / 1,992 次复刻
 - 主要语言：C++；许可证：GPL-3.0
 - 主题标签：capture、cross-platform、free-software、gnu-linux、gui、hacktoberfest、image-editing、qt、screenshot
 - 仓库创建：2017-05-10T19:44:51Z
@@ -823,7 +823,7 @@ VSCodium 并未另起一套编辑器代码，也不是传统意义上的 fork；
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 25,541 个星标 / 901 次复刻
+- 热度：近期活跃热门仓库；累计 25,558 个星标 / 901 次复刻
 - 主要语言：C#；许可证：MIT
 - 主题标签：chocolatey、cli、npm、package、package-manager、pip、scoop、unigetui、windows、windows-10
 - 仓库创建：2021-06-15T12:57:58Z
@@ -848,7 +848,7 @@ VSCodium 并未另起一套编辑器代码，也不是传统意义上的 fork；
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 28,389 个星标 / 1,876 次复刻
+- 热度：近期活跃热门仓库；累计 28,398 个星标 / 1,876 次复刻
 - 主要语言：C++；许可证：NOASSERTION
 - 主题标签：cross-platform、hacktoberfest、keepass、keepassxc、linux、macos、password、password-manager、privacy、security
 - 仓库创建：2016-02-28T15:52:40Z
@@ -863,28 +863,28 @@ VSCodium 并未另起一套编辑器代码，也不是传统意义上的 fork；
 
 <a id="project-detail-31"></a>
 
-### 31. [beekeeper-studio/beekeeper-studio](https://github.com/beekeeper-studio/beekeeper-studio)
+### 31. [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity)
 
 [↖️ 返回表格中的 #31](#project-row-31)
 
 #### 中文分析
 
-打开 Beekeeper Studio 后，用户可以在 Linux、Mac 和 Windows 上通过统一的 SQL editor 与 database manager 连接多种数据系统；安装包可直接下载，免费功能无需 sign up、registration 或 credit card，另有按许可证收费的 premium features。README 用支持矩阵清楚区分数据库与版本覆盖：PostgreSQL、MySQL、SQLite、SQL Server、Amazon Redshift、CockroachDB、MariaDB、TiDB、Google BigQuery、Redis 和 GreengageDB 都标为 Full Support，且同时出现在 Community 与 Paid Editions；Oracle Database、Cassandra、Firebird、ClickHouse、DuckDB、MongoDB、Trino / Presto 等也获完整支持，但表中主要归入付费版本，ScyllaDB 则通过 Cassandra driver 接入。代码许可同样采用双层结构，大部分仓库内容使用 GPLv3，付费功能也保存在同一仓库中，不过采用 commercial source available license，贡献者因而能看到完整代码布局，同时需要留意不同部分的授权边界。
+把任务规划、专注节奏与工时记录放在同一条工作流中，Super Productivity 允许用 sub-tasks、projects 和 tags 分类任务并设置颜色，再通过 timeboxing 安排时间、跟踪实际投入，随后生成 time sheets 与工作摘要，导出到公司的工时系统。日常专注不仅有 Pomodoro timer，还提供休息提醒、反拖延功能和个人指标，帮助观察并调整工作习惯。它能连接 Jira、Trello、GitHub、GitLab、Gitea、OpenProject、Linear、ClickUp 和 Azure DevOps，自动导入分配给自己的任务，在本地补充计划，创建工作日志并接收变更通知；基础 CalDAV 也可用于日历协作。数据可借助 SuperSync、Dropbox 或 WebDAV 跨设备备份和同步，其中 SuperSync 采用端到端加密且支持自托管。任务和项目还能附加笔记、文件、链接及命令书签。应用无需账户或注册，也不收集数据，存储位置由用户决定；可直接使用 Web App 或下载桌面版本，但网页版本存在部分功能限制。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 23,429 个星标 / 1,608 次复刻
-- 主要语言：TypeScript；许可证：NOASSERTION
-- 主题标签：bigquery、cassandra、cockroachdb、database、electron、firebird、linux-app、mac-app、mariadb、mssql
-- 仓库创建：2019-07-23T18:12:33Z
-- 最近推送：2026-08-14T20:49:38Z
-- 项目主页：[https://www.beekeeperstudio.io](https://www.beekeeperstudio.io)
+- 热度：近期活跃热门仓库；累计 21,372 个星标 / 1,951 次复刻
+- 主要语言：TypeScript；许可证：MIT
+- 主题标签：android、flowmodoro、flowtime、habit-tracker、ios、issue-tracker、linux、local-first、macos、open-source
+- 仓库创建：2017-01-06T22:30:58Z
+- 最近推送：2026-08-15T15:25:51Z
+- 项目主页：[http://super-productivity.com?ref=github](http://super-productivity.com?ref=github)
 
 #### 最新发布与安装
 
-- 最新版本：[v6.0.1](https://github.com/beekeeper-studio/beekeeper-studio/releases/tag/v6.0.1)；发布时间：2026-08-14T05:04:51Z
-- macOS 安装包：[Beekeeper-Studio-6.0.1-arm64.dmg](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1-arm64.dmg)；[Beekeeper-Studio-6.0.1.dmg](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1.dmg)
-- Windows 安装包：[Beekeeper-Studio-6.0.1-portable.exe](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-6.0.1-portable.exe)；[Beekeeper-Studio-Setup-6.0.1.exe](https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.0.1/Beekeeper-Studio-Setup-6.0.1.exe)
+- 最新版本：[v18.19.0](https://github.com/super-productivity/super-productivity/releases/tag/v18.19.0)；发布时间：2026-08-07T21:07:47Z
+- macOS 安装包：[superProductivity-arm64.dmg](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/superProductivity-arm64.dmg)；[superProductivity-universal.dmg](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/superProductivity-universal.dmg)；[superProductivity-x64.dmg](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/superProductivity-x64.dmg)
+- Windows 安装包：[Super-Productivity-Setup-arm64.exe](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/Super-Productivity-Setup-arm64.exe)；[Super-Productivity-Setup-x64.exe](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/Super-Productivity-Setup-x64.exe)；[Super-Productivity-Setup.exe](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/Super-Productivity-Setup.exe)
 
 <a id="project-detail-32"></a>
 
@@ -898,7 +898,7 @@ Gopeed 把 HTTP、BitTorrent、Magnet 和 ED2K 下载放进统一界面，桌面
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 25,803 个星标 / 1,682 次复刻
+- 热度：近期活跃热门仓库；累计 25,813 个星标 / 1,682 次复刻
 - 主要语言：Go；许可证：GPL-3.0
 - 主题标签：android、bittorrent、cross-platform、debian、downloader、flutter、golang、http、https、ios
 - 仓库创建：2019-04-21T07:23:32Z
@@ -923,7 +923,7 @@ Gopeed 把 HTTP、BitTorrent、Magnet 和 ED2K 下载放进统一界面，桌面
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 65,372 个星标 / 3,561 次复刻
+- 热度：近期活跃热门仓库；累计 65,385 个星标 / 3,562 次复刻
 - 主要语言：Rust；许可证：Apache-2.0
 - 主题标签：bsd、gpu、linux、macos、opengl、rust、terminal、terminal-emulators、vte、windows
 - 仓库创建：2016-02-18T05:02:30Z
@@ -938,28 +938,28 @@ Gopeed 把 HTTP、BitTorrent、Magnet 和 ED2K 下载放进统一界面，桌面
 
 <a id="project-detail-34"></a>
 
-### 34. [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity)
+### 34. [mountain-loop/yaak](https://github.com/mountain-loop/yaak)
 
 [↖️ 返回表格中的 #34](#project-row-34)
 
 #### 中文分析
 
-把任务规划、专注节奏与工时记录放在同一条工作流中，Super Productivity 允许用 sub-tasks、projects 和 tags 分类任务并设置颜色，再通过 timeboxing 安排时间、跟踪实际投入，随后生成 time sheets 与工作摘要，导出到公司的工时系统。日常专注不仅有 Pomodoro timer，还提供休息提醒、反拖延功能和个人指标，帮助观察并调整工作习惯。它能连接 Jira、Trello、GitHub、GitLab、Gitea、OpenProject、Linear、ClickUp 和 Azure DevOps，自动导入分配给自己的任务，在本地补充计划，创建工作日志并接收变更通知；基础 CalDAV 也可用于日历协作。数据可借助 SuperSync、Dropbox 或 WebDAV 跨设备备份和同步，其中 SuperSync 采用端到端加密且支持自托管。任务和项目还能附加笔记、文件、链接及命令书签。应用无需账户或注册，也不收集数据，存储位置由用户决定；可直接使用 Web App 或下载桌面版本，但网页版本存在部分功能限制。
+Yaak 把 API 调试保留在本地桌面工作流中：可从 Postman、Insomnia、OpenAPI、Swagger 或 Curl 导入 collections，再分别发送 REST、GraphQL、gRPC、WebSocket 与 Server Sent Events 请求，返回内容可用 JSONPath 或 XPath 筛选和检查。认证可选择 OAuth 2.0、JWT、Basic Auth，或通过 plugins 增加自定义方式；敏感值既能保存为 encrypted secrets，也可进入 OS keychain。请求按 workspaces 和 nested folders 整理，environment variables 用于切换 dev、staging、prod，整个 workspace 还能 mirror 到 filesystem，以便交给 Git 版本管理或用 Dropbox 同步。template tags 可动态插入 UUIDs、timestamps 等值，插件则能继续扩展认证、标签和 UI。其 offline first 取向与 Tauri、Rust、React 技术组合共同服务于轻量、私密的桌面体验，README 明确说明没有 telemetry，也没有 cloud lock in；社区 PR 当前只接收 bug fixes，其他改动需先获得维护者明确许可。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 21,354 个星标 / 1,946 次复刻
+- 热度：近期活跃热门仓库；累计 19,010 个星标 / 802 次复刻
 - 主要语言：TypeScript；许可证：MIT
-- 主题标签：android、flowmodoro、flowtime、habit-tracker、ios、issue-tracker、linux、local-first、macos、open-source
-- 仓库创建：2017-01-06T22:30:58Z
-- 最近推送：2026-08-14T19:04:39Z
-- 项目主页：[http://super-productivity.com?ref=github](http://super-productivity.com?ref=github)
+- 主题标签：bruno-alternative、graphql、grpc、http、http-client、insomnia-alternative、postman-alternative、sse、tauri、websocket
+- 仓库创建：2023-02-16T04:37:02Z
+- 最近推送：2026-08-15T23:58:44Z
+- 项目主页：[https://yaak.app](https://yaak.app)
 
 #### 最新发布与安装
 
-- 最新版本：[v18.19.0](https://github.com/super-productivity/super-productivity/releases/tag/v18.19.0)；发布时间：2026-08-07T21:07:47Z
-- macOS 安装包：[superProductivity-arm64.dmg](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/superProductivity-arm64.dmg)；[superProductivity-universal.dmg](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/superProductivity-universal.dmg)；[superProductivity-x64.dmg](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/superProductivity-x64.dmg)
-- Windows 安装包：[Super-Productivity-Setup-arm64.exe](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/Super-Productivity-Setup-arm64.exe)；[Super-Productivity-Setup-x64.exe](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/Super-Productivity-Setup-x64.exe)；[Super-Productivity-Setup.exe](https://github.com/super-productivity/super-productivity/releases/download/v18.19.0/Super-Productivity-Setup.exe)
+- 最新版本：[v2026.6.0](https://github.com/mountain-loop/yaak/releases/tag/v2026.6.0)；发布时间：2026-08-14T17:56:44Z
+- macOS 安装包：[Yaak_2026.6.0_aarch64.dmg](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_aarch64.dmg)；[Yaak_2026.6.0_x64.dmg](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_x64.dmg)
+- Windows 安装包：[Yaak_2026.6.0_arm64-setup-machine.exe](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_arm64-setup-machine.exe)；[Yaak_2026.6.0_arm64-setup.exe](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_arm64-setup.exe)；[Yaak_2026.6.0_x64-setup-machine.exe](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_x64-setup-machine.exe)
 
 <a id="project-detail-35"></a>
 
@@ -973,7 +973,7 @@ Gopeed 把 HTTP、BitTorrent、Magnet 和 ED2K 下载放进统一界面，桌面
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 52,741 个星标 / 6,955 次复刻
+- 热度：近期活跃热门仓库；累计 52,759 个星标 / 6,954 次复刻
 - 主要语言：TypeScript；许可证：Apache-2.0
 - 主题标签：electron、javascript、music-player、vue
 - 仓库创建：2019-08-14T14:31:08Z
@@ -988,34 +988,9 @@ Gopeed 把 HTTP、BitTorrent、Magnet 和 ED2K 下载放进统一界面，桌面
 
 <a id="project-detail-36"></a>
 
-### 36. [mountain-loop/yaak](https://github.com/mountain-loop/yaak)
+### 36. [nukeop/nuclear](https://github.com/nukeop/nuclear)
 
 [↖️ 返回表格中的 #36](#project-row-36)
-
-#### 中文分析
-
-Yaak 把 API 调试保留在本地桌面工作流中：可从 Postman、Insomnia、OpenAPI、Swagger 或 Curl 导入 collections，再分别发送 REST、GraphQL、gRPC、WebSocket 与 Server Sent Events 请求，返回内容可用 JSONPath 或 XPath 筛选和检查。认证可选择 OAuth 2.0、JWT、Basic Auth，或通过 plugins 增加自定义方式；敏感值既能保存为 encrypted secrets，也可进入 OS keychain。请求按 workspaces 和 nested folders 整理，environment variables 用于切换 dev、staging、prod，整个 workspace 还能 mirror 到 filesystem，以便交给 Git 版本管理或用 Dropbox 同步。template tags 可动态插入 UUIDs、timestamps 等值，插件则能继续扩展认证、标签和 UI。其 offline first 取向与 Tauri、Rust、React 技术组合共同服务于轻量、私密的桌面体验，README 明确说明没有 telemetry，也没有 cloud lock in；社区 PR 当前只接收 bug fixes，其他改动需先获得维护者明确许可。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 18,992 个星标 / 801 次复刻
-- 主要语言：TypeScript；许可证：MIT
-- 主题标签：bruno-alternative、graphql、grpc、http、http-client、insomnia-alternative、postman-alternative、sse、tauri、websocket
-- 仓库创建：2023-02-16T04:37:02Z
-- 最近推送：2026-08-15T00:12:24Z
-- 项目主页：[https://yaak.app](https://yaak.app)
-
-#### 最新发布与安装
-
-- 最新版本：[v2026.6.0](https://github.com/mountain-loop/yaak/releases/tag/v2026.6.0)；发布时间：2026-08-14T17:56:44Z
-- macOS 安装包：[Yaak_2026.6.0_aarch64.dmg](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_aarch64.dmg)；[Yaak_2026.6.0_x64.dmg](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_x64.dmg)
-- Windows 安装包：[Yaak_2026.6.0_arm64-setup-machine.exe](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_arm64-setup-machine.exe)；[Yaak_2026.6.0_arm64-setup.exe](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_arm64-setup.exe)；[Yaak_2026.6.0_x64-setup-machine.exe](https://github.com/mountain-loop/yaak/releases/download/v2026.6.0/Yaak_2026.6.0_x64-setup-machine.exe)
-
-<a id="project-detail-37"></a>
-
-### 37. [nukeop/nuclear](https://github.com/nukeop/nuclear)
-
-[↖️ 返回表格中的 #37](#project-row-37)
 
 #### 中文分析
 
@@ -1023,7 +998,7 @@ Yaak 把 API 调试保留在本地桌面工作流中：可从 Postman、Insomnia
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 18,274 个星标 / 1,318 次复刻
+- 热度：近期活跃热门仓库；累计 18,286 个星标 / 1,320 次复刻
 - 主要语言：TypeScript；许可证：AGPL-3.0
 - 主题标签：agent、ai、desktop-app、linux、mac、mcp、mcp-server、music、music-player、react
 - 仓库创建：2016-09-22T22:58:21Z
@@ -1036,11 +1011,11 @@ Yaak 把 API 调试保留在本地桌面工作流中：可从 Postman、Insomnia
 - macOS 安装包：[Nuclear_1.47.0_aarch64.dmg](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_aarch64.dmg)；[Nuclear_1.47.0_x64.dmg](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_x64.dmg)
 - Windows 安装包：[Nuclear_1.47.0_x64-setup.exe](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_x64-setup.exe)；[Nuclear_1.47.0_x64_en-US.msi](https://github.com/nukeop/nuclear/releases/download/player%401.47.0/Nuclear_1.47.0_x64_en-US.msi)
 
-<a id="project-detail-38"></a>
+<a id="project-detail-37"></a>
 
-### 38. [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat)
+### 37. [rowboatlabs/rowboat](https://github.com/rowboatlabs/rowboat)
 
-[↖️ 返回表格中的 #38](#project-row-38)
+[↖️ 返回表格中的 #37](#project-row-37)
 
 #### 中文分析
 
@@ -1048,11 +1023,11 @@ Rowboat 会把 email、meetings、slack 和 assistant conversations 持续索引
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 17,248 个星标 / 1,713 次复刻
+- 热度：近期活跃热门仓库；累计 17,266 个星标 / 1,715 次复刻
 - 主要语言：TypeScript；许可证：Apache-2.0
 - 主题标签：agents、agents-sdk、ai、ai-agents、ai-agents-automation、chatgpt、claude-code、claude-cowork、generative-ai、llm
 - 仓库创建：2025-01-13T09:30:40Z
-- 最近推送：2026-08-14T22:09:43Z
+- 最近推送：2026-08-15T07:06:33Z
 - 项目主页：[https://www.rowboatlabs.com](https://www.rowboatlabs.com)
 
 #### 最新发布与安装
@@ -1061,11 +1036,11 @@ Rowboat 会把 email、meetings、slack 和 assistant conversations 持续索引
 - macOS 安装包：[Rowboat-darwin-arm64-0.8.7.dmg](https://github.com/rowboatlabs/rowboat/releases/download/v0.8.7/Rowboat-darwin-arm64-0.8.7.dmg)；[Rowboat-darwin-x64-0.8.7.dmg](https://github.com/rowboatlabs/rowboat/releases/download/v0.8.7/Rowboat-darwin-x64-0.8.7.dmg)
 - Windows 安装包：[Rowboat-win32-x64-0.8.7-setup.exe](https://github.com/rowboatlabs/rowboat/releases/download/v0.8.7/Rowboat-win32-x64-0.8.7-setup.exe)
 
-<a id="project-detail-39"></a>
+<a id="project-detail-38"></a>
 
-### 39. [audacity/audacity](https://github.com/audacity/audacity)
+### 38. [audacity/audacity](https://github.com/audacity/audacity)
 
-[↖️ 返回表格中的 #39](#project-row-39)
+[↖️ 返回表格中的 #38](#project-row-38)
 
 #### 中文分析
 
@@ -1073,7 +1048,7 @@ Rowboat 会把 email、meetings、slack 和 assistant conversations 持续索引
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 17,571 个星标 / 2,610 次复刻
+- 热度：近期活跃热门仓库；累计 17,574 个星标 / 2,610 次复刻
 - 主要语言：C++；许可证：NOASSERTION
 - 主题标签：audio、cross-platform、editor、gplv2、wxwidgets-applications
 - 仓库创建：2015-03-26T10:46:17Z
@@ -1086,11 +1061,11 @@ Rowboat 会把 email、meetings、slack 和 assistant conversations 持续索引
 - macOS 安装包：[audacity-macOS-3.7.8-arm64.dmg](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-macOS-3.7.8-arm64.dmg)；[audacity-macOS-3.7.8-universal.dmg](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-macOS-3.7.8-universal.dmg)；[audacity-macOS-3.7.8-x86_64.dmg](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-macOS-3.7.8-x86_64.dmg)
 - Windows 安装包：[audacity-win-3.7.8-32bit.exe](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-win-3.7.8-32bit.exe)；[audacity-win-3.7.8-64bit.exe](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-win-3.7.8-64bit.exe)；[audacity-win-3.7.8-arm64.exe](https://github.com/audacity/audacity/releases/download/Audacity-3.7.8/audacity-win-3.7.8-arm64.exe)
 
-<a id="project-detail-40"></a>
+<a id="project-detail-39"></a>
 
-### 40. [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm)
+### 39. [wavetermdev/waveterm](https://github.com/wavetermdev/waveterm)
 
-[↖️ 返回表格中的 #40](#project-row-40)
+[↖️ 返回表格中的 #39](#project-row-39)
 
 #### 中文分析
 
@@ -1098,7 +1073,7 @@ Wave 把终端拆成可拖放组织的工作区块：命令行、编辑器、网
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 22,020 个星标 / 1,095 次复刻
+- 热度：近期活跃热门仓库；累计 22,029 个星标 / 1,094 次复刻
 - 主要语言：Go；许可证：Apache-2.0
 - 主题标签：command-line、developer-tools、linux、macos、productivity、terminal、terminal-emulators、windows
 - 仓库创建：2022-06-08T00:26:00Z
@@ -1110,6 +1085,31 @@ Wave 把终端拆成可拖放组织的工作区块：命令行、编辑器、网
 - 最新版本：[v0.14.5](https://github.com/wavetermdev/waveterm/releases/tag/v0.14.5)；发布时间：2026-04-16T16:01:54Z
 - macOS 安装包：[Wave-darwin-arm64-0.14.5.dmg](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-darwin-arm64-0.14.5.dmg)；[Wave-darwin-x64-0.14.5.dmg](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-darwin-x64-0.14.5.dmg)
 - Windows 安装包：[Wave-win32-x64-0.14.5.exe](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-win32-x64-0.14.5.exe)；[Wave-win32-x64-0.14.5.msi](https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/Wave-win32-x64-0.14.5.msi)
+
+<a id="project-detail-40"></a>
+
+### 40. [electerm/electerm](https://github.com/electerm/electerm)
+
+[↖️ 返回表格中的 #40](#project-row-40)
+
+#### 中文分析
+
+electerm 把本地 terminal、文件管理和多种远程连接收进一个跨平台客户端，协议覆盖 ssh、sftp、ftp、telnet、serialport、RDP、VNC 与 Spice。除 Windows、macOS、Linux 和 Android 外，它还照顾 HarmonyOS、Windows 7、Ubuntu 18、UOS、Kylin 以及 LoongArch 新旧世界等环境，并提供浏览器运行的 electerm web 和可直接体验的在线版本。连接后可以双击编辑较小的远程文件，使用 publicKey + password 认证，建立 ssh tunnel，或通过 Zmodem 的 rz、sz 及兼容方案 Trzsz 传输文件；默认 ctrl + 2 的 global hotkey 可快速显示或隐藏窗口。界面支持多语言和主题，安装入口则分布在 Microsoft Store、Snap Store、deb repo、rpm repo、Android 与 HarmonyOS 渠道，便于按设备形态选择。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 14,840 个星标 / 1,199 次复刻
+- 主要语言：JavaScript；许可证：MIT
+- 主题标签：ai、android、electerm、electron、ftp、harmonyos、linux-app、macos-app、mcp、open-source
+- 仓库创建：2017-10-07T09:54:11Z
+- 最近推送：2026-08-15T23:20:01Z
+- 项目主页：[https://electerm.org](https://electerm.org)
+
+#### 最新发布与安装
+
+- 最新版本：[v5.1.20](https://github.com/electerm/electerm/releases/tag/v5.1.20)；发布时间：2026-08-14T12:28:54Z
+- macOS 安装包：[electerm-5.1.20-mac-arm64.dmg](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-mac-arm64.dmg)；[electerm-5.1.20-mac-x64.dmg](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-mac-x64.dmg)；[electerm-5.1.20-mac10-x64.dmg](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-mac10-x64.dmg)
+- Windows 安装包：[electerm-5.1.20-win-arm64-installer.exe](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-win-arm64-installer.exe)；[electerm-5.1.20-win-x64-installer.exe](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-win-x64-installer.exe)
 
 <a id="project-detail-41"></a>
 
@@ -1123,7 +1123,7 @@ Wave 把终端拆成可拖放组织的工作区块：命令行、编辑器、网
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 17,228 个星标 / 892 次复刻
+- 热度：近期活跃热门仓库；累计 17,243 个星标 / 892 次复刻
 - 主要语言：Kotlin；许可证：Apache-2.0
 - 主题标签：chrome、compose、compose-desktop、compose-multiplatform、desktop、desktop-app、download、download-manager、downloader、downloadmanager
 - 仓库创建：2024-07-07T03:56:25Z
@@ -1138,84 +1138,34 @@ Wave 把终端拆成可拖放组织的工作区块：命令行、编辑器、网
 
 <a id="project-detail-42"></a>
 
-### 42. [electerm/electerm](https://github.com/electerm/electerm)
+### 42. [t8y2/dbx](https://github.com/t8y2/dbx)
 
 [↖️ 返回表格中的 #42](#project-row-42)
 
 #### 中文分析
 
-electerm 把 terminal、file manager 与多协议远程连接集中到同一客户端中，既能处理 ssh/sftp/ftp/telnet/serialport，也覆盖 RDP/VNC/Spice；桌面平台之外还支持 Android 和 HarmonyOS，并兼顾 Windows 7、Ubuntu 18.04、macOS 10.15+、UOS、Kylin 以及 LoongArch 等较老或特殊环境。日常操作里，可以用默认 ctrl + 2 的 global hotkey 显示或隐藏窗口，双击直接编辑较小的 remote files，通过 publicKey + password 认证，并使用 ssh tunnel、Zmodem 的 rz/sz 或 Trzsz 的 trz/tsz 完成连接与传输。分发形态也不局限于安装包：electerm online 提供公开在线应用，electerm web 可在浏览器及移动设备运行，README 还列出 Docker、Microsoft Store、Snap Store、deb repo 与 rpm repo 等入口。AI 部分通过 OpenAI compatible AI APIs 接入模型，并描述了统一 API key、模型切换、intelligent routing 与 automatic failover 的服务方式。
+DBX 用约 20 MB 的单一二进制容纳数据库连接、查询和管理能力，不捆绑 Chromium，也无需 Java JRE 或 Python venv。它原生覆盖 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、ClickHouse、Cloudflare D1、SQL Server 等大量数据库，并通过 agent based profiles 扩展 H2、Snowflake、Trino、DB2、BigQuery 和自定义 JDBC connections；Pulsar、Kafka、RocketMQ 等消息队列也能管理。查询编辑器采用 CodeMirror 6，提供 SQL 高亮、元数据感知补全和快捷执行。内置 AI assistant 允许选中表后用自然语言生成 SQL，可接 Claude、OpenAI 或 Ollama，并在执行前进行 safety checks。已有连接还能通过 Model Context Protocol 提供给 Claude Code、Cursor、Windsurf 等智能体。运行形态包括 macOS、Windows、Linux 原生桌面端、团队自托管 Docker 和浏览器 Web 版，三者保持相同连接与功能。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 14,811 个星标 / 1,197 次复刻
-- 主要语言：JavaScript；许可证：MIT
-- 主题标签：ai、android、electerm、electron、ftp、harmonyos、linux-app、macos-app、mcp、open-source
-- 仓库创建：2017-10-07T09:54:11Z
-- 最近推送：2026-08-15T00:27:50Z
-- 项目主页：[https://electerm.org](https://electerm.org)
-
-#### 最新发布与安装
-
-- 最新版本：[v5.1.20](https://github.com/electerm/electerm/releases/tag/v5.1.20)；发布时间：2026-08-14T12:28:54Z
-- macOS 安装包：[electerm-5.1.20-mac-arm64.dmg](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-mac-arm64.dmg)；[electerm-5.1.20-mac-x64.dmg](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-mac-x64.dmg)；[electerm-5.1.20-mac10-x64.dmg](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-mac10-x64.dmg)
-- Windows 安装包：[electerm-5.1.20-win-arm64-installer.exe](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-win-arm64-installer.exe)；[electerm-5.1.20-win-x64-installer.exe](https://github.com/electerm/electerm/releases/download/v5.1.20/electerm-5.1.20-win-x64-installer.exe)
-
-<a id="project-detail-43"></a>
-
-### 43. [Termix-SSH/Termix](https://github.com/Termix-SSH/Termix)
-
-[↖️ 返回表格中的 #43](#project-row-43)
-
-#### 中文分析
-
-把 SSH 终端、远程桌面和日常服务器运维集中到一个可自托管界面，是 Termix 最鲜明的体验。用户可以在浏览器、移动端或 Electron 桌面应用中保存并按标签、嵌套文件夹整理主机，通过最多四分屏的 SSH Terminal Access 同时操作会话，也能用 RDP、VNC 和 Telnet 接入远程桌面。SSH Tunnel Management 支持本地、远程及动态 SOCKS 转发，并提供自动重连和健康监测；Remote File Manager 则可查看或编辑代码、图片、音视频，完成上传、下载、移动、删除以及带 sudo 的文件操作。它还覆盖 Docker 和 Podman 容器启停、主机指标与告警、网络拓扑、命令片段、跨终端批量执行和实时 Session Sharing。部署时可用示例 Docker Compose 启动 termix，若需要远程桌面再保留 guacd；Electron 客户端也能完全独立运行，并可选择与远端 Termix 服务器双向同步主机、凭据和片段。认证侧提供 OIDC、LDAP、SSO、TOTP、WebAuthn 与 RBAC，数据库保存为加密 SQLite 文件；每天一次的匿名遥测默认开启，可在管理设置中关闭，或在首次启动前设置 ENABLETELEMETRY=false。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 14,771 个星标 / 670 次复刻
-- 主要语言：TypeScript；许可证：NOASSERTION
-- 主题标签：docker、file-management、host-metrics、rdp、self-hosted、ssh、ssh-tunnel、telnet、terminal、termix
-- 仓库创建：2024-11-25T02:46:36Z
-- 最近推送：2026-08-15T00:14:29Z
-- 项目主页：[https://termix.site/](https://termix.site/)
-
-#### 最新发布与安装
-
-- 最新版本：[release-2.6.1-tag](https://github.com/Termix-SSH/Termix/releases/tag/release-2.6.1-tag)；发布时间：2026-08-06T19:49:43Z
-- macOS 安装包：[termix_macos_arm64_dmg.dmg](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_macos_arm64_dmg.dmg)；[termix_macos_universal_dmg.dmg](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_macos_universal_dmg.dmg)；[termix_macos_x64_dmg.dmg](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_macos_x64_dmg.dmg)
-- Windows 安装包：[termix_windows_ia32_msi.msi](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_windows_ia32_msi.msi)；[termix_windows_ia32_nsis.exe](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_windows_ia32_nsis.exe)；[termix_windows_x64_msi.msi](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_windows_x64_msi.msi)
-
-<a id="project-detail-44"></a>
-
-### 44. [t8y2/dbx](https://github.com/t8y2/dbx)
-
-[↖️ 返回表格中的 #44](#project-row-44)
-
-#### 中文分析
-
-以约 20 MB 的单一小型 binary 覆盖 70+ databases，是 DBX 最醒目的取舍：不捆绑 Java JRE、Python venv 或 Chromium，下载安装后即可连接，并同时提供 macOS、Windows、Linux 原生桌面端、Docker 自托管、Web 与 CLI。编辑器采用 CodeMirror 6，带 SQL syntax highlighting、metadata aware autocomplete 和 Cmd+Enter 执行；选中 table 后可直接描述目标并生成 SQL，支持 Claude、OpenAI 或 Ollama 本地模型，执行前还有 safety checks 审查 AI generated SQL。它也实现 Model Context Protocol，让 Claude Code、Cursor、Windsurf 等代理复用已经配置好的数据库 connections。数据库范围横跨 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、ClickHouse、SQL Server、Oracle、Cloudflare D1 及多种国产数据库；agent based profiles 还能扩展 H2、Snowflake、Trino、Hive、DB2、Neo4j、Cassandra、BigQuery 与 custom JDBC connections，此外也可管理 Pulsar、Kafka 和 RocketMQ 消息队列。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 14,751 个星标 / 1,500 次复刻
+- 热度：近期活跃热门仓库；累计 14,977 个星标 / 1,508 次复刻
 - 主要语言：Rust；许可证：Apache-2.0
 - 主题标签：ai、cli、clickhouse、database、database-client、database-management、docker、gui、mcp、mongodb
 - 仓库创建：2026-04-29T03:00:36Z
-- 最近推送：2026-08-15T00:14:30Z
+- 最近推送：2026-08-15T18:04:43Z
 - 项目主页：[https://dbxio.com](https://dbxio.com)
 
 #### 最新发布与安装
 
-- 最新版本：[v0.5.84](https://github.com/t8y2/dbx/releases/tag/v0.5.84)；发布时间：2026-08-14T09:18:56Z
-- macOS 安装包：[DBX_0.5.84_aarch64.dmg](https://github.com/t8y2/dbx/releases/download/v0.5.84/DBX_0.5.84_aarch64.dmg)；[DBX_0.5.84_x64.dmg](https://github.com/t8y2/dbx/releases/download/v0.5.84/DBX_0.5.84_x64.dmg)
-- Windows 安装包：[DBX_0.5.84_arm64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.5.84/DBX_0.5.84_arm64-setup.exe)；[DBX_0.5.84_arm64-webview2-offline-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.5.84/DBX_0.5.84_arm64-webview2-offline-setup.exe)；[DBX_0.5.84_arm64_en-US.msi](https://github.com/t8y2/dbx/releases/download/v0.5.84/DBX_0.5.84_arm64_en-US.msi)
+- 最新版本：[v0.5.85](https://github.com/t8y2/dbx/releases/tag/v0.5.85)；发布时间：2026-08-15T10:04:51Z
+- macOS 安装包：[DBX_0.5.85_aarch64.dmg](https://github.com/t8y2/dbx/releases/download/v0.5.85/DBX_0.5.85_aarch64.dmg)；[DBX_0.5.85_x64.dmg](https://github.com/t8y2/dbx/releases/download/v0.5.85/DBX_0.5.85_x64.dmg)
+- Windows 安装包：[DBX_0.5.85_arm64-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.5.85/DBX_0.5.85_arm64-setup.exe)；[DBX_0.5.85_arm64-webview2-offline-setup.exe](https://github.com/t8y2/dbx/releases/download/v0.5.85/DBX_0.5.85_arm64-webview2-offline-setup.exe)；[DBX_0.5.85_arm64_en-US.msi](https://github.com/t8y2/dbx/releases/download/v0.5.85/DBX_0.5.85_arm64_en-US.msi)
 
-<a id="project-detail-45"></a>
+<a id="project-detail-43"></a>
 
-### 45. [espanso/espanso](https://github.com/espanso/espanso)
+### 43. [espanso/espanso](https://github.com/espanso/espanso)
 
-[↖️ 返回表格中的 #45](#project-row-45)
+[↖️ 返回表格中的 #43](#project-row-43)
 
 #### 中文分析
 
@@ -1223,11 +1173,11 @@ electerm 把 terminal、file manager 与多协议远程连接集中到同一客�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 14,279 个星标 / 453 次复刻
+- 热度：近期活跃热门仓库；累计 14,291 个星标 / 454 次复刻
 - 主要语言：Rust；许可证：GPL-3.0
 - 主题标签：espanso、linux、macos、productivity、productivity-tools、rust、text-expander、windows
 - 仓库创建：2019-08-30T07:16:58Z
-- 最近推送：2026-08-14T18:07:25Z
+- 最近推送：2026-08-16T00:10:48Z
 - 项目主页：[https://espanso.org](https://espanso.org)
 
 #### 最新发布与安装
@@ -1236,61 +1186,35 @@ electerm 把 terminal、file manager 与多协议远程连接集中到同一客�
 - macOS 安装包：[Espanso-Mac-Universal.dmg](https://github.com/espanso/espanso/releases/download/v2.4.0/Espanso-Mac-Universal.dmg)
 - Windows 安装包：[Espanso-Win-Installer-x86_64.exe](https://github.com/espanso/espanso/releases/download/v2.4.0/Espanso-Win-Installer-x86_64.exe)
 
-<a id="project-detail-46"></a>
+<a id="project-detail-44"></a>
 
-### 46. [streetwriters/notesnook](https://github.com/streetwriters/notesnook)
+### 44. [dail8859/NotepadNext](https://github.com/dail8859/NotepadNext)
 
-[↖️ 返回表格中的 #46](#project-row-46)
-
-#### 中文分析
-
-Notesnook 试图证明隐私与便利不必二选一：笔记在用户设备上使用 XChaCha20-Poly1305 与 Argon2 加密，以零知识原则保护内容，同时提供 Web、桌面和移动客户端，作为可自由使用和审查源码的 Evernote 替代方案。仓库包含构建这些客户端所需的完整代码，并采用 monorepo 组织跨平台实现：@notesnook/web 对应网页端，@notesnook/desktop 以 Electron 承载桌面端，@notesnook/mobile 使用 React Native 构建 Android 与 iOS 应用；三端共享 @notesnook/core，而 @notesnook/crypto 和 @notesnook/sodium 分别封装加密能力与 libsodium 的 Node.js、浏览器兼容层。编辑器集中在 @notesnook/editor，移动端只以很薄的 @notesnook/editor-mobile 包装复用它；网页剪藏则拆为扩展和 @notesnook/clipper 核心。前端统一使用 React，代码目前处于 JavaScript 向 Typescript 逐步迁移的混合状态，依赖管理明确采用 NPM。README 还将导入迁移、加密声明自检 Vericrypt，以及各子项目的架构说明分别引向专门资源，方便用户验证隐私主张或参与开发。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 14,410 个星标 / 979 次复刻
-- 主要语言：TypeScript；许可证：GPL-3.0
-- 主题标签：asp-net-core、dotnet-core、electron、foss、hacktoberfest、note-managment、note-taking、note-taking-app、notebook、notes
-- 仓库创建：2021-04-01T17:25:54Z
-- 最近推送：2026-08-14T11:39:58Z
-- 项目主页：[https://notesnook.com/](https://notesnook.com/)
-
-#### 最新发布与安装
-
-- 最新版本：[v3.4.5](https://github.com/streetwriters/notesnook/releases/tag/v3.4.5)；发布时间：2026-07-28T16:19:40Z
-- macOS 安装包：[notesnook_mac_arm64.dmg](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_mac_arm64.dmg)；[notesnook_mac_x64.dmg](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_mac_x64.dmg)
-- Windows 安装包：[notesnook_win.exe](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_win.exe)；[notesnook_win_arm64.exe](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_win_arm64.exe)；[notesnook_win_arm64_portable.exe](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_win_arm64_portable.exe)
-
-<a id="project-detail-47"></a>
-
-### 47. [getpaseo/paseo](https://github.com/getpaseo/paseo)
-
-[↖️ 返回表格中的 #47](#project-row-47)
+[↖️ 返回表格中的 #44](#project-row-44)
 
 #### 中文分析
 
-Paseo 把 Claude Code、Codex、Copilot、OpenCode 和 Pi 放进同一套操作界面，让多名编程智能体能在自己的机器上并行工作，并可按任务选择不同模型。它的中枢是本地运行的 daemon，负责管理智能体；桌面应用、移动应用、Web 应用和 CLI 都作为客户端连接到它。桌面端打开后会自动启动服务，手机则可在设置中通过 Pair Device 配对；无图形界面的服务器也能启动 CLI，并选择使用端到端加密中继，或通过 TCP、Tailscale 与其他 VPN 直连。工作可以从书桌前发起，再到手机上查看进度，也能在终端里编排。语音模式允许直接口述任务或讨论问题。智能体沿用本机完整的开发环境、工具、配置与 skills，同时不设置强制登录，也不加入遥测或跟踪。若以 Docker 运行 daemon 和自托管 Web UI，启动后可访问 http://localhost:6767，并通过扩展基础镜像加入所需智能体命令行工具。
+想在 Windows、Linux 与 MacOS 之间获得接近 Notepad++ 的编辑体验，可以使用 Notepad Next；它以跨平台重实现为目标，目前整体稳定且可用，但 README 明确表示仍有不少缺陷和未完成实现，不应承担极其重要的编辑工作。Windows 用户既可从 release page 获取安装器或独立压缩包，也可执行 winget install dail8859.NotepadNext，其中安装器额外提供 auto-updater 和 Windows context menu integration。Linux 可选择 AppImage，或通过 flatpak install flathub com.github.dail8859.NotepadNext 安装；Ubuntu 22.04 及更新版本另有 PPA。MacOS 除磁盘镜像外，还能用 brew tap dail8859/notepadnext 与 brew install notepadnext 安装，若系统因隔离属性报告应用“damaged”，README 给出了 xattr -d com.apple.quarantine /Applications/NotepadNext.app 的处理命令。开发侧采用 QtCreator、CMakeLists 和 Qt 6.5，熟悉 C++ Qt 桌面应用的人可直接打开工程构建运行；社区翻译则统一在 Crowdin 协作。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 13,715 个星标 / 1,417 次复刻
-- 主要语言：TypeScript；许可证：NOASSERTION
-- 主题标签：ade、agents、android、claude-code、codex、copilot、developer-tools、hermes、ios、linux
-- 仓库创建：2025-10-13T12:27:02Z
-- 最近推送：2026-08-14T22:51:32Z
-- 项目主页：[https://paseo.sh](https://paseo.sh)
+- 热度：近期活跃热门仓库；累计 14,473 个星标 / 905 次复刻
+- 主要语言：C++；许可证：GPL-3.0
+- 主题标签：desktop、editor、linux、macos、notepad、notepad-plus-plus、qt、qt6
+- 仓库创建：2019-11-27T16:06:10Z
+- 最近推送：2026-08-15T16:14:00Z
 
 #### 最新发布与安装
 
-- 最新版本：[v0.4.0](https://github.com/getpaseo/paseo/releases/tag/v0.4.0)；发布时间：2026-08-13T19:33:58Z
-- macOS 安装包：[Paseo-0.4.0-arm64.dmg](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-0.4.0-arm64.dmg)；[Paseo-0.4.0-x64.dmg](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-0.4.0-x64.dmg)
-- Windows 安装包：[Paseo-Setup-0.4.0-arm64.exe](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-Setup-0.4.0-arm64.exe)；[Paseo-Setup-0.4.0-x64.exe](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-Setup-0.4.0-x64.exe)；[Paseo-Setup-0.4.0.exe](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-Setup-0.4.0.exe)
+- 最新版本：[v0.14](https://github.com/dail8859/NotepadNext/releases/tag/v0.14)；发布时间：2026-04-27T22:48:45Z
+- macOS 安装包：[NotepadNext-v0.14.dmg](https://github.com/dail8859/NotepadNext/releases/download/v0.14/NotepadNext-v0.14.dmg)
+- Windows 安装包：[NotepadNext-v0.14-Installer.exe](https://github.com/dail8859/NotepadNext/releases/download/v0.14/NotepadNext-v0.14-Installer.exe)
 
-<a id="project-detail-48"></a>
+<a id="project-detail-45"></a>
 
-### 48. [mltframework/shotcut](https://github.com/mltframework/shotcut)
+### 45. [mltframework/shotcut](https://github.com/mltframework/shotcut)
 
-[↖️ 返回表格中的 #48](#project-row-48)
+[↖️ 返回表格中的 #45](#project-row-45)
 
 #### 中文分析
 
@@ -1298,11 +1222,11 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 14,919 个星标 / 1,473 次复刻
+- 热度：近期活跃热门仓库；累计 14,924 个星标 / 1,474 次复刻
 - 主要语言：C++；许可证：GPL-3.0
 - 主题标签：cross-platform、gplv3、mlt、shotcut、video-editor
 - 仓库创建：2012-04-23T22:37:04Z
-- 最近推送：2026-08-13T22:17:34Z
+- 最近推送：2026-08-15T05:42:06Z
 - 项目主页：[https://www.shotcut.org](https://www.shotcut.org)
 
 #### 最新发布与安装
@@ -1311,11 +1235,111 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 - macOS 安装包：[shotcut-macos-26.8.1.dmg](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-macos-26.8.1.dmg)；[shotcut-macos-unsigned-26.8.1.dmg](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-macos-unsigned-26.8.1.dmg)
 - Windows 安装包：[shotcut-win64-26.8.1.exe](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-win64-26.8.1.exe)；[shotcut-win_ARM-26.8.1.exe](https://github.com/mltframework/shotcut/releases/download/v26.8.1/shotcut-win_ARM-26.8.1.exe)
 
+<a id="project-detail-46"></a>
+
+### 46. [getpaseo/paseo](https://github.com/getpaseo/paseo)
+
+[↖️ 返回表格中的 #46](#project-row-46)
+
+#### 中文分析
+
+Paseo 把 Claude Code、Codex、Copilot、OpenCode 和 Pi 放进同一套操作界面，让多名编程智能体能在自己的机器上并行工作，并可按任务选择不同模型。它的中枢是本地运行的 daemon，负责管理智能体；桌面应用、移动应用、Web 应用和 CLI 都作为客户端连接到它。桌面端打开后会自动启动服务，手机则可在设置中通过 Pair Device 配对；无图形界面的服务器也能启动 CLI，并选择使用端到端加密中继，或通过 TCP、Tailscale 与其他 VPN 直连。工作可以从书桌前发起，再到手机上查看进度，也能在终端里编排。语音模式允许直接口述任务或讨论问题。智能体沿用本机完整的开发环境、工具、配置与 skills，同时不设置强制登录，也不加入遥测或跟踪。若以 Docker 运行 daemon 和自托管 Web UI，启动后可访问 http://localhost:6767，并通过扩展基础镜像加入所需智能体命令行工具。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 13,827 个星标 / 1,433 次复刻
+- 主要语言：TypeScript；许可证：NOASSERTION
+- 主题标签：ade、agents、android、claude-code、codex、copilot、developer-tools、hermes、ios、linux
+- 仓库创建：2025-10-13T12:27:02Z
+- 最近推送：2026-08-15T22:47:26Z
+- 项目主页：[https://paseo.sh](https://paseo.sh)
+
+#### 最新发布与安装
+
+- 最新版本：[v0.4.0](https://github.com/getpaseo/paseo/releases/tag/v0.4.0)；发布时间：2026-08-13T19:33:58Z
+- macOS 安装包：[Paseo-0.4.0-arm64.dmg](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-0.4.0-arm64.dmg)；[Paseo-0.4.0-x64.dmg](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-0.4.0-x64.dmg)
+- Windows 安装包：[Paseo-Setup-0.4.0-arm64.exe](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-Setup-0.4.0-arm64.exe)；[Paseo-Setup-0.4.0-x64.exe](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-Setup-0.4.0-x64.exe)；[Paseo-Setup-0.4.0.exe](https://github.com/getpaseo/paseo/releases/download/v0.4.0/Paseo-Setup-0.4.0.exe)
+
+<a id="project-detail-47"></a>
+
+### 47. [Termix-SSH/Termix](https://github.com/Termix-SSH/Termix)
+
+[↖️ 返回表格中的 #47](#project-row-47)
+
+#### 中文分析
+
+把 SSH 终端、远程桌面和日常服务器运维集中到一个可自托管界面，是 Termix 最鲜明的体验。用户可以在浏览器、移动端或 Electron 桌面应用中保存并按标签、嵌套文件夹整理主机，通过最多四分屏的 SSH Terminal Access 同时操作会话，也能用 RDP、VNC 和 Telnet 接入远程桌面。SSH Tunnel Management 支持本地、远程及动态 SOCKS 转发，并提供自动重连和健康监测；Remote File Manager 则可查看或编辑代码、图片、音视频，完成上传、下载、移动、删除以及带 sudo 的文件操作。它还覆盖 Docker 和 Podman 容器启停、主机指标与告警、网络拓扑、命令片段、跨终端批量执行和实时 Session Sharing。部署时可用示例 Docker Compose 启动 termix，若需要远程桌面再保留 guacd；Electron 客户端也能完全独立运行，并可选择与远端 Termix 服务器双向同步主机、凭据和片段。认证侧提供 OIDC、LDAP、SSO、TOTP、WebAuthn 与 RBAC，数据库保存为加密 SQLite 文件；每天一次的匿名遥测默认开启，可在管理设置中关闭，或在首次启动前设置 ENABLETELEMETRY=false。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 14,790 个星标 / 672 次复刻
+- 主要语言：TypeScript；许可证：NOASSERTION
+- 主题标签：docker、file-management、host-metrics、rdp、self-hosted、ssh、ssh-tunnel、telnet、terminal、termix
+- 仓库创建：2024-11-25T02:46:36Z
+- 最近推送：2026-08-15T01:35:54Z
+- 项目主页：[https://termix.site/](https://termix.site/)
+
+#### 最新发布与安装
+
+- 最新版本：[release-2.6.1-tag](https://github.com/Termix-SSH/Termix/releases/tag/release-2.6.1-tag)；发布时间：2026-08-06T19:49:43Z
+- macOS 安装包：[termix_macos_arm64_dmg.dmg](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_macos_arm64_dmg.dmg)；[termix_macos_universal_dmg.dmg](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_macos_universal_dmg.dmg)；[termix_macos_x64_dmg.dmg](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_macos_x64_dmg.dmg)
+- Windows 安装包：[termix_windows_ia32_msi.msi](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_windows_ia32_msi.msi)；[termix_windows_ia32_nsis.exe](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_windows_ia32_nsis.exe)；[termix_windows_x64_msi.msi](https://github.com/Termix-SSH/Termix/releases/download/release-2.6.1-tag/termix_windows_x64_msi.msi)
+
+<a id="project-detail-48"></a>
+
+### 48. [streetwriters/notesnook](https://github.com/streetwriters/notesnook)
+
+[↖️ 返回表格中的 #48](#project-row-48)
+
+#### 中文分析
+
+Notesnook 试图证明隐私与便利不必二选一：笔记在用户设备上使用 XChaCha20-Poly1305 与 Argon2 加密，以零知识原则保护内容，同时提供 Web、桌面和移动客户端，作为可自由使用和审查源码的 Evernote 替代方案。仓库包含构建这些客户端所需的完整代码，并采用 monorepo 组织跨平台实现：@notesnook/web 对应网页端，@notesnook/desktop 以 Electron 承载桌面端，@notesnook/mobile 使用 React Native 构建 Android 与 iOS 应用；三端共享 @notesnook/core，而 @notesnook/crypto 和 @notesnook/sodium 分别封装加密能力与 libsodium 的 Node.js、浏览器兼容层。编辑器集中在 @notesnook/editor，移动端只以很薄的 @notesnook/editor-mobile 包装复用它；网页剪藏则拆为扩展和 @notesnook/clipper 核心。前端统一使用 React，代码目前处于 JavaScript 向 Typescript 逐步迁移的混合状态，依赖管理明确采用 NPM。README 还将导入迁移、加密声明自检 Vericrypt，以及各子项目的架构说明分别引向专门资源，方便用户验证隐私主张或参与开发。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 14,416 个星标 / 981 次复刻
+- 主要语言：TypeScript；许可证：GPL-3.0
+- 主题标签：asp-net-core、dotnet-core、electron、foss、hacktoberfest、note-managment、note-taking、note-taking-app、notebook、notes
+- 仓库创建：2021-04-01T17:25:54Z
+- 最近推送：2026-08-15T03:49:52Z
+- 项目主页：[https://notesnook.com/](https://notesnook.com/)
+
+#### 最新发布与安装
+
+- 最新版本：[v3.4.5](https://github.com/streetwriters/notesnook/releases/tag/v3.4.5)；发布时间：2026-07-28T16:19:40Z
+- macOS 安装包：[notesnook_mac_arm64.dmg](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_mac_arm64.dmg)；[notesnook_mac_x64.dmg](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_mac_x64.dmg)
+- Windows 安装包：[notesnook_win.exe](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_win.exe)；[notesnook_win_arm64.exe](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_win_arm64.exe)；[notesnook_win_arm64_portable.exe](https://github.com/streetwriters/notesnook/releases/download/v3.4.5/notesnook_win_arm64_portable.exe)
+
 <a id="project-detail-49"></a>
 
-### 49. [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha)
+### 49. [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr)
 
 [↖️ 返回表格中的 #49](#project-row-49)
+
+#### 中文分析
+
+写作、资料管理与出版导出在 Zettlr 中沿着同一条工作流衔接起来：文本和笔记保留在用户自己的环境中，通过全文搜索与 Zettelkasten 方法组织知识，引用环节可连接 Zotero、JabRef 等文献管理器，成稿再借助 Pandoc、LaTeX、Textbundle 以及 Word template 输出到学校或雇主采用的出版流程。编辑体验还提供 Snippets、代码高亮、主题、dark modes 和 custom CSS，既能快速插入重复内容，也能按个人习惯调整界面；应用自带入门教程，并提供 macOS、Windows 和主流 Linux 发行版的 x64 或 ARM 安装包。开发结构延续 Electron 的 main process 与多个 renderer processes 分工：main process 充当服务端，通过 IPC 连接操作系统和各窗口，lifecycle.ts 负责启动前检查及启停流程，app-service-container.ts 加载持续运行的 service provider 单例，WindowManager 再创建 BrowserWindow 并载入相应 Vue SPA。源码开发需使用 Node 22 与 Yarn，执行 yarn install --immutable 固定锁文件版本，yarn package 可构建本机安装包。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 13,384 个星标 / 827 次复刻
+- 主要语言：TypeScript；许可证：GPL-3.0
+- 主题标签：desktop、docx、electron、html、languages、libreoffice、linux、macos、markdown、nodejs
+- 仓库创建：2017-12-26T18:34:19Z
+- 最近推送：2026-08-15T02:23:42Z
+- 项目主页：[https://www.zettlr.com](https://www.zettlr.com)
+
+#### 最新发布与安装
+
+- 最新版本：[v4.7.0](https://github.com/Zettlr/Zettlr/releases/tag/v4.7.0)；发布时间：2026-07-26T12:52:29Z
+- macOS 安装包：[Zettlr-4.7.0-arm64.dmg](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-arm64.dmg)；[Zettlr-4.7.0-x64.dmg](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-x64.dmg)
+- Windows 安装包：[Zettlr-4.7.0-x64.exe](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-x64.exe)
+
+<a id="project-detail-50"></a>
+
+### 50. [NanmiCoder/cc-haha](https://github.com/NanmiCoder/cc-haha)
+
+[↖️ 返回表格中的 #50](#project-row-50)
 
 #### 中文分析
 
@@ -1323,7 +1347,7 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 14,122 个星标 / 8,537 次复刻
+- 热度：近期活跃热门仓库；累计 14,130 个星标 / 8,534 次复刻
 - 主要语言：TypeScript；许可证：MIT
 - 主题标签：agent、ai、ai-agent、anthropic、claude、claude-code、coding-agent、computer-use、desktop-app、electron
 - 仓库创建：2026-03-31T17:30:14Z
@@ -1336,11 +1360,11 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 - macOS 安装包：[Claude-Code-Haha-0.5.4-mac-arm64.dmg](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-mac-arm64.dmg)；[Claude-Code-Haha-0.5.4-mac-x64.dmg](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-mac-x64.dmg)
 - Windows 安装包：[Claude-Code-Haha-0.5.4-win-arm64.exe](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-win-arm64.exe)；[Claude-Code-Haha-0.5.4-win-x64.exe](https://github.com/NanmiCoder/cc-haha/releases/download/v0.5.4/Claude-Code-Haha-0.5.4-win-x64.exe)
 
-<a id="project-detail-50"></a>
+<a id="project-detail-51"></a>
 
-### 50. [codexu/note-gen](https://github.com/codexu/note-gen)
+### 51. [codexu/note-gen](https://github.com/codexu/note-gen)
 
-[↖️ 返回表格中的 #50](#project-row-50)
+[↖️ 返回表格中的 #51](#project-row-51)
 
 #### 中文分析
 
@@ -1348,11 +1372,11 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 12,624 个星标 / 948 次复刻
+- 热度：近期活跃热门仓库；累计 12,635 个星标 / 949 次复刻
 - 主要语言：TypeScript；许可证：GPL-3.0
 - 主题标签：agent、ai-notes、knowledge-base、knowledge-management、llm、local-first、markdown、markdown-editor、mcp、nextjs
 - 仓库创建：2024-08-06T05:20:16Z
-- 最近推送：2026-08-14T13:12:07Z
+- 最近推送：2026-08-15T11:59:30Z
 - 项目主页：[https://notegen.top](https://notegen.top)
 
 #### 最新发布与安装
@@ -1361,35 +1385,35 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 - macOS 安装包：[NoteGen_0.34.1_aarch64.dmg](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_aarch64.dmg)；[NoteGen_0.34.1_x64.dmg](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_x64.dmg)
 - Windows 安装包：[NoteGen_0.34.1_x64-setup.exe](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_x64-setup.exe)；[NoteGen_0.34.1_x64_en-US.msi](https://github.com/codexu/note-gen/releases/download/note-gen-v0.34.1/NoteGen_0.34.1_x64_en-US.msi)
 
-<a id="project-detail-51"></a>
+<a id="project-detail-52"></a>
 
-### 51. [dail8859/NotepadNext](https://github.com/dail8859/NotepadNext)
+### 52. [hluk/CopyQ](https://github.com/hluk/CopyQ)
 
-[↖️ 返回表格中的 #51](#project-row-51)
+[↖️ 返回表格中的 #52](#project-row-52)
 
 #### 中文分析
 
-想在 Windows、Linux 与 MacOS 之间获得接近 Notepad++ 的编辑体验，可以使用 Notepad Next；它以跨平台重实现为目标，目前整体稳定且可用，但 README 明确表示仍有不少缺陷和未完成实现，不应承担极其重要的编辑工作。Windows 用户既可从 release page 获取安装器或独立压缩包，也可执行 winget install dail8859.NotepadNext，其中安装器额外提供 auto-updater 和 Windows context menu integration。Linux 可选择 AppImage，或通过 flatpak install flathub com.github.dail8859.NotepadNext 安装；Ubuntu 22.04 及更新版本另有 PPA。MacOS 除磁盘镜像外，还能用 brew tap dail8859/notepadnext 与 brew install notepadnext 安装，若系统因隔离属性报告应用“damaged”，README 给出了 xattr -d com.apple.quarantine /Applications/NotepadNext.app 的处理命令。开发侧采用 QtCreator、CMakeLists 和 Qt 6.5，熟悉 C++ Qt 桌面应用的人可直接打开工程构建运行；社区翻译则统一在 Crowdin 协作。
+复制文字或图片后，CopyQ 会持续监控系统剪贴板，把内容保存到可自定义的标签页中；文本、HTML、图片及其他自定义格式都能进入历史记录，并在下次启动时恢复。用户可从系统托盘或执行 copyq toggle 打开列表，快速筛选条目，再用 F2 编辑、Delete 删除、Ctrl+Up/Down 调整位置、Ctrl+C 放回剪贴板，或按 Enter 粘贴到此前活动的窗口；条目还可附加备注和标签，界面外观与全局快捷键也能定制。需要扩展操作时，可按 F6 进入 Command dialog，添加预定义命令或自编命令，并设置名称和快捷键，让动作从菜单触发、响应快捷键，甚至在剪贴板变化时自动执行。它的命令行与脚本接口不只是启动入口：主程序运行期间，copyq add -- 'first item' 'second item' 可批量写入历史，copyq read 0 1 2 读取指定条目，copyq clipboard 查看当前内容，copyq copy "Some Text" 写回文本，也能通过标准输入装载 HTML、JPEG、GIF 或 SVG。程序支持 Linux、Windows 和 macOS 13+，各平台可使用安装包或常见包管理器部署。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 14,467 个星标 / 904 次复刻
+- 热度：近期活跃热门仓库；累计 12,125 个星标 / 585 次复刻
 - 主要语言：C++；许可证：GPL-3.0
-- 主题标签：desktop、editor、linux、macos、notepad、notepad-plus-plus、qt、qt6
-- 仓库创建：2019-11-27T16:06:10Z
-- 最近推送：2026-08-12T23:19:53Z
+- 主题标签：clipboard、clipboard-manager、copyq、cross-platform、scripting、tray
+- 仓库创建：2009-10-21T13:35:38Z
+- 最近推送：2026-08-15T08:30:21Z
 
 #### 最新发布与安装
 
-- 最新版本：[v0.14](https://github.com/dail8859/NotepadNext/releases/tag/v0.14)；发布时间：2026-04-27T22:48:45Z
-- macOS 安装包：[NotepadNext-v0.14.dmg](https://github.com/dail8859/NotepadNext/releases/download/v0.14/NotepadNext-v0.14.dmg)
-- Windows 安装包：[NotepadNext-v0.14-Installer.exe](https://github.com/dail8859/NotepadNext/releases/download/v0.14/NotepadNext-v0.14-Installer.exe)
+- 最新版本：[v16.0.0](https://github.com/hluk/CopyQ/releases/tag/v16.0.0)；发布时间：2026-05-30T05:27:11Z
+- macOS 安装包：[CopyQ-16.0.0-macos-12-m1.dmg](https://github.com/hluk/CopyQ/releases/download/v16.0.0/CopyQ-16.0.0-macos-12-m1.dmg)；[CopyQ-16.0.0-macos-13.dmg](https://github.com/hluk/CopyQ/releases/download/v16.0.0/CopyQ-16.0.0-macos-13.dmg)
+- Windows 安装包：[copyq-16.0.0-setup.exe](https://github.com/hluk/CopyQ/releases/download/v16.0.0/copyq-16.0.0-setup.exe)
 
-<a id="project-detail-52"></a>
+<a id="project-detail-53"></a>
 
-### 52. [ai-shifu/ChatALL](https://github.com/ai-shifu/ChatALL)
+### 53. [ai-shifu/ChatALL](https://github.com/ai-shifu/ChatALL)
 
-[↖️ 返回表格中的 #52](#project-row-52)
+[↖️ 返回表格中的 #53](#project-row-53)
 
 #### 中文分析
 
@@ -1397,7 +1421,7 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 16,471 个星标 / 1,729 次复刻
+- 热度：近期活跃热门仓库；累计 16,470 个星标 / 1,729 次复刻
 - 主要语言：JavaScript；许可证：Apache-2.0
 - 主题标签：bingchat、chatbot、chatgpt、desktop-app、electron、electron-app、generative-ai、gpt-4o、hacktoberfest、linux
 - 仓库创建：2023-04-08T10:34:30Z
@@ -1409,31 +1433,6 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 - 最新版本：[v1.85.110](https://github.com/ai-shifu/ChatALL/releases/tag/v1.85.110)；发布时间：2025-05-22T16:34:21Z
 - macOS 安装包：[ChatALL-1.85.110-mac-arm64.dmg](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-mac-arm64.dmg)；[ChatALL-1.85.110-mac-x64.dmg](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-mac-x64.dmg)
 - Windows 安装包：[ChatALL-1.85.110-win-arm64.exe](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-win-arm64.exe)；[ChatALL-1.85.110-win-x64.exe](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-win-x64.exe)；[ChatALL-1.85.110-win.exe](https://github.com/ai-shifu/ChatALL/releases/download/v1.85.110/ChatALL-1.85.110-win.exe)
-
-<a id="project-detail-53"></a>
-
-### 53. [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr)
-
-[↖️ 返回表格中的 #53](#project-row-53)
-
-#### 中文分析
-
-写作、资料管理与出版导出在 Zettlr 中沿着同一条工作流衔接起来：文本和笔记保留在用户自己的环境中，通过全文搜索与 Zettelkasten 方法组织知识，引用环节可连接 Zotero、JabRef 等文献管理器，成稿再借助 Pandoc、LaTeX、Textbundle 以及 Word template 输出到学校或雇主采用的出版流程。编辑体验还提供 Snippets、代码高亮、主题、dark modes 和 custom CSS，既能快速插入重复内容，也能按个人习惯调整界面；应用自带入门教程，并提供 macOS、Windows 和主流 Linux 发行版的 x64 或 ARM 安装包。开发结构延续 Electron 的 main process 与多个 renderer processes 分工：main process 充当服务端，通过 IPC 连接操作系统和各窗口，lifecycle.ts 负责启动前检查及启停流程，app-service-container.ts 加载持续运行的 service provider 单例，WindowManager 再创建 BrowserWindow 并载入相应 Vue SPA。源码开发需使用 Node 22 与 Yarn，执行 yarn install --immutable 固定锁文件版本，yarn package 可构建本机安装包。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 13,382 个星标 / 827 次复刻
-- 主要语言：TypeScript；许可证：GPL-3.0
-- 主题标签：desktop、docx、electron、html、languages、libreoffice、linux、macos、markdown、nodejs
-- 仓库创建：2017-12-26T18:34:19Z
-- 最近推送：2026-08-13T09:14:03Z
-- 项目主页：[https://www.zettlr.com](https://www.zettlr.com)
-
-#### 最新发布与安装
-
-- 最新版本：[v4.7.0](https://github.com/Zettlr/Zettlr/releases/tag/v4.7.0)；发布时间：2026-07-26T12:52:29Z
-- macOS 安装包：[Zettlr-4.7.0-arm64.dmg](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-arm64.dmg)；[Zettlr-4.7.0-x64.dmg](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-x64.dmg)
-- Windows 安装包：[Zettlr-4.7.0-x64.exe](https://github.com/Zettlr/Zettlr/releases/download/v4.7.0/Zettlr-4.7.0-x64.exe)
 
 <a id="project-detail-54"></a>
 
@@ -1447,7 +1446,7 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 60,055 个星标 / 4,449 次复刻
+- 热度：近期活跃热门仓库；累计 60,098 个星标 / 4,450 次复刻
 - 主要语言：TypeScript；许可证：MIT
 - 主题标签：dark-mode、editor、electron、focus-mode、latex、linux、mac、macos、markdown、marktext
 - 仓库创建：2017-11-12T16:05:25Z
@@ -1472,11 +1471,11 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 10,149 个星标 / 906 次复刻
+- 热度：近期活跃热门仓库；累计 10,151 个星标 / 907 次复刻
 - 主要语言：JavaScript；许可证：GPL-3.0
 - 主题标签：appimage、compressor、downloader、electron、ffmpeg、flatpak、javascript、linux、linux-app、macos
 - 仓库创建：2022-07-25T16:14:20Z
-- 最近推送：2026-08-14T18:53:23Z
+- 最近推送：2026-08-15T06:03:19Z
 - 项目主页：[https://ytdn.netlify.app/](https://ytdn.netlify.app/)
 
 #### 最新发布与安装
@@ -1497,11 +1496,11 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 9,493 个星标 / 492 次复刻
+- 热度：近期活跃热门仓库；累计 9,497 个星标 / 492 次复刻
 - 主要语言：TypeScript；许可证：GPL-3.0
 - 主题标签：jellyfin、music-player、navidrome、self-hosted、subsonic、subsonic-client
 - 仓库创建：2022-07-25T08:02:56Z
-- 最近推送：2026-08-14T13:51:34Z
+- 最近推送：2026-08-15T21:26:50Z
 - 项目主页：[https://feishin.vercel.app](https://feishin.vercel.app)
 
 #### 最新发布与安装
@@ -1522,11 +1521,11 @@ Shotcut 将跨平台视频编辑体验建立在 MLT 与 Qt 6 之上，并借助 
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 9,320 个星标 / 481 次复刻
+- 热度：近期活跃热门仓库；累计 9,329 个星标 / 483 次复刻
 - 主要语言：TypeScript；许可证：AGPL-3.0
 - 主题标签：color-grading、editing、image-processing、masks、raw、react、rust、tauri
 - 仓库创建：2025-06-13T20:16:40Z
-- 最近推送：2026-08-14T15:32:30Z
+- 最近推送：2026-08-15T15:59:13Z
 
 #### 最新发布与安装
 
@@ -1546,11 +1545,11 @@ Terax 把终端放在开发工作区中心，并在约 7–8 MB 的桌面程序�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 8,988 个星标 / 979 次复刻
+- 热度：近期活跃热门仓库；累计 8,997 个星标 / 980 次复刻
 - 主要语言：TypeScript；许可证：Apache-2.0
 - 主题标签：agents、ai、code-editor、linux、macos、reactjs、rust、tauri、terminal、windows
 - 仓库创建：2026-04-21T18:33:12Z
-- 最近推送：2026-08-14T23:22:44Z
+- 最近推送：2026-08-15T11:07:03Z
 - 项目主页：[https://terax.app](https://terax.app)
 
 #### 最新发布与安装
@@ -1561,9 +1560,59 @@ Terax 把终端放在开发工作区中心，并在约 7–8 MB 的桌面程序�
 
 <a id="project-detail-59"></a>
 
-### 59. [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam)
+### 59. [mediago-dev/mediago](https://github.com/mediago-dev/mediago)
 
 [↖️ 返回表格中的 #59](#project-row-59)
+
+#### 中文分析
+
+把网页交给 MediaGo 后，用户可以直接挑选检测到的视频资源并保存，无须配置抓包、浏览器扩展或命令行下载工具。桌面端随附 Chrome / Edge 的 Browser extension，可从 Settings → More Settings → Browser extension directory 找到安装目录；浏览网页时扩展会自动识别资源、在工具栏显示数量，再一键发送给桌面应用。站点解析由 yt-dlp 驱动，覆盖 YouTube、Bilibili、Twitter/X、Instagram、Reddit 等一千多个网站，下载完成后还能在应用内选择格式和质量进行转换，并使用内置播放器查看。扩展与桌面端之间实际通过 HTTP API 通信，因此脚本、自动化工具和第三方应用同样可以创建任务、查询进度和管理列表；AI 编程助手则可先运行 npx clawhub@latest install mediago，随后用自然语言要求下载指定 URL。除 Windows、macOS 和 Linux 桌面包外，也能用 docker run -d --name mediago -p 8899:8899 -v /path/to/mediago:/app/mediago caorushizi/mediago:3.5.0 部署无头服务，并从同一网络打开 Web UI；镜像同时支持 amd64 与 arm64。README 将其限定为教育和研究用途，要求用户遵守当地法规、尊重内容版权，不得用于商业、非法、批量抓取或干扰平台服务的活动。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 9,125 个星标 / 808 次复刻
+- 主要语言：TypeScript；许可证：MIT
+- 主题标签：bilibili、downloader、electron、hls、m3u8、m3u8-downloader、m3u8download、video、youtube
+- 仓库创建：2021-01-30T18:39:00Z
+- 最近推送：2026-08-15T04:04:35Z
+- 项目主页：[https://downloader.caorushizi.cn/guides.html?form=github](https://downloader.caorushizi.cn/guides.html?form=github)
+
+#### 最新发布与安装
+
+- 最新版本：[v3.5.0](https://github.com/mediago-dev/mediago/releases/tag/v3.5.0)；发布时间：2026-04-21T16:38:05Z
+- macOS 安装包：[mediago-community-setup-darwin-arm64-3.5.0.dmg](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-darwin-arm64-3.5.0.dmg)；[mediago-community-setup-darwin-x64-3.5.0.dmg](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-darwin-x64-3.5.0.dmg)
+- Windows 安装包：[mediago-community-portable-win32-x64-3.5.0.exe](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-portable-win32-x64-3.5.0.exe)；[mediago-community-setup-win32-x64-3.5.0.exe](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-win32-x64-3.5.0.exe)
+
+<a id="project-detail-60"></a>
+
+### 60. [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
+
+[↖️ 返回表格中的 #60](#project-row-60)
+
+#### 中文分析
+
+Ghost Downloader 把常见文件传输、流媒体抓取和浏览器接管集中在同一套跨平台界面中，覆盖 HTTP、Magnet / BT、FTP、M3U8、MPEG-DASH 与 eD2k 等协议。普通文件采用 IDM-style intelligent chunking，无需在下载结束后重新合并，并可利用 AI smart acceleration 调整加速策略；最小化到托盘后还会主动释放界面资源，减少后台内存占用。视频方面可以解析 YouTube 和 Bilibili 的播放列表、最高 4K/HDR 内容、字幕及登录资源，也为 GitHub releases、HuggingFace 模型准备了专用解析和镜像加速。M3U8 直播支持实时解密与录制，Android 端同样可用。配套 browser extension 能嗅探网页媒体、接管浏览器下载并直接控制任务，第三方工具则可通过 aria2-compatible RPC interface 推送任务。下载中途允许暂停并修改 URL、headers 或 proxy，再从已有进度继续，桌面端覆盖 Linux、Windows、macOS，Android 版本还提供后台下载和完成通知。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 8,325 个星标 / 520 次复刻
+- 主要语言：Python；许可证：GPL-3.0
+- 主题标签：async、asyncio、bittorent、bt、cross-platform、download-manager、downloader、fluent-design、ftp、http3
+- 仓库创建：2023-08-16T04:23:44Z
+- 最近推送：2026-08-15T15:08:35Z
+- 项目主页：[https://gd.xychr.com/](https://gd.xychr.com/)
+
+#### 最新发布与安装
+
+- 最新版本：[v4.2.6](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/tag/v4.2.6)；发布时间：2026-08-07T14:12:55Z
+- macOS 安装包：[Ghost-Downloader-v4.2.6-macOS-arm64.dmg](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-macOS-arm64.dmg)；[Ghost-Downloader-v4.2.6-macOS-x86_64.dmg](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-macOS-x86_64.dmg)
+- Windows 安装包：[Ghost-Downloader-v4.2.6-Windows-arm64-Setup.exe](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-Windows-arm64-Setup.exe)；[Ghost-Downloader-v4.2.6-Windows-x86_64-Setup.exe](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-Windows-x86_64-Setup.exe)
+
+<a id="project-detail-61"></a>
+
+### 61. [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam)
+
+[↖️ 返回表格中的 #61](#project-row-61)
 
 #### 中文分析
 
@@ -1571,7 +1620,7 @@ DashBeam 把跨网络传文件压缩成一个很直观的动作：拖入文件�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 9,058 个星标 / 557 次复刻
+- 热度：近期活跃热门仓库；累计 9,066 个星标 / 557 次复刻
 - 主要语言：TypeScript；许可证：AGPL-3.0
 - 主题标签：android、file-transfer、iroh、linux、macos、p2p、privacy-tools、resumable、self-hosted、terminal
 - 仓库创建：2025-10-17T09:08:25Z
@@ -1584,11 +1633,11 @@ DashBeam 把跨网络传文件压缩成一个很直观的动作：拖入文件�
 - macOS 安装包：[DashBeam_0.6.2_aarch64.dmg](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_aarch64.dmg)；[DashBeam_0.6.2_universal.dmg](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_universal.dmg)；[DashBeam_0.6.2_x64.dmg](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_x64.dmg)
 - Windows 安装包：[DashBeam_0.6.2_arm64-setup.exe](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_arm64-setup.exe)；[DashBeam_0.6.2_x64-setup.exe](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_x64-setup.exe)；[DashBeam_0.6.2_x64_en-US.msi](https://github.com/tonyantony300/dashbeam/releases/download/v0.6.2/DashBeam_0.6.2_x64_en-US.msi)
 
-<a id="project-detail-60"></a>
+<a id="project-detail-62"></a>
 
-### 60. [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch)
+### 62. [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch)
 
-[↖️ 返回表格中的 #60](#project-row-60)
+[↖️ 返回表格中的 #62](#project-row-62)
 
 #### 中文分析
 
@@ -1596,7 +1645,7 @@ ActivityWatch 在用户自己的设备上持续记录数字活动，让时间分
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 18,594 个星标 / 978 次复刻
+- 热度：近期活跃热门仓库；累计 18,602 个星标 / 979 次复刻
 - 主要语言：Python；许可证：MPL-2.0
 - 主题标签：activitywatch、afk、analytics、app、cross-platform、dashboard、productivity、quantified-self、time-tracker、time-tracking
 - 仓库创建：2016-04-27T15:26:09Z
@@ -1609,11 +1658,11 @@ ActivityWatch 在用户自己的设备上持续记录数字活动，让时间分
 - macOS 安装包：[activitywatch-v0.13.2-macos-x86_64.dmg](https://github.com/ActivityWatch/activitywatch/releases/download/v0.13.2/activitywatch-v0.13.2-macos-x86_64.dmg)
 - Windows 安装包：[activitywatch-v0.13.2-windows-x86_64-setup.exe](https://github.com/ActivityWatch/activitywatch/releases/download/v0.13.2/activitywatch-v0.13.2-windows-x86_64-setup.exe)
 
-<a id="project-detail-61"></a>
+<a id="project-detail-63"></a>
 
-### 61. [mockoon/mockoon](https://github.com/mockoon/mockoon)
+### 63. [mockoon/mockoon](https://github.com/mockoon/mockoon)
 
-[↖️ 返回表格中的 #61](#project-row-61)
+[↖️ 返回表格中的 #63](#project-row-63)
 
 #### 中文分析
 
@@ -1621,7 +1670,7 @@ ActivityWatch 在用户自己的设备上持续记录数字活动，让时间分
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 8,359 个星标 / 465 次复刻
+- 热度：近期活跃热门仓库；累计 8,362 个星标 / 468 次复刻
 - 主要语言：TypeScript；许可证：MIT
 - 主题标签：api、application、desktop、electron、mock、mock-api、mock-data、mock-server、mocking、mocking-server
 - 仓库创建：2017-07-17T13:19:16Z
@@ -1633,56 +1682,6 @@ ActivityWatch 在用户自己的设备上持续记录数字活动，让时间分
 - 最新版本：[v9.8.0](https://github.com/mockoon/mockoon/releases/tag/v9.8.0)；发布时间：2026-07-31T08:40:03Z
 - macOS 安装包：[mockoon.setup.9.8.0.arm64.dmg](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.setup.9.8.0.arm64.dmg)；[mockoon.setup.9.8.0.universal.dmg](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.setup.9.8.0.universal.dmg)；[mockoon.setup.9.8.0.x64.dmg](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.setup.9.8.0.x64.dmg)
 - Windows 安装包：[mockoon.portable.9.8.0.exe](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.portable.9.8.0.exe)；[mockoon.setup.9.8.0.exe](https://github.com/mockoon/mockoon/releases/download/v9.8.0/mockoon.setup.9.8.0.exe)
-
-<a id="project-detail-62"></a>
-
-### 62. [mediago-dev/mediago](https://github.com/mediago-dev/mediago)
-
-[↖️ 返回表格中的 #62](#project-row-62)
-
-#### 中文分析
-
-把网页交给 MediaGo 后，用户可以直接挑选检测到的视频资源并保存，无须配置抓包、浏览器扩展或命令行下载工具。桌面端随附 Chrome / Edge 的 Browser extension，可从 Settings → More Settings → Browser extension directory 找到安装目录；浏览网页时扩展会自动识别资源、在工具栏显示数量，再一键发送给桌面应用。站点解析由 yt-dlp 驱动，覆盖 YouTube、Bilibili、Twitter/X、Instagram、Reddit 等一千多个网站，下载完成后还能在应用内选择格式和质量进行转换，并使用内置播放器查看。扩展与桌面端之间实际通过 HTTP API 通信，因此脚本、自动化工具和第三方应用同样可以创建任务、查询进度和管理列表；AI 编程助手则可先运行 npx clawhub@latest install mediago，随后用自然语言要求下载指定 URL。除 Windows、macOS 和 Linux 桌面包外，也能用 docker run -d --name mediago -p 8899:8899 -v /path/to/mediago:/app/mediago caorushizi/mediago:3.5.0 部署无头服务，并从同一网络打开 Web UI；镜像同时支持 amd64 与 arm64。README 将其限定为教育和研究用途，要求用户遵守当地法规、尊重内容版权，不得用于商业、非法、批量抓取或干扰平台服务的活动。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 9,124 个星标 / 806 次复刻
-- 主要语言：TypeScript；许可证：MIT
-- 主题标签：bilibili、downloader、electron、hls、m3u8、m3u8-downloader、m3u8download、video、youtube
-- 仓库创建：2021-01-30T18:39:00Z
-- 最近推送：2026-08-13T18:57:11Z
-- 项目主页：[https://downloader.caorushizi.cn/guides.html?form=github](https://downloader.caorushizi.cn/guides.html?form=github)
-
-#### 最新发布与安装
-
-- 最新版本：[v3.5.0](https://github.com/mediago-dev/mediago/releases/tag/v3.5.0)；发布时间：2026-04-21T16:38:05Z
-- macOS 安装包：[mediago-community-setup-darwin-arm64-3.5.0.dmg](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-darwin-arm64-3.5.0.dmg)；[mediago-community-setup-darwin-x64-3.5.0.dmg](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-darwin-x64-3.5.0.dmg)
-- Windows 安装包：[mediago-community-portable-win32-x64-3.5.0.exe](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-portable-win32-x64-3.5.0.exe)；[mediago-community-setup-win32-x64-3.5.0.exe](https://github.com/mediago-dev/mediago/releases/download/v3.5.0/mediago-community-setup-win32-x64-3.5.0.exe)
-
-<a id="project-detail-63"></a>
-
-### 63. [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3)
-
-[↖️ 返回表格中的 #63](#project-row-63)
-
-#### 中文分析
-
-Ghost Downloader 把常见文件传输、流媒体抓取和浏览器接管集中在同一套跨平台界面中，覆盖 HTTP、Magnet / BT、FTP、M3U8、MPEG-DASH 与 eD2k 等协议。普通文件采用 IDM-style intelligent chunking，无需在下载结束后重新合并，并可利用 AI smart acceleration 调整加速策略；最小化到托盘后还会主动释放界面资源，减少后台内存占用。视频方面可以解析 YouTube 和 Bilibili 的播放列表、最高 4K/HDR 内容、字幕及登录资源，也为 GitHub releases、HuggingFace 模型准备了专用解析和镜像加速。M3U8 直播支持实时解密与录制，Android 端同样可用。配套 browser extension 能嗅探网页媒体、接管浏览器下载并直接控制任务，第三方工具则可通过 aria2-compatible RPC interface 推送任务。下载中途允许暂停并修改 URL、headers 或 proxy，再从已有进度继续，桌面端覆盖 Linux、Windows、macOS，Android 版本还提供后台下载和完成通知。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 8,294 个星标 / 520 次复刻
-- 主要语言：Python；许可证：GPL-3.0
-- 主题标签：async、asyncio、bittorent、bt、cross-platform、download-manager、downloader、fluent-design、ftp、http3
-- 仓库创建：2023-08-16T04:23:44Z
-- 最近推送：2026-08-14T19:32:03Z
-- 项目主页：[https://gd.xychr.com/](https://gd.xychr.com/)
-
-#### 最新发布与安装
-
-- 最新版本：[v4.2.6](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/tag/v4.2.6)；发布时间：2026-08-07T14:12:55Z
-- macOS 安装包：[Ghost-Downloader-v4.2.6-macOS-arm64.dmg](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-macOS-arm64.dmg)；[Ghost-Downloader-v4.2.6-macOS-x86_64.dmg](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-macOS-x86_64.dmg)
-- Windows 安装包：[Ghost-Downloader-v4.2.6-Windows-arm64-Setup.exe](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-Windows-arm64-Setup.exe)；[Ghost-Downloader-v4.2.6-Windows-x86_64-Setup.exe](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.2.6/Ghost-Downloader-v4.2.6-Windows-x86_64-Setup.exe)
 
 <a id="project-detail-64"></a>
 
@@ -1696,11 +1695,11 @@ OpenPencil 不只提供可直接在线使用或下载安装到桌面的设计画
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 7,772 个星标 / 749 次复刻
+- 热度：近期活跃热门仓库；累计 7,800 个星标 / 751 次复刻
 - 主要语言：TypeScript；许可证：MIT
 - 主题标签：ai、collaboration、design-editor、figma-alternative、open-source、skia、tauri、vue、webgpu
 - 仓库创建：2026-02-27T12:48:35Z
-- 最近推送：2026-08-14T23:13:49Z
+- 最近推送：2026-08-15T11:30:11Z
 - 项目主页：[https://openpencil.dev](https://openpencil.dev)
 
 #### 最新发布与安装
@@ -1711,9 +1710,59 @@ OpenPencil 不只提供可直接在线使用或下载安装到桌面的设计画
 
 <a id="project-detail-65"></a>
 
-### 65. [webtorrent/webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop)
+### 65. [raphamorim/rio](https://github.com/raphamorim/rio)
 
 [↖️ 返回表格中的 #65](#project-row-65)
+
+#### 中文分析
+
+Rio Terminal 将重点放在“到处都能运行”的现代终端体验上，README 通过多组演示直接呈现其视觉与设备覆盖：macOS 上可以同时使用 split 和 CRT 效果，Linux 环境展示 blurred background，Steam Deck 上也能实际运行。项目主页 rioterm.com 集中提供 About、Install、Config 和 Changelog 文档，安装与配置细节由网站继续展开。对于准备从源码构建或参与维护的人，README 明确给出 Minimal stable rust version，当前 MSRV 是 1.96.1；这项版本约束决定了可用的 Rust 工具链下限。整体介绍没有堆叠大量命令，而是以跨桌面和浏览器的运行目标、硬件加速定位及不同平台上的实际效果，勾勒 Rio 的使用体验。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 7,352 个星标 / 327 次复刻
+- 主要语言：Rust；许可证：MIT
+- 主题标签：gpu-acceleration、metal、rio、rio-terminal、rust、rust-lang、terminal、terminal-emulator、terminal-emulators、terminal-ui
+- 仓库创建：2022-10-05T15:18:41Z
+- 最近推送：2026-08-16T00:10:52Z
+- 项目主页：[https://rioterm.com](https://rioterm.com)
+
+#### 最新发布与安装
+
+- 最新版本：[v0.5.25](https://github.com/raphamorim/rio/releases/tag/v0.5.25)；发布时间：2026-08-15T20:29:51Z
+- macOS 安装包：[rio.dmg](https://github.com/raphamorim/rio/releases/download/v0.5.25/rio.dmg)
+- Windows 安装包：[rio-installer-aarch64.msi](https://github.com/raphamorim/rio/releases/download/v0.5.25/rio-installer-aarch64.msi)；[rio-installer-x86_64.msi](https://github.com/raphamorim/rio/releases/download/v0.5.25/rio-installer-x86_64.msi)；[rio-portable-aarch64.exe](https://github.com/raphamorim/rio/releases/download/v0.5.25/rio-portable-aarch64.exe)
+
+<a id="project-detail-66"></a>
+
+### 66. [HuLaSpark/HuLa](https://github.com/HuLaSpark/HuLa)
+
+[↖️ 返回表格中的 #66](#project-row-66)
+
+#### 中文分析
+
+从账号登录、好友关系到语音视频和桌面通知，HuLa 已把即时通讯产品的主要交互串成完整客户端体验。用户可以进行一对一私聊和群组聊天，使用消息撤回、@提醒、回复、已读状态、表情包、链接预览卡片、点赞及历史记录；社交侧提供好友搜索、群组管理、在线状态、屏蔽免打扰、消息转发、群公告、位置发送与扫码进群。桌面体验还延伸到多窗口管理、系统托盘通知、截图功能、全局快捷键、独立媒体查看器、七牛云文件上传和自动更新，并配有深浅色及皮肤主题、i18n 支持和 AI 聊天助手。技术上以 Tauri 承载跨平台桌面与移动应用，用 Vue 3 构建响应式界面，Vite 7 负责开发与生产构建，TypeScript 提供类型约束；支持 Windows、macOS、Linux、iOS 和 Android，Web 端暂不直接支持。参与开发时可依次执行 git clone、cd HuLa、pnpm install 和 pnpm run tauri:dev，本地完成后用 pnpm run tauri:build 生成生产版本。macOS 下载包若受隔离属性影响，README 还给出了 xattr 命令处理证书与“安装包已损坏”提示。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 7,569 个星标 / 1,024 次复刻
+- 主要语言：Vue；许可证：Apache-2.0
+- 主题标签：chatbot、cross-platform、cross-platform-app、macos、mobile、rust、tauri、tsx、vue3、webview
+- 仓库创建：2024-01-16T00:24:53Z
+- 最近推送：2026-08-15T11:49:26Z
+- 项目主页：[https://hulaspark.com](https://hulaspark.com)
+
+#### 最新发布与安装
+
+- 最新版本：[v3.0.9](https://github.com/HuLaSpark/HuLa/releases/tag/v3.0.9)；发布时间：2026-01-19T08:39:04Z
+- macOS 安装包：[HuLa_3.0.9_aarch64.dmg](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_aarch64.dmg)；[HuLa_3.0.9_x64.dmg](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64.dmg)
+- Windows 安装包：[HuLa_3.0.9_x64-setup.exe](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64-setup.exe)；[HuLa_3.0.9_x64_zh-CN.msi](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64_zh-CN.msi)
+
+<a id="project-detail-67"></a>
+
+### 67. [webtorrent/webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop)
+
+[↖️ 返回表格中的 #67](#project-row-67)
 
 #### 中文分析
 
@@ -1721,7 +1770,7 @@ OpenPencil 不只提供可直接在线使用或下载安装到桌面的设计画
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 10,105 个星标 / 1,034 次复刻
+- 热度：近期活跃热门仓库；累计 10,107 个星标 / 1,034 次复刻
 - 主要语言：JavaScript；许可证：MIT
 - 主题标签：bittorrent、electron、hacktoberfest、javascript、linux、macos、nodejs、p2p、streaming、webrtc
 - 仓库创建：2015-05-04T05:21:35Z
@@ -1734,11 +1783,11 @@ OpenPencil 不只提供可直接在线使用或下载安装到桌面的设计画
 - macOS 安装包：[WebTorrent-v0.24.0.dmg](https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrent-v0.24.0.dmg)
 - Windows 安装包：[WebTorrentSetup-v0.24.0.exe](https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrentSetup-v0.24.0.exe)
 
-<a id="project-detail-66"></a>
+<a id="project-detail-68"></a>
 
-### 66. [rancher-sandbox/rancher-desktop](https://github.com/rancher-sandbox/rancher-desktop)
+### 68. [rancher-sandbox/rancher-desktop](https://github.com/rancher-sandbox/rancher-desktop)
 
-[↖️ 返回表格中的 #66](#project-row-66)
+[↖️ 返回表格中的 #68](#project-row-68)
 
 #### 中文分析
 
@@ -1746,11 +1795,11 @@ Rancher Desktop 将 Kubernetes 与容器管理整合进 Windows、macOS 和 Linu
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 7,289 个星标 / 374 次复刻
+- 热度：近期活跃热门仓库；累计 7,291 个星标 / 374 次复刻
 - 主要语言：TypeScript；许可证：Apache-2.0
 - 主题标签：containers、kubernetes、linux、macos、windows
 - 仓库创建：2020-10-23T17:20:58Z
-- 最近推送：2026-08-14T16:48:18Z
+- 最近推送：2026-08-15T08:37:45Z
 - 项目主页：[https://rancherdesktop.io](https://rancherdesktop.io)
 
 #### 最新发布与安装
@@ -1759,36 +1808,111 @@ Rancher Desktop 将 Kubernetes 与容器管理整合进 Windows、macOS 和 Linu
 - macOS 安装包：[Rancher.Desktop-1.24.0.aarch64.dmg](https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.24.0/Rancher.Desktop-1.24.0.aarch64.dmg)；[Rancher.Desktop-1.24.0.x86_64.dmg](https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.24.0/Rancher.Desktop-1.24.0.x86_64.dmg)
 - Windows 安装包：[Rancher.Desktop.Setup.1.24.0.msi](https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.24.0/Rancher.Desktop.Setup.1.24.0.msi)
 
-<a id="project-detail-67"></a>
+<a id="project-detail-69"></a>
 
-### 67. [raphamorim/rio](https://github.com/raphamorim/rio)
+### 69. [4gray/iptvnator](https://github.com/4gray/iptvnator)
 
-[↖️ 返回表格中的 #67](#project-row-67)
+[↖️ 返回表格中的 #69](#project-row-69)
 
 #### 中文分析
 
-Rio Terminal 将重点放在“到处都能运行”的现代终端体验上，既覆盖桌面环境，也延伸到浏览器。README 用多组实际演示呈现它的视觉与运行形态：在 macOS 上可同时展示 split 和 CRT 效果，在 Linux 上能使用 blurred background，也可以运行于 Steam Deck。这些示例勾勒出的不是只追求传统文本窗口的终端，而是兼顾多窗格、复古显示效果、背景视觉处理和不同设备形态的图形化终端。安装、配置与版本变化分别由 Install、Config 和 Changelog 入口承接，完整说明集中在 rioterm.com。若计划从源码构建或参与开发，版本约束尤其明确：Minimal stable rust version 一节将 Rio 的 MSRV 指定为 1.96.1，因此本地 Rust 工具链至少要达到这一版本。
+把本地文件或远程 URL 中的 M3U / M3U8 播放列表导入 IPTVnator 后，用户可以按分组、频道号或搜索定位直播源，并通过 XMLTV 地址补充 EPG 节目表、时间轴和多频道网格。播放既可留在可调整大小且能恢复进度的内嵌 HTML5 窗口，也可交给 MPV、VLC、IINA；桌面端还实验性地把 MPV 直接嵌入应用窗口，并提供电视回看、时移、影片与剧集下载。节目管理覆盖单播放列表及全局收藏、观看历史、继续观看、最近新增内容和全局搜索，选择启用 TMDB enrichment 后还能看到剧情、演职员、预告、评分、相似作品及演员页面。Ctrl/Cmd+K 打开 command palette，数字键可选择 M3U 频道，Space / K 控制播放暂停。应用以 Electron 和 Angular 构建，可运行于 macOS、Windows、Linux，也提供可安装 PWA；自托管时执行 docker compose -f docker/docker-compose.yml up --build -d，会同时构建 Angular PWA 与 Web 后端，由后端处理远程 M3U、Xtream 和 Stalker 请求。不过浏览器版不具备 EPG/XMLTV 面板、嵌入式 MPV、下载管理器等桌面能力。IPTVnator 本身不提供播放列表、频道或订阅，README 特别要求只从官方网站或 GitHub Releases 获取程序。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 7,347 个星标 / 327 次复刻
-- 主要语言：Rust；许可证：MIT
-- 主题标签：gpu-acceleration、metal、rio、rio-terminal、rust、rust-lang、terminal、terminal-emulator、terminal-emulators、terminal-ui
-- 仓库创建：2022-10-05T15:18:41Z
-- 最近推送：2026-08-14T06:43:53Z
-- 项目主页：[https://rioterm.com](https://rioterm.com)
+- 热度：近期活跃热门仓库；累计 6,822 个星标 / 873 次复刻
+- 主要语言：TypeScript；许可证：MIT
+- 主题标签：chromeos、electron、epg、fair-source、iptv、iptv-m3u、iptv-player、iptv-player-application、linux、m3u
+- 仓库创建：2019-10-06T15:37:40Z
+- 最近推送：2026-08-15T23:04:14Z
+- 项目主页：[https://4gray.github.io/iptvnator/](https://4gray.github.io/iptvnator/)
 
 #### 最新发布与安装
 
-- 最新版本：[v0.5.24](https://github.com/raphamorim/rio/releases/tag/v0.5.24)；发布时间：2026-08-13T11:48:10Z
-- macOS 安装包：[rio.dmg](https://github.com/raphamorim/rio/releases/download/v0.5.24/rio.dmg)
-- Windows 安装包：[rio-installer-aarch64.msi](https://github.com/raphamorim/rio/releases/download/v0.5.24/rio-installer-aarch64.msi)；[rio-installer-x86_64.msi](https://github.com/raphamorim/rio/releases/download/v0.5.24/rio-installer-x86_64.msi)；[rio-portable-aarch64.exe](https://github.com/raphamorim/rio/releases/download/v0.5.24/rio-portable-aarch64.exe)
+- 最新版本：[v0.22.0](https://github.com/4gray/iptvnator/releases/tag/v0.22.0)；发布时间：2026-07-05T14:33:38Z
+- macOS 安装包：[iptvnator-0.22.0-mac-arm64.dmg](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-mac-arm64.dmg)；[iptvnator-0.22.0-mac-x64.dmg](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-mac-x64.dmg)
+- Windows 安装包：[iptvnator-0.22.0-windows-x64-setup.exe](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-windows-x64-setup.exe)
 
-<a id="project-detail-68"></a>
+<a id="project-detail-70"></a>
 
-### 68. [PixiEditor/PixiEditor](https://github.com/PixiEditor/PixiEditor)
+### 70. [op7418/CodePilot](https://github.com/op7418/CodePilot)
 
-[↖️ 返回表格中的 #68](#project-row-68)
+[↖️ 返回表格中的 #70](#project-row-70)
+
+#### 中文分析
+
+CodePilot 让多个模型服务共享同一套桌面会话，用户可在对话中途切换 provider 和 model 而不丢失上下文。预置接入覆盖 Anthropic、OpenRouter、AWS Bedrock、Google Vertex AI，以及 Kimi、MiniMax、Aliyun Bailian 等服务；本地或自托管环境可使用 Ollama、LiteLLM，也能填写 Anthropic compatible 或 OpenAI compatible endpoint。它不只处理代码：Assistant Workspace 用 persona files、persistent memory、引导流程和日常 check ins 延续个人偏好；Generative UI 会在应用内实时生成可交互仪表盘、图表和组件；Media Studio 管理批量图片生成、图库与标签。Remote Bridge 可连接 Telegram、Feishu、Discord、QQ 和 WeChat，让手机发来的消息在桌面端处理。扩展方面支持 stdio、sse、http 形式的 MCP servers，并可定义或从 skills.sh 安装 skills；Task Scheduler 则通过 cron expressions 或 interval 执行重复任务。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 6,392 个星标 / 689 次复刻
+- 主要语言：TypeScript；许可证：NOASSERTION
+- 主题标签：ai、anthropic、claude、claude-code、desktop-app、electron、gui、nextjs
+- 仓库创建：2026-02-06T12:38:55Z
+- 最近推送：2026-08-15T17:55:40Z
+- 项目主页：[https://www.codepilot.sh/](https://www.codepilot.sh/)
+
+#### 最新发布与安装
+
+- 最新版本：[v0.67.1](https://github.com/op7418/CodePilot/releases/tag/v0.67.1)；发布时间：2026-08-15T17:54:12Z
+- macOS 安装包：[CodePilot-0.67.1-arm64.dmg](https://github.com/op7418/CodePilot/releases/download/v0.67.1/CodePilot-0.67.1-arm64.dmg)；[CodePilot-0.67.1-x64.dmg](https://github.com/op7418/CodePilot/releases/download/v0.67.1/CodePilot-0.67.1-x64.dmg)
+- Windows 安装包：[CodePilot.Setup.0.67.1.exe](https://github.com/op7418/CodePilot/releases/download/v0.67.1/CodePilot.Setup.0.67.1.exe)
+
+<a id="project-detail-71"></a>
+
+### 71. [KunAgent/Kun](https://github.com/KunAgent/Kun)
+
+[↖️ 返回表格中的 #71](#project-row-71)
+
+#### 中文分析
+
+Kun 用同一个本地 kun serve 运行时连接桌面 GUI 与终端 TUI，让线程、目标、计划、审批和后台任务在两种界面间连续存在。Code 模式围绕软件交付组织项目上下文、文件编辑、终端、Git / Worktree、Diff、测试与审查，并能在同一任务内切换 Design 画布，将原型、设计系统和 Design → Code 上下文继续带入实现。Work 模式则用于 Markdown 写作、PDF / Office 文档预览与分析、电子表格处理、白板和演示文稿生成，其中 Office 文件保持只读。典型流程是先给出可验证的目标与约束，由 Agent 补足范围和验收标准，再按计划修改文件、调用工具并运行验证；Todo、浏览器或终端结果、审批和 Diff 都留在任务旁作为交付证据。重复工作还能借助 Scheduled tasks、Loops、Hooks、MCP 与 Skills 自动化。数据默认保存在本机，但选择云端 Provider 后，提示、附件和任务上下文会发送给相应服务。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 6,122 个星标 / 581 次复刻
+- 主要语言：TypeScript；许可证：NOASSERTION
+- 主题标签：agentic-workflow、ai-agent、ai-assistant、ai-design、automation、coding-agent、deepseek、desktop-app、electron、llm
+- 仓库创建：2026-05-21T13:22:06Z
+- 最近推送：2026-08-15T17:45:29Z
+- 项目主页：[https://www.kun-agent.com](https://www.kun-agent.com)
+
+#### 最新发布与安装
+
+- 最新版本：[v0.3.3](https://github.com/KunAgent/Kun/releases/tag/v0.3.3)；发布时间：2026-08-15T17:54:40Z
+- macOS 安装包：[Kun-0.3.3-mac-arm64.dmg](https://github.com/KunAgent/Kun/releases/download/v0.3.3/Kun-0.3.3-mac-arm64.dmg)；[Kun-0.3.3-mac-x64.dmg](https://github.com/KunAgent/Kun/releases/download/v0.3.3/Kun-0.3.3-mac-x64.dmg)
+- Windows 安装包：[Kun-0.3.3-win-x64.exe](https://github.com/KunAgent/Kun/releases/download/v0.3.3/Kun-0.3.3-win-x64.exe)
+
+<a id="project-detail-72"></a>
+
+### 72. [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat)
+
+[↖️ 返回表格中的 #72](#project-row-72)
+
+#### 中文分析
+
+DeepChat 将模型、工具、Skills、agent runtimes 与长时间运行的会话收进一个本地优先桌面客户端，可使用 OpenAI、Gemini、Anthropic 等云端 API，也可连接本地 Ollama。它围绕 Tape.systems philosophy 保存代理工作的过程，不只留下最终回复，还让上下文、工具调用、请求、结果及 token budgets 保持可恢复、可追踪和可检查，复杂任务中断后仍能理解发生了什么。用户可以按会话安装、导入、导出和启用可复用 Skills，通过 MCP 接入工具与数据源，也能借助 ACP Integration 运行其他代理。Remote Control 将同一套代理能力延伸到 Telegram、Feishu/Lark、QQBot、Discord、WeChat iLink 等消息渠道，使本地应用里的会话和远程消息工作流能够协同运转。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 6,222 个星标 / 716 次复刻
+- 主要语言：TypeScript；许可证：Apache-2.0
+- 主题标签：agent、agent-skills、ai、ai-assistant、ai-sdk、chatgpt、claude、cross-platform、deepseek、electron
+- 仓库创建：2025-02-14T01:56:51Z
+- 最近推送：2026-08-15T13:32:01Z
+- 项目主页：[https://deepchat.thinkinai.xyz/](https://deepchat.thinkinai.xyz/)
+
+#### 最新发布与安装
+
+- 最新版本：[v1.1.0](https://github.com/ThinkInAIXYZ/deepchat/releases/tag/v1.1.0)；发布时间：2026-08-11T07:42:36Z
+- macOS 安装包：[DeepChat-1.1.0-mac-arm64.dmg](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-mac-arm64.dmg)；[DeepChat-1.1.0-mac-x64.dmg](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-mac-x64.dmg)
+- Windows 安装包：[DeepChat-1.1.0-windows-arm64.exe](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-windows-arm64.exe)；[DeepChat-1.1.0-windows-x64.exe](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-windows-x64.exe)
+
+<a id="project-detail-73"></a>
+
+### 73. [PixiEditor/PixiEditor](https://github.com/PixiEditor/PixiEditor)
+
+[↖️ 返回表格中的 #73](#project-row-73)
 
 #### 中文分析
 
@@ -1809,11 +1933,36 @@ Rio Terminal 将重点放在“到处都能运行”的现代终端体验上，�
 - macOS 安装包：[PixiEditor-2.1.2.1-universal-macos.dmg](https://github.com/PixiEditor/PixiEditor/releases/download/2.1.2.1/PixiEditor-2.1.2.1-universal-macos.dmg)
 - Windows 安装包：[PixiEditor-2.1.2.1-setup-x64-win.exe](https://github.com/PixiEditor/PixiEditor/releases/download/2.1.2.1/PixiEditor-2.1.2.1-setup-x64-win.exe)
 
-<a id="project-detail-69"></a>
+<a id="project-detail-74"></a>
 
-### 69. [dbgate/dbgate](https://github.com/dbgate/dbgate)
+### 74. [MoeKoeMusic/MoeKoeMusic](https://github.com/MoeKoeMusic/MoeKoeMusic)
 
-[↖️ 返回表格中的 #69](#project-row-69)
+[↖️ 返回表格中的 #74](#project-row-74)
+
+#### 中文分析
+
+多年积累在酷狗的收藏和难以迁移的日漫 OP，促成了 MoeKoe Music 这款强调简洁界面的酷狗第三方客户端。实际体验围绕听歌本身展开：支持酷狗账号的扫码、手机和账号登录，可显示歌词、提供每日推荐歌曲和桌面歌词，同时刻意移除社交功能；连接官方服务器，并加入每日自动领取VIP、主题色切换、Light/Dark Mode 自动切换、全局快捷键、多语言支持、MV 播放以及布局个性化设置。超级插件系统、新手引导系统与隐藏功能和彩蛋，则为基础播放器之外留出了扩展和探索空间。普通用户可直接从 Releases 下载 Windows、macOS 或 Linux 安装包；需要 WEB端安装 时，可克隆包含子模块的仓库后执行 docker compose up -d，也能通过端口 8080 和 6521 运行容器。参与开发时先执行 npm run install-all，再以 npm run dev 启动开发环境、npm run build 打包；Electron 构建命令可分别产出 Windows 的 NSIS、Linux 的 AppImage 和 macOS 双架构版本，也支持 portable、snap、deb、rpm 等目标格式。它使用 Vue.js 技术栈，并支持 PWA 与 Touch Bar，但并非酷狗官方产品，README 将用途限定为个人学习研究与技术可行性探索，并明确要求尊重音乐版权。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 6,103 个星标 / 393 次复刻
+- 主要语言：Vue；许可证：GPL-2.0
+- 主题标签：electron、kugou、linux、macos、moekoe、music、vue3、windows
+- 仓库创建：2024-11-02T06:22:01Z
+- 最近推送：2026-08-15T11:29:45Z
+- 项目主页：[https://Music.MoeKoe.cn](https://Music.MoeKoe.cn)
+
+#### 最新发布与安装
+
+- 最新版本：[v1.6.9](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/tag/v1.6.9)；发布时间：2026-07-21T02:46:57Z
+- macOS 安装包：[MoeKoe_Music_v1.6.9-arm64.dmg](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.6.9/MoeKoe_Music_v1.6.9-arm64.dmg)；[MoeKoe_Music_v1.6.9-x64.dmg](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.6.9/MoeKoe_Music_v1.6.9-x64.dmg)
+- Windows 安装包：[MoeKoe_Music_Setup_v1.6.9-ia32.exe](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.6.9/MoeKoe_Music_Setup_v1.6.9-ia32.exe)；[MoeKoe_Music_Setup_v1.6.9-x64.exe](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.6.9/MoeKoe_Music_Setup_v1.6.9-x64.exe)；[MoeKoe_Music_Setup_v1.6.9.exe](https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.6.9/MoeKoe_Music_Setup_v1.6.9.exe)
+
+<a id="project-detail-75"></a>
+
+### 75. [dbgate/dbgate](https://github.com/dbgate/dbgate)
+
+[↖️ 返回表格中的 #75](#project-row-75)
 
 #### 中文分析
 
@@ -1821,7 +1970,7 @@ Rio Terminal 将重点放在“到处都能运行”的现代终端体验上，�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 7,201 个星标 / 453 次复刻
+- 热度：近期活跃热门仓库；累计 7,214 个星标 / 453 次复刻
 - 主要语言：JavaScript；许可证：GPL-3.0
 - 主题标签：cassandra、clickhouse、cockroachdb、cosmosdb、database-gui、database-manager、duckdb、electron、firebird、firestore
 - 仓库创建：2019-12-24T14:55:59Z
@@ -1834,36 +1983,60 @@ Rio Terminal 将重点放在“到处都能运行”的现代终端体验上，�
 - macOS 安装包：[dbgate-7.2.5-mac_arm64.dmg](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-mac_arm64.dmg)；[dbgate-7.2.5-mac_universal.dmg](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-mac_universal.dmg)；[dbgate-7.2.5-mac_x64.dmg](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-mac_x64.dmg)
 - Windows 安装包：[dbgate-7.2.5-win.exe](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-win.exe)；[dbgate-7.2.5-win_arm64.exe](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-win_arm64.exe)；[dbgate-7.2.5-win_x64.exe](https://github.com/dbgate/dbgate/releases/download/v7.2.5/dbgate-7.2.5-win_x64.exe)
 
-<a id="project-detail-70"></a>
+<a id="project-detail-76"></a>
 
-### 70. [4gray/iptvnator](https://github.com/4gray/iptvnator)
+### 76. [rullerzhou-afk/clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk)
 
-[↖️ 返回表格中的 #70](#project-row-70)
+[↖️ 返回表格中的 #76](#project-row-76)
 
 #### 中文分析
 
-把本地文件或远程 URL 中的 M3U / M3U8 播放列表导入 IPTVnator 后，用户可以按分组、频道号或搜索定位直播源，并通过 XMLTV 地址补充 EPG 节目表、时间轴和多频道网格。播放既可留在可调整大小且能恢复进度的内嵌 HTML5 窗口，也可交给 MPV、VLC、IINA；桌面端还实验性地把 MPV 直接嵌入应用窗口，并提供电视回看、时移、影片与剧集下载。节目管理覆盖单播放列表及全局收藏、观看历史、继续观看、最近新增内容和全局搜索，选择启用 TMDB enrichment 后还能看到剧情、演职员、预告、评分、相似作品及演员页面。Ctrl/Cmd+K 打开 command palette，数字键可选择 M3U 频道，Space / K 控制播放暂停。应用以 Electron 和 Angular 构建，可运行于 macOS、Windows、Linux，也提供可安装 PWA；自托管时执行 docker compose -f docker/docker-compose.yml up --build -d，会同时构建 Angular PWA 与 Web 后端，由后端处理远程 M3U、Xtream 和 Stalker 请求。不过浏览器版不具备 EPG/XMLTV 面板、嵌入式 MPV、下载管理器等桌面能力。IPTVnator 本身不提供播放列表、频道或订阅，README 特别要求只从官方网站或 GitHub Releases 获取程序。
+长任务交给 AI coding agent 后，Clawd on Desk 会用桌面像素宠物实时演出其状态：收到提示时思考，工具运行时打字，subagents 活动时跳舞或杂耍，等待授权时进入 reviewing permissions，任务结束则庆祝，用户离开后还会睡觉。这样无需始终盯着终端，回来看到宠物反馈便能判断任务是否完成。内置主题有 Clawd 像素螃蟹、Calico 三花猫和 Cloudling 云宝，也支持 custom themes 以及导入 Codex Pet animation packs。它可在 Windows 11、macOS 和 Ubuntu/Linux 上运行，并连接 Claude Code、Codex CLI、Copilot CLI、Gemini CLI、Cursor Agent 等多种工具。不同 Agent 的集成路径并不完全相同：Claude Code 使用 command hooks 与 HTTP permission hooks；Codex CLI 使用 official hooks，并以 JSONL fallback 读取会话；Copilot CLI、Gemini CLI 和 Antigravity CLI 则可从 Settings → Agents 安装对应 hooks。Antigravity CLI 只同步状态，授权选择仍在 agy 自己的终端菜单完成。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 6,815 个星标 / 871 次复刻
-- 主要语言：TypeScript；许可证：MIT
-- 主题标签：chromeos、electron、epg、fair-source、iptv、iptv-m3u、iptv-player、iptv-player-application、linux、m3u
-- 仓库创建：2019-10-06T15:37:40Z
-- 最近推送：2026-08-13T20:30:09Z
-- 项目主页：[https://4gray.github.io/iptvnator/](https://4gray.github.io/iptvnator/)
+- 热度：近期活跃热门仓库；累计 5,948 个星标 / 611 次复刻
+- 主要语言：JavaScript；许可证：AGPL-3.0
+- 主题标签：claude-code、codex、copilot、cursor、desktop-pet、electron、gemini、pixel-art、svg-animation
+- 仓库创建：2026-03-18T09:04:20Z
+- 最近推送：2026-08-15T14:00:34Z
 
 #### 最新发布与安装
 
-- 最新版本：[v0.22.0](https://github.com/4gray/iptvnator/releases/tag/v0.22.0)；发布时间：2026-07-05T14:33:38Z
-- macOS 安装包：[iptvnator-0.22.0-mac-arm64.dmg](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-mac-arm64.dmg)；[iptvnator-0.22.0-mac-x64.dmg](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-mac-x64.dmg)
-- Windows 安装包：[iptvnator-0.22.0-windows-x64-setup.exe](https://github.com/4gray/iptvnator/releases/download/v0.22.0/iptvnator-0.22.0-windows-x64-setup.exe)
+- 最新版本：[v0.15.0](https://github.com/rullerzhou-afk/clawd-on-desk/releases/tag/v0.15.0)；发布时间：2026-08-13T00:31:41Z
+- macOS 安装包：[Clawd-on-Desk-0.15.0-arm64.dmg](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-0.15.0-arm64.dmg)；[Clawd-on-Desk-0.15.0-x64.dmg](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-0.15.0-x64.dmg)
+- Windows 安装包：[Clawd-on-Desk-Setup-0.15.0-arm64.exe](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-Setup-0.15.0-arm64.exe)；[Clawd-on-Desk-Setup-0.15.0-x64.exe](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-Setup-0.15.0-x64.exe)
 
-<a id="project-detail-71"></a>
+<a id="project-detail-77"></a>
 
-### 71. [hovancik/stretchly](https://github.com/hovancik/stretchly)
+### 77. [JannisX11/blockbench](https://github.com/JannisX11/blockbench)
 
-[↖️ 返回表格中的 #71](#project-row-71)
+[↖️ 返回表格中的 #77](#project-row-77)
+
+#### 中文分析
+
+从像素纹理与低多边形建模出发，Blockbench 把模型制作、纹理绘制和后续导出放进一套现代且对初学者友好的界面，同时为熟练的 3D 创作者保留丰富的自定义与高级功能。完成的模型可以导出为标准格式，用于分享、渲染、3D 打印或导入游戏引擎；Minecraft Java 和 Bedrock Edition 另有专用格式，可使用各自格式特有的能力。普通用户可直接从 blockbench.net 下载应用，开发者若想从源码启动，则需先安装 NodeJS、执行 npm install，再用 npm run dev 启动 Electron 版本，或用 npm run serve 在本地运行 Web 应用并通过 http://localhost:3000 访问。程序还支持 Javascript-based plugins，以插件扩展编辑器功能；主题也能改变界面设计。使用 Blockbench 创作的模型、纹理、动画和截图等资产归创作者自己所有。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 5,790 个星标 / 475 次复刻
+- 主要语言：JavaScript；许可证：GPL-3.0
+- 主题标签：3d、blockbench、electron、hytale、low-poly、minecraft、pixel-art
+- 仓库创建：2017-06-08T12:33:46Z
+- 最近推送：2026-08-15T20:28:17Z
+- 项目主页：[https://www.blockbench.net](https://www.blockbench.net)
+
+#### 最新发布与安装
+
+- 最新版本：[v5.1.6](https://github.com/JannisX11/blockbench/releases/tag/v5.1.6)；发布时间：2026-07-25T12:33:41Z
+- macOS 安装包：[Blockbench_arm64_5.1.6.dmg](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_arm64_5.1.6.dmg)；[Blockbench_x64_5.1.6.dmg](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_x64_5.1.6.dmg)
+- Windows 安装包：[Blockbench_5.1.6.exe](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_5.1.6.exe)；[Blockbench_5.1.6_portable.exe](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_5.1.6_portable.exe)；[Blockbench_arm64_5.1.6.exe](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_arm64_5.1.6.exe)
+
+<a id="project-detail-78"></a>
+
+### 78. [hovancik/stretchly](https://github.com/hovancik/stretchly)
+
+[↖️ 返回表格中的 #78](#project-row-78)
 
 #### 中文分析
 
@@ -1871,7 +2044,7 @@ Stretchly 在电脑工作过程中按节奏弹出休息提醒，借助 Electron 
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 6,468 个星标 / 550 次复刻
+- 热度：近期活跃热门仓库；累计 6,471 个星标 / 551 次复刻
 - 主要语言：JavaScript；许可证：BSD-2-Clause
 - 主题标签：breaks、bsd、electron、linux、longer-breaks、macos、reminder、windows
 - 仓库创建：2016-07-10T19:01:00Z
@@ -1884,11 +2057,11 @@ Stretchly 在电脑工作过程中按节奏弹出休息提醒，借助 Electron 
 - macOS 安装包：[Stretchly-1.22.1-arm64.dmg](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-1.22.1-arm64.dmg)；[Stretchly-1.22.1.dmg](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-1.22.1.dmg)
 - Windows 安装包：[Stretchly-Portable-1.22.1.exe](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-Portable-1.22.1.exe)；[Stretchly-Setup-1.22.1.exe](https://github.com/hovancik/stretchly/releases/download/v1.22.1/Stretchly-Setup-1.22.1.exe)
 
-<a id="project-detail-72"></a>
+<a id="project-detail-79"></a>
 
-### 72. [EcoPasteHub/EcoPaste](https://github.com/EcoPasteHub/EcoPaste)
+### 79. [EcoPasteHub/EcoPaste](https://github.com/EcoPasteHub/EcoPaste)
 
-[↖️ 返回表格中的 #72](#project-row-72)
+[↖️ 返回表格中的 #79](#project-row-79)
 
 #### 中文分析
 
@@ -1896,7 +2069,7 @@ EcoPaste 把剪贴板历史留在本机，并以 Rust-first Tauri architecture �
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 7,299 个星标 / 367 次复刻
+- 热度：近期活跃热门仓库；累计 7,301 个星标 / 367 次复刻
 - 主要语言：Rust；许可证：Apache-2.0
 - 主题标签：application、clipboard、clipboard-manager、cross-platform、desktop-app、desktop-application、linux、macos、rust、tauri
 - 仓库创建：2024-05-31T07:52:50Z
@@ -1909,11 +2082,11 @@ EcoPaste 把剪贴板历史留在本机，并以 Rust-first Tauri architecture �
 - macOS 安装包：[EcoPaste_1.1.0_aarch64.dmg](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_aarch64.dmg)；[EcoPaste_1.1.0_x64.dmg](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_x64.dmg)
 - Windows 安装包：[EcoPaste_1.1.0_arm64-setup.exe](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_arm64-setup.exe)；[EcoPaste_1.1.0_x64-setup.exe](https://github.com/EcoPasteHub/EcoPaste/releases/download/v1.1.0/EcoPaste_1.1.0_x64-setup.exe)
 
-<a id="project-detail-73"></a>
+<a id="project-detail-80"></a>
 
-### 73. [Sylinko/Everywhere](https://github.com/Sylinko/Everywhere)
+### 80. [Sylinko/Everywhere](https://github.com/Sylinko/Everywhere)
 
-[↖️ 返回表格中的 #73](#project-row-73)
+[↖️ 返回表格中的 #80](#project-row-80)
 
 #### 中文分析
 
@@ -1921,7 +2094,7 @@ EcoPaste 把剪贴板历史留在本机，并以 Rust-first Tauri architecture �
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 6,233 个星标 / 384 次复刻
+- 热度：近期活跃热门仓库；累计 6,236 个星标 / 384 次复刻
 - 主要语言：C#；许可证：NOASSERTION
 - 主题标签：ai、ai-agents、ai-assistant、avalonia、claude、deepseek、desktop-app、flow-state、gemini、hermes-agent
 - 仓库创建：2025-04-23T08:19:33Z
@@ -1934,86 +2107,61 @@ EcoPaste 把剪贴板历史留在本机，并以 Rust-first Tauri architecture �
 - macOS 安装包：[Everywhere-macOS-arm64-v0.8.0.pkg](https://github.com/Sylinko/Everywhere/releases/download/v0.8.0/Everywhere-macOS-arm64-v0.8.0.pkg)；[Everywhere-macOS-x64-v0.8.0.pkg](https://github.com/Sylinko/Everywhere/releases/download/v0.8.0/Everywhere-macOS-x64-v0.8.0.pkg)
 - Windows 安装包：[Everywhere-Windows-x64-Setup-v0.8.0.exe](https://github.com/Sylinko/Everywhere/releases/download/v0.8.0/Everywhere-Windows-x64-Setup-v0.8.0.exe)
 
-<a id="project-detail-74"></a>
+<a id="project-detail-81"></a>
 
-### 74. [KunAgent/Kun](https://github.com/KunAgent/Kun)
+### 81. [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr)
 
-[↖️ 返回表格中的 #74](#project-row-74)
-
-#### 中文分析
-
-Kun 把一次工作从目标、计划推进到验证和交付，并让桌面 GUI 与终端 TUI 共用同一个本地 kun serve 运行时，因此线程、审批、Todo 和后台任务不会因切换界面而中断。Code 模式围绕软件交付组织项目上下文、终端、Git / Worktree、Diff、测试与审查，同一任务还可进入 Design 画布，保留原型、设计系统及 Design → Code 上下文；Work 模式则用于编辑 Markdown、预览和分析 PDF / Office 文档、处理电子表格、从大纲制作演示文稿或使用白板，其中 Office 文件保持只读。执行过程中，Agent 会读取工作区、制定计划、调用工具、修改文件并运行验证，相关证据持续附着在任务旁，完成后可以继续、分叉、归档或重新规划。Scheduled tasks、Loops、Hooks、MCP 与 Skills 可组合重复流程，模型则通过 Provider 接入订阅、API、兼容服务或自托管方案。会话和日志默认保存在本机，但选择云端模型后，提示、附件及任务上下文仍会发送给对应 Provider。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 6,123 个星标 / 580 次复刻
-- 主要语言：TypeScript；许可证：NOASSERTION
-- 主题标签：agentic-workflow、ai-agent、ai-assistant、ai-design、automation、coding-agent、deepseek、desktop-app、electron、llm
-- 仓库创建：2026-05-21T13:22:06Z
-- 最近推送：2026-08-14T17:17:31Z
-- 项目主页：[https://www.kun-agent.com](https://www.kun-agent.com)
-
-#### 最新发布与安装
-
-- 最新版本：[v0.3.0](https://github.com/KunAgent/Kun/releases/tag/v0.3.0)；发布时间：2026-08-14T17:22:45Z
-- macOS 安装包：[Kun-0.3.0-mac-arm64.dmg](https://github.com/KunAgent/Kun/releases/download/v0.3.0/Kun-0.3.0-mac-arm64.dmg)；[Kun-0.3.0-mac-x64.dmg](https://github.com/KunAgent/Kun/releases/download/v0.3.0/Kun-0.3.0-mac-x64.dmg)
-- Windows 安装包：[Kun-0.3.0-win-x64.exe](https://github.com/KunAgent/Kun/releases/download/v0.3.0/Kun-0.3.0-win-x64.exe)
-
-<a id="project-detail-75"></a>
-
-### 75. [ThinkInAIXYZ/deepchat](https://github.com/ThinkInAIXYZ/deepchat)
-
-[↖️ 返回表格中的 #75](#project-row-75)
+[↖️ 返回表格中的 #81](#project-row-81)
 
 #### 中文分析
 
-DeepChat 将模型、工具、Skills、agent runtimes 与长时间运行的会话收进一个本地优先桌面客户端，可使用 OpenAI、Gemini、Anthropic 等云端 API，也可连接本地 Ollama。它围绕 Tape.systems philosophy 保存代理工作的过程，不只留下最终回复，还让上下文、工具调用、请求、结果及 token budgets 保持可恢复、可追踪和可检查，复杂任务中断后仍能理解发生了什么。用户可以按会话安装、导入、导出和启用可复用 Skills，通过 MCP 接入工具与数据源，也能借助 ACP Integration 运行其他代理。Remote Control 将同一套代理能力延伸到 Telegram、Feishu/Lark、QQBot、Discord、WeChat iLink 等消息渠道，使本地应用里的会话和远程消息工作流能够协同运转。
+按下 global hotkey、开口说话，OpenWhispr 会把识别结果自动粘贴到当前光标位置；另一组快捷键还能边听边译，把一种语言的口述直接转成另一种语言的文本。转写既可完全离线交给 Whisper 或 NVIDIA Parakeet，使音频不离开设备，也可选择云端处理以追求速度。它不止承担 Voice dictation：AI agent 能连接 GPT 5、Claude、Gemini、Groq、OpenRouter 或本地模型，专用 Voice agent hotkey 可把口述直接当作命令，无需唤醒词和清理步骤，还能就地编辑选中文本，并在用户主动允许时加入当前屏幕截图作为上下文。Meeting transcription 会自动识别 Zoom、Teams 和 FaceTime 通话，提供实时 speaker diarization 与 voice fingerprinting，并接入 Google、Microsoft 或 Apple Calendar；本地说话人标签还能跨会议识别声音。macOS、Windows 和 Linux 均有安装包，但 Intel Mac 因 ONNX Runtime 不再提供对应二进制文件，无法使用实时说话人识别和声纹功能，会议录制与转写仍可正常工作，笔记搜索则回退到关键词匹配。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 6,222 个星标 / 716 次复刻
-- 主要语言：TypeScript；许可证：Apache-2.0
-- 主题标签：agent、agent-skills、ai、ai-assistant、ai-sdk、chatgpt、claude、cross-platform、deepseek、electron
-- 仓库创建：2025-02-14T01:56:51Z
-- 最近推送：2026-08-14T11:22:20Z
-- 项目主页：[https://deepchat.thinkinai.xyz/](https://deepchat.thinkinai.xyz/)
+- 热度：近期活跃热门仓库；累计 5,493 个星标 / 772 次复刻
+- 主要语言：JavaScript；许可证：MIT
+- 主题标签：ai、anthropic、cross-platform、gemini、groq、linux、macos、nvidia、open-source、openai
+- 仓库创建：2025-06-19T00:58:14Z
+- 最近推送：2026-08-15T22:59:09Z
+- 项目主页：[https://openwhispr.com](https://openwhispr.com)
 
 #### 最新发布与安装
 
-- 最新版本：[v1.1.0](https://github.com/ThinkInAIXYZ/deepchat/releases/tag/v1.1.0)；发布时间：2026-08-11T07:42:36Z
-- macOS 安装包：[DeepChat-1.1.0-mac-arm64.dmg](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-mac-arm64.dmg)；[DeepChat-1.1.0-mac-x64.dmg](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-mac-x64.dmg)
-- Windows 安装包：[DeepChat-1.1.0-windows-arm64.exe](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-windows-arm64.exe)；[DeepChat-1.1.0-windows-x64.exe](https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.0/DeepChat-1.1.0-windows-x64.exe)
+- 最新版本：[v1.8.3](https://github.com/OpenWhispr/openwhispr/releases/tag/v1.8.3)；发布时间：2026-08-13T04:31:32Z
+- macOS 安装包：[OpenWhispr-1.8.3-arm64.dmg](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3-arm64.dmg)；[OpenWhispr-1.8.3.dmg](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3.dmg)
+- Windows 安装包：[OpenWhispr-1.8.3.exe](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3.exe)；[OpenWhispr-Setup-1.8.3.exe](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-Setup-1.8.3.exe)
 
-<a id="project-detail-76"></a>
+<a id="project-detail-82"></a>
 
-### 76. [JannisX11/blockbench](https://github.com/JannisX11/blockbench)
+### 82. [altair-graphql/altair](https://github.com/altair-graphql/altair)
 
-[↖️ 返回表格中的 #76](#project-row-76)
+[↖️ 返回表格中的 #82](#project-row-82)
 
 #### 中文分析
 
-从像素纹理与低多边形建模出发，Blockbench 把模型制作、纹理绘制和后续导出放进一套现代且对初学者友好的界面，同时为熟练的 3D 创作者保留丰富的自定义与高级功能。完成的模型可以导出为标准格式，用于分享、渲染、3D 打印或导入游戏引擎；Minecraft Java 和 Bedrock Edition 另有专用格式，可使用各自格式特有的能力。普通用户可直接从 blockbench.net 下载应用，开发者若想从源码启动，则需先安装 NodeJS、执行 npm install，再用 npm run dev 启动 Electron 版本，或用 npm run serve 在本地运行 Web 应用并通过 http://localhost:3000 访问。程序还支持 Javascript-based plugins，以插件扩展编辑器功能；主题也能改变界面设计。使用 Blockbench 创作的模型、纹理、动画和截图等资产归创作者自己所有。
+调试 GraphQL 查询和实现时，Altair GraphQL Client 提供的是一套跨平台的 GraphQL Client IDE，把查询调试所需的工作集中到统一客户端中，让使用者把精力放在查询与实现本身。README 将其定位为兼顾外观与功能丰富度的工具，并把 altairgraphql.dev 作为了解产品和进入 Documentation 的主要入口；初次使用者应从文档开始，以掌握客户端的具体操作。仓库也说明了多种部署去向：根目录的 Dockerfile 可用于构建 docker image，此外列出了 Digitalocean、Vercel 与 Render 相关部署方式，便于按现有环境选择承载平台。项目对社区参与的说明较集中：求助方式由 Community 页面承接，贡献者可查阅专门的 contributing 与 Development 资料；若希望参与界面文本本地化，则可进入独立的翻译站点协助 translations。README 还通过 Open Collective 展示 Primary Sponsor、Gold Sponsor、Bronze Sponsor 等赞助层级，为公司使用者和社区支持者提供持续资助项目的渠道。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 5,785 个星标 / 474 次复刻
-- 主要语言：JavaScript；许可证：GPL-3.0
-- 主题标签：3d、blockbench、electron、hytale、low-poly、minecraft、pixel-art
-- 仓库创建：2017-06-08T12:33:46Z
-- 最近推送：2026-08-14T22:57:55Z
-- 项目主页：[https://www.blockbench.net](https://www.blockbench.net)
+- 热度：近期活跃热门仓库；累计 5,426 个星标 / 403 次复刻
+- 主要语言：TypeScript；许可证：MIT
+- 主题标签：altair、angular、chrome-extension、desktop-apps、electron、express-middleware、fragments、graphiql、graphql、graphql-client
+- 仓库创建：2017-03-25T21:08:30Z
+- 最近推送：2026-08-16T00:03:00Z
+- 项目主页：[https://altairgraphql.dev](https://altairgraphql.dev)
 
 #### 最新发布与安装
 
-- 最新版本：[v5.1.6](https://github.com/JannisX11/blockbench/releases/tag/v5.1.6)；发布时间：2026-07-25T12:33:41Z
-- macOS 安装包：[Blockbench_arm64_5.1.6.dmg](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_arm64_5.1.6.dmg)；[Blockbench_x64_5.1.6.dmg](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_x64_5.1.6.dmg)
-- Windows 安装包：[Blockbench_5.1.6.exe](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_5.1.6.exe)；[Blockbench_5.1.6_portable.exe](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_5.1.6_portable.exe)；[Blockbench_arm64_5.1.6.exe](https://github.com/JannisX11/blockbench/releases/download/v5.1.6/Blockbench_arm64_5.1.6.exe)
+- 最新版本：[v8.5.7](https://github.com/altair-graphql/altair/releases/tag/v8.5.7)；发布时间：2026-06-06T09:15:30Z
+- macOS 安装包：[altair_8.5.7_arm64_mac.dmg](https://github.com/altair-graphql/altair/releases/download/v8.5.7/altair_8.5.7_arm64_mac.dmg)；[altair_8.5.7_x64_mac.dmg](https://github.com/altair-graphql/altair/releases/download/v8.5.7/altair_8.5.7_x64_mac.dmg)
+- Windows 安装包：[altair_8.5.7_x64_win.exe](https://github.com/altair-graphql/altair/releases/download/v8.5.7/altair_8.5.7_x64_win.exe)
 
-<a id="project-detail-77"></a>
+<a id="project-detail-83"></a>
 
-### 77. [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI)
+### 83. [netease-youdao/LobsterAI](https://github.com/netease-youdao/LobsterAI)
 
-[↖️ 返回表格中的 #77](#project-row-77)
+[↖️ 返回表格中的 #83](#project-row-83)
 
 #### 中文分析
 
@@ -2021,7 +2169,7 @@ LobsterAI 将长时间运行的 Agent 工作放进 Desktop Cowork Sessions：任
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 5,890 个星标 / 932 次复刻
+- 热度：近期活跃热门仓库；累计 5,891 个星标 / 932 次复刻
 - 主要语言：TypeScript；许可证：MIT
 - 主题标签：agent、ai-agent、ai-assistant、automation、autonomous-agents、chatbot、copilot、cross-platform、desktop-app、electron
 - 仓库创建：2026-02-12T09:56:20Z
@@ -2034,35 +2182,36 @@ LobsterAI 将长时间运行的 Agent 工作放进 Desktop Cowork Sessions：任
 - macOS 安装包：[LobsterAI--mac-arm64.dmg](https://github.com/netease-youdao/LobsterAI/releases/download/2026.8.14/LobsterAI--mac-arm64.dmg)；[LobsterAI--mac-x64.dmg](https://github.com/netease-youdao/LobsterAI/releases/download/2026.8.14/LobsterAI--mac-x64.dmg)
 - Windows 安装包：[LobsterAI--win-x64.exe](https://github.com/netease-youdao/LobsterAI/releases/download/2026.8.14/LobsterAI--win-x64.exe)
 
-<a id="project-detail-78"></a>
+<a id="project-detail-84"></a>
 
-### 78. [rullerzhou-afk/clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk)
+### 84. [generalaction/emdash](https://github.com/generalaction/emdash)
 
-[↖️ 返回表格中的 #78](#project-row-78)
+[↖️ 返回表格中的 #84](#project-row-84)
 
 #### 中文分析
 
-长任务交给 AI coding agent 后，Clawd on Desk 会用桌面像素宠物实时演出其状态：收到提示时思考，工具运行时打字，subagents 活动时跳舞或杂耍，等待授权时进入 reviewing permissions，任务结束则庆祝，用户离开后还会睡觉。这样无需始终盯着终端，回来看到宠物反馈便能判断任务是否完成。内置主题有 Clawd 像素螃蟹、Calico 三花猫和 Cloudling 云宝，也支持 custom themes 以及导入 Codex Pet animation packs。它可在 Windows 11、macOS 和 Ubuntu/Linux 上运行，并连接 Claude Code、Codex CLI、Copilot CLI、Gemini CLI、Cursor Agent 等多种工具。不同 Agent 的集成路径并不完全相同：Claude Code 使用 command hooks 与 HTTP permission hooks；Codex CLI 使用 official hooks，并以 JSONL fallback 读取会话；Copilot CLI、Gemini CLI 和 Antigravity CLI 则可从 Settings → Agents 安装对应 hooks。Antigravity CLI 只同步状态，授权选择仍在 agy 自己的终端菜单完成。
+把多个 AI 编码任务放进同一个桌面工作区，是 Emdash 最直接的使用方式：用户可以同时启动 Claude Code、Codex、OpenCode、Amp 等已安装的 CLI agents，而不必来回管理终端。每项任务都会获得独立的 Git worktree 和分支，因此不同代理可以并行尝试修复或功能方案；完成后再集中查看 diff、创建 pull requests、检查 CI checks，并合并满意的结果。任务来源也不局限于手工输入，Linear、GitHub、Jira、GitLab、Asana 等平台的 issue 或 ticket 都能送入代理。Emdash 会自动检测本机的 provider CLI；对于支持 lifecycle hook 的代理，它会在用户级配置中加入带标记的 hook，以跟踪状态、通知和可恢复会话，而这些 hook 在 Emdash 会话之外不会产生动作。除了本地项目，同一套并行流程还能通过 SSH/SFTP 用于远程代码库，并支持 SSH agent、密钥和密码认证，凭据保存在操作系统 keychain 中。应用采用 local first 思路，状态存入本地 SQLite 数据库；macOS 用户可通过 brew install cask emdash 安装，Windows 和 Linux 则提供对应桌面构建。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 5,939 个星标 / 609 次复刻
-- 主要语言：JavaScript；许可证：AGPL-3.0
-- 主题标签：claude-code、codex、copilot、cursor、desktop-pet、electron、gemini、pixel-art、svg-animation
-- 仓库创建：2026-03-18T09:04:20Z
-- 最近推送：2026-08-14T10:16:11Z
+- 热度：近期活跃热门仓库；累计 5,413 个星标 / 560 次复刻
+- 主要语言：TypeScript；许可证：Apache-2.0
+- 主题标签：agenticdevelopment、agenticdevelopmentenvironment、ai、claude-code、cli、coding-agents、codingagents、containerization、docker、gitworktrees
+- 仓库创建：2025-08-28T07:19:57Z
+- 最近推送：2026-08-15T14:39:33Z
+- 项目主页：[https://emdash.com](https://emdash.com)
 
 #### 最新发布与安装
 
-- 最新版本：[v0.15.0](https://github.com/rullerzhou-afk/clawd-on-desk/releases/tag/v0.15.0)；发布时间：2026-08-13T00:31:41Z
-- macOS 安装包：[Clawd-on-Desk-0.15.0-arm64.dmg](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-0.15.0-arm64.dmg)；[Clawd-on-Desk-0.15.0-x64.dmg](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-0.15.0-x64.dmg)
-- Windows 安装包：[Clawd-on-Desk-Setup-0.15.0-arm64.exe](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-Setup-0.15.0-arm64.exe)；[Clawd-on-Desk-Setup-0.15.0-x64.exe](https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.15.0/Clawd-on-Desk-Setup-0.15.0-x64.exe)
+- 最新版本：[v1.1.40](https://github.com/generalaction/emdash/releases/tag/v1.1.40)；发布时间：2026-07-17T21:35:18Z
+- macOS 安装包：[emdash-arm64.dmg](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-arm64.dmg)；[emdash-x64.dmg](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.dmg)
+- Windows 安装包：[emdash-x64.exe](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.exe)；[emdash-x64.msi](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.msi)
 
-<a id="project-detail-79"></a>
+<a id="project-detail-85"></a>
 
-### 79. [purocean/yn](https://github.com/purocean/yn)
+### 85. [purocean/yn](https://github.com/purocean/yn)
 
-[↖️ 返回表格中的 #79](#project-row-79)
+[↖️ 返回表格中的 #85](#project-row-85)
 
 #### 中文分析
 
@@ -2070,7 +2219,7 @@ Yank Note 把本地 Markdown 文件作为数据基础，却在编辑器内部叠
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 6,721 个星标 / 927 次复刻
+- 热度：近期活跃热门仓库；累计 6,722 个星标 / 926 次复刻
 - 主要语言：TypeScript；许可证：AGPL-3.0
 - 主题标签：agent、chatgpt、deepseek、drawio、editor、electron、gemini、koa2、markdown、markdown-editor
 - 仓库创建：2018-01-29T05:30:00Z
@@ -2083,136 +2232,61 @@ Yank Note 把本地 Markdown 文件作为数据基础，却在编辑器内部叠
 - macOS 安装包：[Yank-Note-mac-arm64-3.92.1.dmg](https://github.com/purocean/yn/releases/download/v3.92.1/Yank-Note-mac-arm64-3.92.1.dmg)；[Yank-Note-mac-x64-3.92.1.dmg](https://github.com/purocean/yn/releases/download/v3.92.1/Yank-Note-mac-x64-3.92.1.dmg)
 - Windows 安装包：[Yank-Note-win-x64-3.92.1.exe](https://github.com/purocean/yn/releases/download/v3.92.1/Yank-Note-win-x64-3.92.1.exe)
 
-<a id="project-detail-80"></a>
+<a id="project-detail-86"></a>
 
-### 80. [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr)
+### 86. [lightningpixel/modly](https://github.com/lightningpixel/modly)
 
-[↖️ 返回表格中的 #80](#project-row-80)
-
-#### 中文分析
-
-按下 global hotkey、开口说话，OpenWhispr 会把识别结果自动粘贴到当前光标位置；另一组快捷键还能边听边译，把一种语言的口述直接转成另一种语言的文本。转写既可完全离线交给 Whisper 或 NVIDIA Parakeet，使音频不离开设备，也可选择云端处理以追求速度。它不止承担 Voice dictation：AI agent 能连接 GPT 5、Claude、Gemini、Groq、OpenRouter 或本地模型，专用 Voice agent hotkey 可把口述直接当作命令，无需唤醒词和清理步骤，还能就地编辑选中文本，并在用户主动允许时加入当前屏幕截图作为上下文。Meeting transcription 会自动识别 Zoom、Teams 和 FaceTime 通话，提供实时 speaker diarization 与 voice fingerprinting，并接入 Google、Microsoft 或 Apple Calendar；本地说话人标签还能跨会议识别声音。macOS、Windows 和 Linux 均有安装包，但 Intel Mac 因 ONNX Runtime 不再提供对应二进制文件，无法使用实时说话人识别和声纹功能，会议录制与转写仍可正常工作，笔记搜索则回退到关键词匹配。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 5,474 个星标 / 764 次复刻
-- 主要语言：JavaScript；许可证：MIT
-- 主题标签：ai、anthropic、cross-platform、gemini、groq、linux、macos、nvidia、open-source、openai
-- 仓库创建：2025-06-19T00:58:14Z
-- 最近推送：2026-08-14T23:58:32Z
-- 项目主页：[https://openwhispr.com](https://openwhispr.com)
-
-#### 最新发布与安装
-
-- 最新版本：[v1.8.3](https://github.com/OpenWhispr/openwhispr/releases/tag/v1.8.3)；发布时间：2026-08-13T04:31:32Z
-- macOS 安装包：[OpenWhispr-1.8.3-arm64.dmg](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3-arm64.dmg)；[OpenWhispr-1.8.3.dmg](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3.dmg)
-- Windows 安装包：[OpenWhispr-1.8.3.exe](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-1.8.3.exe)；[OpenWhispr-Setup-1.8.3.exe](https://github.com/OpenWhispr/openwhispr/releases/download/v1.8.3/OpenWhispr-Setup-1.8.3.exe)
-
-<a id="project-detail-81"></a>
-
-### 81. [HuLaSpark/HuLa](https://github.com/HuLaSpark/HuLa)
-
-[↖️ 返回表格中的 #81](#project-row-81)
+[↖️ 返回表格中的 #86](#project-row-86)
 
 #### 中文分析
 
-从账号登录、好友关系到语音视频和桌面通知，HuLa 已把即时通讯产品的主要交互串成完整客户端体验。用户可以进行一对一私聊和群组聊天，使用消息撤回、@提醒、回复、已读状态、表情包、链接预览卡片、点赞及历史记录；社交侧提供好友搜索、群组管理、在线状态、屏蔽免打扰、消息转发、群公告、位置发送与扫码进群。桌面体验还延伸到多窗口管理、系统托盘通知、截图功能、全局快捷键、独立媒体查看器、七牛云文件上传和自动更新，并配有深浅色及皮肤主题、i18n 支持和 AI 聊天助手。技术上以 Tauri 承载跨平台桌面与移动应用，用 Vue 3 构建响应式界面，Vite 7 负责开发与生产构建，TypeScript 提供类型约束；支持 Windows、macOS、Linux、iOS 和 Android，Web 端暂不直接支持。参与开发时可依次执行 git clone、cd HuLa、pnpm install 和 pnpm run tauri:dev，本地完成后用 pnpm run tauri:build 生成生产版本。macOS 下载包若受隔离属性影响，README 还给出了 xattr 命令处理证书与“安装包已损坏”提示。
+把一张照片转成可继续处理的 3D mesh，是 Modly Local 贯穿始终的工作主线：开源 AI 模型完全在本机 GPU 上运行，桌面端覆盖 Windows、Linux 与 Apple Silicon macOS，可从 Releases page 获取安装包，也能克隆仓库后依次安装 JS dependencies、配置 Python backend，再以开发模式启动和测试。生成之外，工作区还允许对 imported meshes 执行 smoothing 和 decimation，并将优化结果写回当前 workspace。它尤其重视流程编辑的连续性：运行前会校验 workflow wiring，发现 invalid graphs 时保留现有图与 mesh 视图，通过 inline/toast warnings 提示，而不是直接丢弃工作状态。扩展体系则把模型和处理过程拆成外部 GitHub 仓库，每个扩展携带 manifest.json 及对应类型所需的运行入口；官方选择涵盖 Hunyuan3D 2 Mini、TripoSG 与 Trellis2 GGUF，用户可从 Models page 安装，按需替换或增加本地生成后端。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 7,567 个星标 / 1,023 次复刻
-- 主要语言：Vue；许可证：Apache-2.0
-- 主题标签：chatbot、cross-platform、cross-platform-app、macos、mobile、rust、tauri、tsx、vue3、webview
-- 仓库创建：2024-01-16T00:24:53Z
-- 最近推送：2026-08-11T06:44:01Z
-- 项目主页：[https://hulaspark.com](https://hulaspark.com)
-
-#### 最新发布与安装
-
-- 最新版本：[v3.0.9](https://github.com/HuLaSpark/HuLa/releases/tag/v3.0.9)；发布时间：2026-01-19T08:39:04Z
-- macOS 安装包：[HuLa_3.0.9_aarch64.dmg](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_aarch64.dmg)；[HuLa_3.0.9_x64.dmg](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64.dmg)
-- Windows 安装包：[HuLa_3.0.9_x64-setup.exe](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64-setup.exe)；[HuLa_3.0.9_x64_zh-CN.msi](https://github.com/HuLaSpark/HuLa/releases/download/v3.0.9/HuLa_3.0.9_x64_zh-CN.msi)
-
-<a id="project-detail-82"></a>
-
-### 82. [generalaction/emdash](https://github.com/generalaction/emdash)
-
-[↖️ 返回表格中的 #82](#project-row-82)
-
-#### 中文分析
-
-把多个 AI 编码任务放进同一个桌面工作区，是 Emdash 最直接的使用方式：用户可以同时启动 Claude Code、Codex、OpenCode、Amp 等已安装的 CLI agents，而不必来回管理终端。每项任务都会获得独立的 Git worktree 和分支，因此不同代理可以并行尝试修复或功能方案；完成后再集中查看 diff、创建 pull requests、检查 CI checks，并合并满意的结果。任务来源也不局限于手工输入，Linear、GitHub、Jira、GitLab、Asana 等平台的 issue 或 ticket 都能送入代理。Emdash 会自动检测本机的 provider CLI；对于支持 lifecycle hook 的代理，它会在用户级配置中加入带标记的 hook，以跟踪状态、通知和可恢复会话，而这些 hook 在 Emdash 会话之外不会产生动作。除了本地项目，同一套并行流程还能通过 SSH/SFTP 用于远程代码库，并支持 SSH agent、密钥和密码认证，凭据保存在操作系统 keychain 中。应用采用 local first 思路，状态存入本地 SQLite 数据库；macOS 用户可通过 brew install cask emdash 安装，Windows 和 Linux 则提供对应桌面构建。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 5,407 个星标 / 559 次复刻
-- 主要语言：TypeScript；许可证：Apache-2.0
-- 主题标签：agenticdevelopment、agenticdevelopmentenvironment、ai、claude-code、cli、coding-agents、codingagents、containerization、docker、gitworktrees
-- 仓库创建：2025-08-28T07:19:57Z
-- 最近推送：2026-08-14T16:23:47Z
-- 项目主页：[https://emdash.com](https://emdash.com)
-
-#### 最新发布与安装
-
-- 最新版本：[v1.1.40](https://github.com/generalaction/emdash/releases/tag/v1.1.40)；发布时间：2026-07-17T21:35:18Z
-- macOS 安装包：[emdash-arm64.dmg](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-arm64.dmg)；[emdash-x64.dmg](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.dmg)
-- Windows 安装包：[emdash-x64.exe](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.exe)；[emdash-x64.msi](https://github.com/generalaction/emdash/releases/download/v1.1.40/emdash-x64.msi)
-
-<a id="project-detail-83"></a>
-
-### 83. [op7418/CodePilot](https://github.com/op7418/CodePilot)
-
-[↖️ 返回表格中的 #83](#project-row-83)
-
-#### 中文分析
-
-CodePilot 把多模型助手、长期工作记忆和可扩展工具放进同一个桌面会话。它预置 17+ AI providers，既能直连 Anthropic、OpenRouter，也支持 AWS Bedrock、Google Vertex AI、国内模型平台、Ollama 与 LiteLLM；对话途中可以切换提供商和模型而不丢失上下文，自定义端点则兼容 Anthropic 或 OpenAI 协议。Assistant Workspace 通过 persona files、persistent memory、onboarding flows 和 daily check ins 逐步适应用户习惯；Generative UI 能在应用内即时渲染仪表盘、图表和交互组件。MCP + Skills 支持 stdio / sse / http 服务及运行状态监控，也可安装可复用技能。Remote Bridge 把会话连接到 Telegram、Feishu、Discord、QQ 和 WeChat，方便从手机发消息；此外还有批量生成与整理图片的 Media Studio，以及可用 cron 表达式或时间间隔配置的 Task Scheduler。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 6,392 个星标 / 690 次复刻
+- 热度：近期活跃热门仓库；累计 6,120 个星标 / 611 次复刻
 - 主要语言：TypeScript；许可证：NOASSERTION
-- 主题标签：ai、anthropic、claude、claude-code、desktop-app、electron、gui、nextjs
-- 仓库创建：2026-02-06T12:38:55Z
-- 最近推送：2026-08-12T16:33:43Z
-- 项目主页：[https://www.codepilot.sh/](https://www.codepilot.sh/)
+- 主题标签：3d、ai-local、ai-tools、desktop-app、modly、open-source、self-hosted
+- 仓库创建：2026-03-17T18:02:35Z
+- 最近推送：2026-08-13T14:38:25Z
+- 项目主页：[https://modly3d.app](https://modly3d.app)
 
 #### 最新发布与安装
 
-- 最新版本：[v0.66.2](https://github.com/op7418/CodePilot/releases/tag/v0.66.2)；发布时间：2026-08-12T16:32:00Z
-- macOS 安装包：[CodePilot-0.66.2-arm64.dmg](https://github.com/op7418/CodePilot/releases/download/v0.66.2/CodePilot-0.66.2-arm64.dmg)；[CodePilot-0.66.2-x64.dmg](https://github.com/op7418/CodePilot/releases/download/v0.66.2/CodePilot-0.66.2-x64.dmg)
-- Windows 安装包：[CodePilot.Setup.0.66.2.exe](https://github.com/op7418/CodePilot/releases/download/v0.66.2/CodePilot.Setup.0.66.2.exe)
+- 最新版本：[v0.4.1](https://github.com/lightningpixel/modly/releases/tag/v0.4.1)；发布时间：2026-07-16T16:25:23Z
+- macOS 安装包：[Modly-0.4.1-arm64.dmg](https://github.com/lightningpixel/modly/releases/download/v0.4.1/Modly-0.4.1-arm64.dmg)
+- Windows 安装包：[Modly-Setup-0.4.1.exe](https://github.com/lightningpixel/modly/releases/download/v0.4.1/Modly-Setup-0.4.1.exe)
 
-<a id="project-detail-84"></a>
+<a id="project-detail-87"></a>
 
-### 84. [IsmaelMartinez/teams-for-linux](https://github.com/IsmaelMartinez/teams-for-linux)
+### 87. [IsmaelMartinez/teams-for-linux](https://github.com/IsmaelMartinez/teams-for-linux)
 
-[↖️ 返回表格中的 #84](#project-row-84)
+[↖️ 返回表格中的 #87](#project-row-87)
 
 #### 中文分析
 
-Teams for Linux 将 Teams web version 包装成可直接启动的 Linux 桌面应用，并补上浏览器页面欠缺的系统级衔接：System notifications、System tray integration、Custom backgrounds & themes、Screen sharing support，以及可同时运行工作与个人账号的 Multiple account profiles。安装路径覆盖专用 Debian/DEB 与 RHEL/Fedora/RPM 仓库，也可从 GitHub Releases 下载 AppImage、deb、rpm、snap 或 tar.gz；安装完成后执行 teams-for-linux 即可启动，需要个性化时再创建 ~/.config/teams-for-linux/config.json。完整文档分别讲解安装、配置、故障排查、多配置档案、视频背景和隐私数据处理。它仍受 Teams 网页版能力边界约束，也不隶属于 Microsoft。为了访问 Teams DOM，Electron 的 contextIsolation 和 sandbox 被关闭，因此 README 把隔离职责交给系统层：Flatpak 提供内置隔离，Snap packages 带应用约束与自动更新，也可选 Firejail、AppArmor/SELinux。这样的取舍保留了网页 DOM 集成所需的完整功能，同时让用户按发行版和安全需求选择外部沙箱。
+Teams for Linux 将 Microsoft Teams 网页版包装成更贴近 Linux 桌面的独立应用，补上 system notifications、system tray integration、custom backgrounds、themes、screen sharing 和 multiple account profiles 等系统侧体验。安装可以走专用 Debian/DEB、RHEL/Fedora/RPM 仓库，也有 AUR、Pacstall、Snap Store 等发行渠道；手动下载则提供 AppImage、deb、rpm、snap、tar.gz，README 还建议 AppImage 用户借助 AppImageLauncher 获得更好的桌面集成。装好后运行 teams for linux 即可启动，需要定制时可创建 ~/.config/teams-for-linux/config.json。多账户配置、视频背景、完整配置项和故障处理均由 Complete Documentation 继续说明。它是 independent project，并不隶属于 Microsoft，因此部分能力仍会受到 Teams web app 本身的限制。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 4,933 个星标 / 373 次复刻
+- 热度：近期活跃热门仓库；累计 4,934 个星标 / 373 次复刻
 - 主要语言：JavaScript；许可证：GPL-3.0
 - 主题标签：electron、linux、microsoft、teams
 - 仓库创建：2018-10-03T20:35:27Z
-- 最近推送：2026-08-14T22:35:16Z
+- 最近推送：2026-08-15T19:43:02Z
 - 项目主页：[https://ismaelmartinez.github.io/teams-for-linux/](https://ismaelmartinez.github.io/teams-for-linux/)
 
 #### 最新发布与安装
 
-- 最新版本：[v2.14.1](https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.14.1)；发布时间：2026-07-27T13:16:00Z
-- macOS 安装包：[teams-for-linux-2.14.1.dmg](https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.14.1/teams-for-linux-2.14.1.dmg)
-- Windows 安装包：[teams-for-linux-Setup-2.14.1.exe](https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.14.1/teams-for-linux-Setup-2.14.1.exe)
+- 最新版本：[v2.15.0](https://github.com/IsmaelMartinez/teams-for-linux/releases/tag/v2.15.0)；发布时间：2026-08-07T16:42:08Z
+- macOS 安装包：[teams-for-linux-2.15.0.dmg](https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.15.0/teams-for-linux-2.15.0.dmg)
+- Windows 安装包：[teams-for-linux-Setup-2.15.0.exe](https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.15.0/teams-for-linux-Setup-2.15.0.exe)
 
-<a id="project-detail-85"></a>
+<a id="project-detail-88"></a>
 
-### 85. [binaricat/Netcatty](https://github.com/binaricat/Netcatty)
+### 88. [binaricat/Netcatty](https://github.com/binaricat/Netcatty)
 
-[↖️ 返回表格中的 #85](#project-row-85)
+[↖️ 返回表格中的 #88](#project-row-88)
 
 #### 中文分析
 
@@ -2220,11 +2294,11 @@ Netcatty 把 SSH Client、SFTP Browser 与 Terminal Manager 集中在一个由 E
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 4,980 个星标 / 446 次复刻
+- 热度：近期活跃热门仓库；累计 5,091 个星标 / 450 次复刻
 - 主要语言：TypeScript；许可证：GPL-3.0
 - 主题标签：electron、electron-app、radix-ui、react、sftp-client、ssh、ssh-client、terminal、terminal-emulator、xterm
 - 仓库创建：2025-12-06T19:22:10Z
-- 最近推送：2026-08-14T19:48:39Z
+- 最近推送：2026-08-15T05:09:49Z
 - 项目主页：[https://netcatty.app](https://netcatty.app)
 
 #### 最新发布与安装
@@ -2233,11 +2307,61 @@ Netcatty 把 SSH Client、SFTP Browser 与 Terminal Manager 集中在一个由 E
 - macOS 安装包：[Netcatty-1.1.80-mac-arm64.dmg](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-mac-arm64.dmg)；[Netcatty-1.1.80-mac-x64.dmg](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-mac-x64.dmg)
 - Windows 安装包：[Netcatty-1.1.80-portable-win-x64.exe](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-portable-win-x64.exe)；[Netcatty-1.1.80-win-x64.exe](https://github.com/binaricat/Netcatty/releases/download/v1.1.80/Netcatty-1.1.80-win-x64.exe)
 
-<a id="project-detail-86"></a>
+<a id="project-detail-89"></a>
 
-### 86. [algerkong/AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer)
+### 89. [domcyrus/rustnet](https://github.com/domcyrus/rustnet)
 
-[↖️ 返回表格中的 #86](#project-row-86)
+[↖️ 返回表格中的 #89](#project-row-89)
+
+#### 中文分析
+
+终端里启动 RustNet，看到的不只是 IP 和端口列表，而是每条实时 TCP、UDP、QUIC 连接所属的进程、PID、用户、父进程链、协议与流量状态。Linux 默认借助 eBPF 做进程归属，macOS 使用 PKTAP，Windows 使用 ETW 并自动回退到 IP Helper，FreeBSD 则调用原生接口；Linux 上 eBPF 无法加载或权限不足时，还会自动切换到 procfs 扫描。内置 deep packet inspection 能辨认 HTTP、TLS/SNI、DNS、SSH、MQTT、BitTorrent、STUN 等协议，无须外部分析器；rustnet --pcapng-export capture.pcapng 可生成带进程、方向、DPI/SNI 和 GeoIP 注释的 PCAPNG，直接交给 Wireshark 查看。TUI 支持 process:、sni:、proto: 等 Vim/fzf 风格过滤，按 t 保留已关闭连接，Activity 页则按 Egress 或 Ingress 排列进程，便于追查异常上传及其远端对象。捕包通常需要 sudo rustnet，也可在 Linux 配置 capnetraw、capbpf、capperfmon 后免 sudo 运行。权限会在 libpcap 初始化后立即降低，并分别利用 Landlock、Seatbelt 或 Windows 令牌与 job object 约束进程；GeoIP 查询使用本地 MaxMind GeoLite2，不发起网络请求。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 4,853 个星标 / 223 次复刻
+- 主要语言：Rust；许可证：Apache-2.0
+- 主题标签：cli、dpi、ebpf、freebsd、geoip、landlock、linux、macos、netstat-alternative、network-monitoring
+- 仓库创建：2025-04-27T14:29:47Z
+- 最近推送：2026-08-15T14:59:25Z
+- 项目主页：[https://github.com/domcyrus/rustnet#quick-start](https://github.com/domcyrus/rustnet#quick-start)
+
+#### 最新发布与安装
+
+- 最新版本：[v1.5.0](https://github.com/domcyrus/rustnet/releases/tag/v1.5.0)；发布时间：2026-07-21T18:07:10Z
+- macOS 安装包：[Rustnet_macOS_AppleSilicon.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_macOS_AppleSilicon.dmg)；[Rustnet_macOS_Intel.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_macOS_Intel.dmg)
+- Windows 安装包：[Rustnet_Windows_32-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_Windows_32-bit.msi)；[Rustnet_Windows_64-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_Windows_64-bit.msi)
+
+<a id="project-detail-90"></a>
+
+### 90. [caamer20/Telegram-Drive](https://github.com/caamer20/Telegram-Drive)
+
+[↖️ 返回表格中的 #90](#project-row-90)
+
+#### 中文分析
+
+Telegram Drive 在 Saved Messages 和 Telegram channels 之上铺设桌面式文件工作区：Saved Messages 充当主页，由应用创建或选择的频道可以显示成文件夹，用户使用自己的 API credentials 直接连接 Telegram。界面提供 grid 和 list views、大目录 virtualized rendering、搜索排序、多选、范围选择及批量操作，并支持上传、下载、重命名、移动、复制、删除和内部 drag and drop。整文件夹上传时可先打包 ZIP，remote URL uploads 则带进度、取消、重试，并在源服务器允许时使用 resumable range；persistent transfer queues 和紧凑的 transfer center 会持续呈现传输状态。图片与媒体可通过 lazy loading 缩略图和内存、磁盘 preview caches 加速重复查看，另有可选 encrypted transfer mode、分享工具及 local REST API。存储并非字面意义上的无限：文件仍受 Telegram 账户、服务和单文件限制，当前策略把单个对象限制在约 2,000,000,000 bytes，加密封装还会进一步压缩明文上限。
+
+#### 项目概况
+
+- 热度：近期活跃热门仓库；累计 4,733 个星标 / 695 次复刻
+- 主要语言：TypeScript；许可证：未标注
+- 主题标签：open-source、react、rust、tauri、telegram、telegramapi、typescript
+- 仓库创建：2026-01-23T20:19:39Z
+- 最近推送：2026-08-15T21:00:18Z
+- 项目主页：[https://www.cameronamer.com](https://www.cameronamer.com)
+
+#### 最新发布与安装
+
+- 最新版本：[v2.5.2](https://github.com/caamer20/Telegram-Drive/releases/tag/v2.5.2)；发布时间：2026-08-15T21:18:12Z
+- macOS 安装包：[Telegram.Drive_2.5.2_aarch64.dmg](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.2/Telegram.Drive_2.5.2_aarch64.dmg)；[Telegram.Drive_2.5.2_x64.dmg](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.2/Telegram.Drive_2.5.2_x64.dmg)
+- Windows 安装包：[Telegram.Drive_2.5.2_x64-setup.exe](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.2/Telegram.Drive_2.5.2_x64-setup.exe)
+
+<a id="project-detail-91"></a>
+
+### 91. [algerkong/AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer)
+
+[↖️ 返回表格中的 #91](#project-row-91)
 
 #### 中文分析
 
@@ -2245,7 +2369,7 @@ Netcatty 把 SSH Client、SFTP Browser 与 Terminal Manager 集中在一个由 E
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 16,407 个星标 / 1,332 次复刻
+- 热度：近期活跃热门仓库；累计 16,421 个星标 / 1,333 次复刻
 - 主要语言：Vue；许可证：MIT
 - 主题标签：alger、music、music-player
 - 仓库创建：2023-10-27T15:52:55Z
@@ -2257,61 +2381,61 @@ Netcatty 把 SSH Client、SFTP Browser 与 Terminal Manager 集中在一个由 E
 - macOS 安装包：[AlgerMusicPlayer-5.1.0-mac-arm64.dmg](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-mac-arm64.dmg)；[AlgerMusicPlayer-5.1.0-mac-x64.dmg](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-mac-x64.dmg)
 - Windows 安装包：[AlgerMusicPlayer-5.1.0-win-arm64.exe](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-win-arm64.exe)；[AlgerMusicPlayer-5.1.0-win-ia32.exe](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-win-ia32.exe)；[AlgerMusicPlayer-5.1.0-win-x64.exe](https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-win-x64.exe)
 
-<a id="project-detail-87"></a>
+<a id="project-detail-92"></a>
 
-### 87. [domcyrus/rustnet](https://github.com/domcyrus/rustnet)
+### 92. [freeplane/freeplane](https://github.com/freeplane/freeplane)
 
-[↖️ 返回表格中的 #87](#project-row-87)
+[↖️ 返回表格中的 #92](#project-row-92)
 
 #### 中文分析
 
-终端里启动 RustNet，看到的不只是 IP 和端口列表，而是每条实时 TCP、UDP、QUIC 连接所属的进程、PID、用户、父进程链、协议与流量状态。Linux 默认借助 eBPF 做进程归属，macOS 使用 PKTAP，Windows 使用 ETW 并自动回退到 IP Helper，FreeBSD 则调用原生接口；Linux 上 eBPF 无法加载或权限不足时，还会自动切换到 procfs 扫描。内置 deep packet inspection 能辨认 HTTP、TLS/SNI、DNS、SSH、MQTT、BitTorrent、STUN 等协议，无须外部分析器；rustnet --pcapng-export capture.pcapng 可生成带进程、方向、DPI/SNI 和 GeoIP 注释的 PCAPNG，直接交给 Wireshark 查看。TUI 支持 process:、sni:、proto: 等 Vim/fzf 风格过滤，按 t 保留已关闭连接，Activity 页则按 Egress 或 Ingress 排列进程，便于追查异常上传及其远端对象。捕包通常需要 sudo rustnet，也可在 Linux 配置 capnetraw、capbpf、capperfmon 后免 sudo 运行。权限会在 libpcap 初始化后立即降低，并分别利用 Landlock、Seatbelt 或 Windows 令牌与 job object 约束进程；GeoIP 查询使用本地 MaxMind GeoLite2，不发起网络请求。
+从一张思维导图出发，Freeplane 把思考、信息分享和任务推进放在同一套可导航的映射结构中，既能用于 concept mapping 和 information mapping，也能承载学校、家庭及工作中的知识整理、项目规划与表达。它由 Java 编写，以 OSGi 组织模块并使用 Java Swing 构建界面，因此可运行在装有当前 Java 版本的多种操作系统上；除了常规安装，还能放入 USB drive 等可移动存储直接运行。README 将下载入口指向 Sourceforge，并把深入学习路径交给 documentation，其中包含 How-To Guides、FAQs、Examples 以及各项功能说明。参与方式也不局限于写代码：社区尤其需要编写逐步操作指南、翻译现有文字和迁移旧文档，也欢迎开发 add-on、分享预先配置的 mindmap，或在 Discussions 中先提出功能构想，让团队与社区在动手前讨论方向。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 4,852 个星标 / 223 次复刻
-- 主要语言：Rust；许可证：Apache-2.0
-- 主题标签：cli、dpi、ebpf、freebsd、geoip、landlock、linux、macos、netstat-alternative、network-monitoring
-- 仓库创建：2025-04-27T14:29:47Z
-- 最近推送：2026-08-14T16:29:59Z
-- 项目主页：[https://github.com/domcyrus/rustnet#quick-start](https://github.com/domcyrus/rustnet#quick-start)
+- 热度：近期活跃热门仓库；累计 4,294 个星标 / 496 次复刻
+- 主要语言：Java；许可证：GPL-2.0
+- 主题标签：groovy-scripts、java、knowledge-management、latex、markdown、mindmap、mindmap-editor、mindmapping、mindmaps、note-taking
+- 仓库创建：2012-09-13T08:55:51Z
+- 最近推送：2026-08-15T19:38:11Z
+- 项目主页：[https://www.freeplane.org](https://www.freeplane.org)
 
 #### 最新发布与安装
 
-- 最新版本：[v1.5.0](https://github.com/domcyrus/rustnet/releases/tag/v1.5.0)；发布时间：2026-07-21T18:07:10Z
-- macOS 安装包：[Rustnet_macOS_AppleSilicon.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_macOS_AppleSilicon.dmg)；[Rustnet_macOS_Intel.dmg](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_macOS_Intel.dmg)
-- Windows 安装包：[Rustnet_Windows_32-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_Windows_32-bit.msi)；[Rustnet_Windows_64-bit.msi](https://github.com/domcyrus/rustnet/releases/download/v1.5.0/Rustnet_Windows_64-bit.msi)
+- 最新版本：[release-1.13.3](https://github.com/freeplane/freeplane/releases/tag/release-1.13.3)；发布时间：2026-07-14T22:01:20Z
+- macOS 安装包：[Freeplane-1.13.3-apple.dmg](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-1.13.3-apple.dmg)；[Freeplane-1.13.3-intel.dmg](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-1.13.3-intel.dmg)
+- Windows 安装包：[Freeplane-Setup-1.13.3.exe](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-Setup-1.13.3.exe)；[Freeplane-Setup-touchscreen-1.13.3.exe](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-Setup-touchscreen-1.13.3.exe)；[FreeplanePortable-1.13.3.paf.exe](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/FreeplanePortable-1.13.3.paf.exe)
 
-<a id="project-detail-88"></a>
+<a id="project-detail-93"></a>
 
-### 88. [caamer20/Telegram-Drive](https://github.com/caamer20/Telegram-Drive)
+### 93. [graphif/project-graph](https://github.com/graphif/project-graph)
 
-[↖️ 返回表格中的 #88](#project-row-88)
+[↖️ 返回表格中的 #93](#project-row-93)
 
 #### 中文分析
 
-Telegram Drive 在 Saved Messages 和 Telegram channels 之上铺设桌面式文件管理界面：前者作为首页位置，应用创建或选择的频道可显示为文件夹。连接由用户提供 Telegram API credentials，文件仍受账号、服务和单文件限制，因此 README 明确说明它并非真正的无限存储；当前单个 Telegram object 约以 2,000,000,000 bytes 为上限，启用 encrypted transfer mode 后还会因封装开销而进一步减少可用明文大小。文件区提供 Grid and list views、虚拟化渲染、搜索排序、多选和 bulk actions，可上传、下载、重命名、移动、复制及删除，也支持 drag and drop、整个文件夹上传和传输前可选 ZIP。Remote URL uploads 带有进度、取消、重试，以及源服务器允许时的 resumable range support；Persistent transfer queues 会把状态集中显示在传输中心。图片和媒体可直接预览，重复打开则利用内存与磁盘预览缓存。除此之外，它还提供 streaming、sharing tools、local REST API、themes 与 localization，整体由 Tauri、Rust、React 和 TypeScript 构建。
+从空白画布开始拖放节点、调整位置并建立连接，Project Graph 用直观操作完成关系图的创建与编辑。它并不限于单一流程图，而是支持有向无环图（DAG）、树形结构图和逻辑关系网络，因此既能把头脑风暴中的关联可视化，也可整理课程大纲、知识图谱、项目规划、模块依赖和系统架构。编辑过程配有撤销/重做，历史记录能够逐步回退操作；文档变更还会自动保存和备份，减少意外丢失。界面提供多语言切换及完整中文，并兼容 Windows、macOS 和大多数 Linux 系统。普通用户可从官网直接下载对应平台的最新版，想了解内部实现则可沿开发指南从源代码构建。README 将其重点放在桌面级节点图绘制体验：以鼠标操作快速构思，再用不同图结构把非线性内容清晰呈现。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 4,720 个星标 / 695 次复刻
+- 热度：近期活跃热门仓库；累计 4,311 个星标 / 279 次复刻
 - 主要语言：TypeScript；许可证：未标注
-- 主题标签：open-source、react、rust、tauri、telegram、telegramapi、typescript
-- 仓库创建：2026-01-23T20:19:39Z
-- 最近推送：2026-08-14T16:55:47Z
-- 项目主页：[https://www.cameronamer.com](https://www.cameronamer.com)
+- 主题标签：canvas、canvas2d、canvasjs、cross-platform、graph-algorithms、project-graph、reactjs、reactjs-project、tailwind、tailwind-css
+- 仓库创建：2024-08-23T00:32:36Z
+- 最近推送：2026-08-15T17:44:35Z
+- 项目主页：[https://graphif.dev](https://graphif.dev)
 
 #### 最新发布与安装
 
-- 最新版本：[v2.5.1](https://github.com/caamer20/Telegram-Drive/releases/tag/v2.5.1)；发布时间：2026-08-14T17:12:57Z
-- macOS 安装包：[Telegram.Drive_2.5.1_aarch64.dmg](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.1/Telegram.Drive_2.5.1_aarch64.dmg)；[Telegram.Drive_2.5.1_x64.dmg](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.1/Telegram.Drive_2.5.1_x64.dmg)
-- Windows 安装包：[Telegram.Drive_2.5.1_x64-setup.exe](https://github.com/caamer20/Telegram-Drive/releases/download/v2.5.1/Telegram.Drive_2.5.1_x64-setup.exe)
+- 最新版本：[v4.2.3](https://github.com/graphif/project-graph/releases/tag/v4.2.3)；发布时间：2026-08-10T13:28:39Z
+- macOS 安装包：[Project.Graph_4.2.3_universal.dmg](https://github.com/graphif/project-graph/releases/download/v4.2.3/Project.Graph_4.2.3_universal.dmg)
+- Windows 安装包：[Project.Graph_4.2.3_x64-setup-gpu.exe](https://github.com/graphif/project-graph/releases/download/v4.2.3/Project.Graph_4.2.3_x64-setup-gpu.exe)
 
-<a id="project-detail-89"></a>
+<a id="project-detail-94"></a>
 
-### 89. [RICHQAQ/PasteMD](https://github.com/RICHQAQ/PasteMD)
+### 94. [RICHQAQ/PasteMD](https://github.com/RICHQAQ/PasteMD)
 
-[↖️ 返回表格中的 #89](#project-row-89)
+[↖️ 返回表格中的 #94](#project-row-94)
 
 #### 中文分析
 
@@ -2319,7 +2443,7 @@ Telegram Drive 在 Saved Messages 和 Telegram channels 之上铺设桌面式文
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 5,195 个星标 / 312 次复刻
+- 热度：近期活跃热门仓库；累计 5,196 个星标 / 312 次复刻
 - 主要语言：Python；许可证：AGPL-3.0
 - 主题标签：ai、chatgpt、clipboard、converter、deepseek、excel、latex、markdown、pandoc、productivity
 - 仓库创建：2025-10-25T14:18:34Z
@@ -2332,11 +2456,11 @@ Telegram Drive 在 Saved Messages 和 Telegram channels 之上铺设桌面式文
 - macOS 安装包：[PasteMD-0.1.7.4.dmg](https://github.com/RICHQAQ/PasteMD/releases/download/v0.1.7.4/PasteMD-0.1.7.4.dmg)
 - Windows 安装包：[PasteMD_pandoc-Setup_v0.1.7.4.exe](https://github.com/RICHQAQ/PasteMD/releases/download/v0.1.7.4/PasteMD_pandoc-Setup_v0.1.7.4.exe)
 
-<a id="project-detail-90"></a>
+<a id="project-detail-95"></a>
 
-### 90. [luckjiawei/frpc-desktop](https://github.com/luckjiawei/frpc-desktop)
+### 95. [luckjiawei/frpc-desktop](https://github.com/luckjiawei/frpc-desktop)
 
-[↖️ 返回表格中的 #90](#project-row-90)
+[↖️ 返回表格中的 #95](#project-row-95)
 
 #### 中文分析
 
@@ -2344,7 +2468,7 @@ Telegram Drive 在 Saved Messages 和 Telegram channels 之上铺设桌面式文
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 6,830 个星标 / 487 次复刻
+- 热度：近期活跃热门仓库；累计 6,830 个星标 / 486 次复刻
 - 主要语言：TypeScript；许可证：MIT
 - 主题标签：desktop、electron、frp、frp-desktop、frp-linux、frp-macos、frp-window、frpc、javascript、tailwindcss
 - 仓库创建：2023-11-27T06:53:22Z
@@ -2357,11 +2481,11 @@ Telegram Drive 在 Saved Messages 和 Telegram channels 之上铺设桌面式文
 - macOS 安装包：[Frpc-Desktop-1.2.6-arm64.dmg](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6-arm64.dmg)；[Frpc-Desktop-1.2.6-universal.dmg](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6-universal.dmg)；[Frpc-Desktop-1.2.6.dmg](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6.dmg)
 - Windows 安装包：[Frpc-Desktop-1.2.6.exe](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6.exe)；[Frpc-Desktop-Setup-1.2.6.exe](https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-Setup-1.2.6.exe)
 
-<a id="project-detail-91"></a>
+<a id="project-detail-96"></a>
 
-### 91. [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd)
+### 96. [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd)
 
-[↖️ 返回表格中的 #91](#project-row-91)
+[↖️ 返回表格中的 #96](#project-row-96)
 
 #### 中文分析
 
@@ -2369,7 +2493,7 @@ Telegram Drive 在 Saved Messages 和 Telegram channels 之上铺设桌面式文
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 4,403 个星标 / 336 次复刻
+- 热度：近期活跃热门仓库；累计 4,407 个星标 / 336 次复刻
 - 主要语言：Pascal；许可证：GPL-2.0
 - 主题标签：cross-platform、double-commander、file-manager
 - 仓库创建：2018-02-21T05:05:38Z
@@ -2382,35 +2506,36 @@ Telegram Drive 在 Saved Messages 和 Telegram channels 之上铺设桌面式文
 - macOS 安装包：[doublecmd-1.2.8.cocoa.aarch64.dmg](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.cocoa.aarch64.dmg)；[doublecmd-1.2.8.cocoa.x86_64.dmg](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.cocoa.x86_64.dmg)
 - Windows 安装包：[doublecmd-1.2.8.i386-win32.exe](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.i386-win32.exe)；[doublecmd-1.2.8.i386-win32.msi](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.i386-win32.msi)；[doublecmd-1.2.8.x86_64-win64.exe](https://github.com/doublecmd/doublecmd/releases/download/v1.2.8/doublecmd-1.2.8.x86_64-win64.exe)
 
-<a id="project-detail-92"></a>
+<a id="project-detail-97"></a>
 
-### 92. [hluk/CopyQ](https://github.com/hluk/CopyQ)
+### 97. [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis)
 
-[↖️ 返回表格中的 #92](#project-row-92)
+[↖️ 返回表格中的 #97](#project-row-97)
 
 #### 中文分析
 
-复制文字或图片后，CopyQ 会持续监控系统剪贴板，把内容保存到可自定义的标签页中；文本、HTML、图片及其他自定义格式都能进入历史记录，并在下次启动时恢复。用户可从系统托盘或执行 copyq toggle 打开列表，快速筛选条目，再用 F2 编辑、Delete 删除、Ctrl+Up/Down 调整位置、Ctrl+C 放回剪贴板，或按 Enter 粘贴到此前活动的窗口；条目还可附加备注和标签，界面外观与全局快捷键也能定制。需要扩展操作时，可按 F6 进入 Command dialog，添加预定义命令或自编命令，并设置名称和快捷键，让动作从菜单触发、响应快捷键，甚至在剪贴板变化时自动执行。它的命令行与脚本接口不只是启动入口：主程序运行期间，copyq add -- 'first item' 'second item' 可批量写入历史，copyq read 0 1 2 读取指定条目，copyq clipboard 查看当前内容，copyq copy "Some Text" 写回文本，也能通过标准输入装载 HTML、JPEG、GIF 或 SVG。程序支持 Linux、Windows 和 macOS 13+，各平台可使用安装包或常见包管理器部署。
+在 Tabularis 的桌面工作区里，数据库浏览、写 SQL、分析执行计划和调用 AI 代理共享同一套连接上下文。它直接支持 PostgreSQL、MySQL/MariaDB 和 SQLite，并通过 16 个官方插件扩展到 DuckDB、ClickHouse、Redis、Firestore 等更多数据库。SQL notebooks 可以混排 SQL + Markdown cells，跨单元格传递变量并生成 charts；普通 SQL Editor 之外，还提供 Visual Query Builder、Data Grid，以及把查询计划绘成交互式图形的 Visual EXPLAIN。插件系统采用 JSON RPC over stdio，因此插件不受单一编程语言限制。内置 MCP server 则允许 Claude、Cursor 和 Devin 在应用内读取 schema、运行 queries，不必另建一套数据库访问环境；需要文本生成 SQL 时，还可选择通过 Ollama 使用本地模型。连接管理、Database Explorer、日志、键盘快捷键和配置存储共同构成常规数据库操作流程。桌面安装包覆盖 Windows、macOS 以及 Linux 的 AppImage、.deb、.rpm 等形式，界面也提供简体中文在内的多种语言。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 12,119 个星标 / 585 次复刻
-- 主要语言：C++；许可证：GPL-3.0
-- 主题标签：clipboard、clipboard-manager、copyq、cross-platform、scripting、tray
-- 仓库创建：2009-10-21T13:35:38Z
-- 最近推送：2026-08-03T20:27:37Z
+- 热度：近期活跃热门仓库；累计 4,096 个星标 / 277 次复刻
+- 主要语言：TypeScript；许可证：Apache-2.0
+- 主题标签：ai-agent、ai-assistant、cross-platform、database-client、database-gui、database-tool、er-diagram、mariadb、mcp、mcp-server
+- 仓库创建：2026-01-26T21:48:07Z
+- 最近推送：2026-08-15T15:15:27Z
+- 项目主页：[https://tabularis.dev](https://tabularis.dev)
 
 #### 最新发布与安装
 
-- 最新版本：[v16.0.0](https://github.com/hluk/CopyQ/releases/tag/v16.0.0)；发布时间：2026-05-30T05:27:11Z
-- macOS 安装包：[CopyQ-16.0.0-macos-12-m1.dmg](https://github.com/hluk/CopyQ/releases/download/v16.0.0/CopyQ-16.0.0-macos-12-m1.dmg)；[CopyQ-16.0.0-macos-13.dmg](https://github.com/hluk/CopyQ/releases/download/v16.0.0/CopyQ-16.0.0-macos-13.dmg)
-- Windows 安装包：[copyq-16.0.0-setup.exe](https://github.com/hluk/CopyQ/releases/download/v16.0.0/copyq-16.0.0-setup.exe)
+- 最新版本：[v0.19.0](https://github.com/TabularisDB/tabularis/releases/tag/v0.19.0)；发布时间：2026-08-10T14:02:51Z
+- macOS 安装包：[tabularis_0.19.0_aarch64.dmg](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_aarch64.dmg)；[tabularis_0.19.0_x64.dmg](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64.dmg)
+- Windows 安装包：[tabularis_0.19.0_x64-portable.exe](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64-portable.exe)；[tabularis_0.19.0_x64-setup.exe](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64-setup.exe)；[tabularis_0.19.0_x64_en-US.msi](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64_en-US.msi)
 
-<a id="project-detail-93"></a>
+<a id="project-detail-98"></a>
 
-### 93. [reqable/reqable-app](https://github.com/reqable/reqable-app)
+### 98. [reqable/reqable-app](https://github.com/reqable/reqable-app)
 
-[↖️ 返回表格中的 #93](#project-row-93)
+[↖️ 返回表格中的 #98](#project-row-98)
 
 #### 中文分析
 
@@ -2418,7 +2543,7 @@ Reqable 把抓包调试与 API 请求测试放在同一套跨平台环境中，�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 6,645 个星标 / 263 次复刻
+- 热度：近期活跃热门仓库；累计 6,646 个星标 / 263 次复刻
 - 主要语言：未知；许可证：未标注
 - 主题标签：android-app、capture、debugging-tool、desktop-app、flutter、http、http2、http3、https、ios-app
 - 仓库创建：2022-12-02T05:05:35Z
@@ -2431,11 +2556,11 @@ Reqable 把抓包调试与 API 请求测试放在同一套跨平台环境中，�
 - macOS 安装包：[reqable-app-macos-arm64.dmg](https://github.com/reqable/reqable-app/releases/download/3.2.23/reqable-app-macos-arm64.dmg)；[reqable-app-macos-x86_64.dmg](https://github.com/reqable/reqable-app/releases/download/3.2.23/reqable-app-macos-x86_64.dmg)
 - Windows 安装包：[reqable-app-windows-x86_64.exe](https://github.com/reqable/reqable-app/releases/download/3.2.23/reqable-app-windows-x86_64.exe)
 
-<a id="project-detail-94"></a>
+<a id="project-detail-99"></a>
 
-### 94. [emqx/MQTTX](https://github.com/emqx/MQTTX)
+### 99. [emqx/MQTTX](https://github.com/emqx/MQTTX)
 
-[↖️ 返回表格中的 #94](#project-row-94)
+[↖️ 返回表格中的 #99](#project-row-99)
 
 #### 中文分析
 
@@ -2443,7 +2568,7 @@ MQTTX 用类似聊天窗口的交互方式组织 MQTT 测试，让发布和订�
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 5,019 个星标 / 547 次复刻
+- 热度：近期活跃热门仓库；累计 5,022 个星标 / 547 次复刻
 - 主要语言：TypeScript；许可证：Apache-2.0
 - 主题标签：cli、cross-platform、electron、electron-app、emqx、iot、iot-application、linux、macos、mosquitto
 - 仓库创建：2019-05-24T09:16:00Z
@@ -2456,155 +2581,30 @@ MQTTX 用类似聊天窗口的交互方式组织 MQTT 测试，让发布和订�
 - macOS 安装包：[MQTTX-1.13.0-arm64.dmg](https://github.com/emqx/MQTTX/releases/download/v1.13.0/MQTTX-1.13.0-arm64.dmg)；[MQTTX-1.13.0.dmg](https://github.com/emqx/MQTTX/releases/download/v1.13.0/MQTTX-1.13.0.dmg)
 - Windows 安装包：[mqttx-cli-win-arm64.exe](https://github.com/emqx/MQTTX/releases/download/v1.13.0/mqttx-cli-win-arm64.exe)；[mqttx-cli-win-x64.exe](https://github.com/emqx/MQTTX/releases/download/v1.13.0/mqttx-cli-win-x64.exe)；[MQTTX-Setup-1.13.0-ia32.exe](https://github.com/emqx/MQTTX/releases/download/v1.13.0/MQTTX-Setup-1.13.0-ia32.exe)
 
-<a id="project-detail-95"></a>
-
-### 95. [graphif/project-graph](https://github.com/graphif/project-graph)
-
-[↖️ 返回表格中的 #95](#project-row-95)
-
-#### 中文分析
-
-从空白画布开始拖放节点、调整位置并建立连接，Project Graph 用直观操作完成关系图的创建与编辑。它并不限于单一流程图，而是支持有向无环图（DAG）、树形结构图和逻辑关系网络，因此既能把头脑风暴中的关联可视化，也可整理课程大纲、知识图谱、项目规划、模块依赖和系统架构。编辑过程配有撤销/重做，历史记录能够逐步回退操作；文档变更还会自动保存和备份，减少意外丢失。界面提供多语言切换及完整中文，并兼容 Windows、macOS 和大多数 Linux 系统。普通用户可从官网直接下载对应平台的最新版，想了解内部实现则可沿开发指南从源代码构建。README 将其重点放在桌面级节点图绘制体验：以鼠标操作快速构思，再用不同图结构把非线性内容清晰呈现。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 4,308 个星标 / 279 次复刻
-- 主要语言：TypeScript；许可证：未标注
-- 主题标签：canvas、canvas2d、canvasjs、cross-platform、graph-algorithms、project-graph、reactjs、reactjs-project、tailwind、tailwind-css
-- 仓库创建：2024-08-23T00:32:36Z
-- 最近推送：2026-08-14T16:30:25Z
-- 项目主页：[https://graphif.dev](https://graphif.dev)
-
-#### 最新发布与安装
-
-- 最新版本：[v4.2.3](https://github.com/graphif/project-graph/releases/tag/v4.2.3)；发布时间：2026-08-10T13:28:39Z
-- macOS 安装包：[Project.Graph_4.2.3_universal.dmg](https://github.com/graphif/project-graph/releases/download/v4.2.3/Project.Graph_4.2.3_universal.dmg)
-- Windows 安装包：[Project.Graph_4.2.3_x64-setup-gpu.exe](https://github.com/graphif/project-graph/releases/download/v4.2.3/Project.Graph_4.2.3_x64-setup-gpu.exe)
-
-<a id="project-detail-96"></a>
-
-### 96. [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis)
-
-[↖️ 返回表格中的 #96](#project-row-96)
-
-#### 中文分析
-
-在 Tabularis 的桌面工作区里，数据库浏览、写 SQL、分析执行计划和调用 AI 代理共享同一套连接上下文。它直接支持 PostgreSQL、MySQL/MariaDB 和 SQLite，并通过 16 个官方插件扩展到 DuckDB、ClickHouse、Redis、Firestore 等更多数据库。SQL notebooks 可以混排 SQL + Markdown cells，跨单元格传递变量并生成 charts；普通 SQL Editor 之外，还提供 Visual Query Builder、Data Grid，以及把查询计划绘成交互式图形的 Visual EXPLAIN。插件系统采用 JSON RPC over stdio，因此插件不受单一编程语言限制。内置 MCP server 则允许 Claude、Cursor 和 Devin 在应用内读取 schema、运行 queries，不必另建一套数据库访问环境；需要文本生成 SQL 时，还可选择通过 Ollama 使用本地模型。连接管理、Database Explorer、日志、键盘快捷键和配置存储共同构成常规数据库操作流程。桌面安装包覆盖 Windows、macOS 以及 Linux 的 AppImage、.deb、.rpm 等形式，界面也提供简体中文在内的多种语言。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 4,096 个星标 / 276 次复刻
-- 主要语言：TypeScript；许可证：Apache-2.0
-- 主题标签：ai-agent、ai-assistant、cross-platform、database-client、database-gui、database-tool、er-diagram、mariadb、mcp、mcp-server
-- 仓库创建：2026-01-26T21:48:07Z
-- 最近推送：2026-08-14T20:53:12Z
-- 项目主页：[https://tabularis.dev](https://tabularis.dev)
-
-#### 最新发布与安装
-
-- 最新版本：[v0.19.0](https://github.com/TabularisDB/tabularis/releases/tag/v0.19.0)；发布时间：2026-08-10T14:02:51Z
-- macOS 安装包：[tabularis_0.19.0_aarch64.dmg](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_aarch64.dmg)；[tabularis_0.19.0_x64.dmg](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64.dmg)
-- Windows 安装包：[tabularis_0.19.0_x64-portable.exe](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64-portable.exe)；[tabularis_0.19.0_x64-setup.exe](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64-setup.exe)；[tabularis_0.19.0_x64_en-US.msi](https://github.com/TabularisDB/tabularis/releases/download/v0.19.0/tabularis_0.19.0_x64_en-US.msi)
-
-<a id="project-detail-97"></a>
-
-### 97. [kurikomi-labs/komi-store](https://github.com/kurikomi-labs/komi-store)
-
-[↖️ 返回表格中的 #97](#project-row-97)
-
-#### 中文分析
-
-把散落在 GitHub、Codeberg 与 Forgejo 发布页里的应用集中成商店式体验，是 Komi Store 最鲜明的价值。用户可以通过 Smart discovery 和 Recently Released 寻找软件，在 Rich details screen 查看更完整的信息，再借助 Release browser & installs 选择并安装开发者已经发布的资产；Download mirror system 处理下载镜像，App management、Collections 与 Tweaks 则继续承接已安装应用、收藏归类和个性化调整。界面提供 13 种语言，并覆盖 Android 与桌面平台。Windows 可通过 scoop install scoop-bucket/github-store 或 winget install zed.rainxch.githubstore 安装，macOS 则可运行 brew tap OpenHub-Store/tap 后执行 brew install --cask github-store；由于当前包从 App Store 外部分发且尚未 notarized，系统可能要求用户在 Privacy & Security 中选择 Open Anyway。Komi Store 只负责发现和下载第三方开发者已发布的 release assets，并不审核或担保安装包的安全性，因此它更像一个跨代码托管平台的发布聚合与安装入口，而不是经过安全审查的封闭软件市场。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 17,594 个星标 / 670 次复刻
-- 主要语言：Kotlin；许可证：Apache-2.0
-- 主题标签：android、desktop、github-app、github-store、kotlin、kotlin-android、kotlin-desktop、kotlin-multiplatform、linux、macos
-- 仓库创建：2025-11-21T13:03:23Z
-- 最近推送：2026-07-29T17:44:50Z
-- 项目主页：[https://www.komistore.app](https://www.komistore.app)
-
-#### 最新发布与安装
-
-- 最新版本：[v1.9.2](https://github.com/kurikomi-labs/komi-store/releases/tag/v1.9.2)；发布时间：2026-06-26T06:04:58Z
-- macOS 安装包：[Komi-Store-1.9.2-arm64.dmg](https://github.com/kurikomi-labs/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2-arm64.dmg)；[Komi-Store-1.9.2-x64.dmg](https://github.com/kurikomi-labs/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2-x64.dmg)
-- Windows 安装包：[Komi-Store-1.9.2.exe](https://github.com/kurikomi-labs/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2.exe)；[Komi-Store-1.9.2.msi](https://github.com/kurikomi-labs/komi-store/releases/download/v1.9.2/Komi-Store-1.9.2.msi)
-
-<a id="project-detail-98"></a>
-
-### 98. [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop)
-
-[↖️ 返回表格中的 #98](#project-row-98)
-
-#### 中文分析
-
-Zen 把广告拦截从浏览器扩展提升到 system wide 层级：它在 Windows、macOS 和 Linux 上设置 proxy，截获所有应用发出的 HTTP requests，再过滤广告、跟踪脚本、恶意软件及其他不需要的内容。由于处理范围不限于浏览器，桌面应用和操作系统组件内嵌的 tracker 也能纳入保护。程序预装了多组 filters，用户还可加入 hosts files 和 EasyList style filters，按自己的需求调整拦截规则。第一次启动时，Zen 会要求安装 root certificate，以便截获并修改 HTTPS 请求；证书只在本机生成，不会离开设备，相关防护方式另有 security architecture 文档说明。分发形式兼顾不同平台与处理器：Windows 和 macOS 都提供 x64、ARM64 的 Installer 与 Portable 包，Windows 可通过 Winget 安装，macOS 可使用 Homebrew，Linux 则提供覆盖多数发行版的安装脚本。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 4,123 个星标 / 135 次复刻
-- 主要语言：Go；许可证：MIT
-- 主题标签：ad-block、adblock、adblocker、desktop-app、go、gui、linux、macos、privacy、windows
-- 仓库创建：2023-05-27T08:49:39Z
-- 最近推送：2026-08-13T21:30:46Z
-- 项目主页：[https://irbis.sh/zen](https://irbis.sh/zen)
-
-#### 最新发布与安装
-
-- 最新版本：[v0.25.1](https://github.com/irbis-sh/zen-desktop/releases/tag/v0.25.1)；发布时间：2026-08-13T21:19:14Z
-- macOS 安装包：[Zen-amd64.dmg](https://github.com/irbis-sh/zen-desktop/releases/download/v0.25.1/Zen-amd64.dmg)；[Zen-arm64.dmg](https://github.com/irbis-sh/zen-desktop/releases/download/v0.25.1/Zen-arm64.dmg)
-- Windows 安装包：[Zen-amd64-installer.exe](https://github.com/irbis-sh/zen-desktop/releases/download/v0.25.1/Zen-amd64-installer.exe)；[Zen-arm64-installer.exe](https://github.com/irbis-sh/zen-desktop/releases/download/v0.25.1/Zen-arm64-installer.exe)
-
-<a id="project-detail-99"></a>
-
-### 99. [Kuingsmile/PicList](https://github.com/Kuingsmile/PicList)
-
-[↖️ 返回表格中的 #99](#project-row-99)
-
-#### 中文分析
-
-从上传图片延伸到整理整套云端文件，PicList 在保留 PicGo 功能与插件兼容性的同时，加入浏览、搜索、云端删除、批量重命名和多存储平台管理。图片进入图床前即可按不同配置执行水印、压缩、缩放、旋转与格式转换；上传之后还能把相册删除同步到云端，并通过 WebDAV/Git 在多台设备间同步配置和图库。它的 Scripting System 可挂接生命周期脚本，不要求额外准备 node 环境，自定义 API 图床若要支持云端删除，也由脚本按对应接口实现。桌面端可直接安装，Windows 有 winget install Kuingsmile.PicList，macOS 有 brew install piclist --cask；Docker 方式会在 36677 端口运行 picgo-server。编辑器集成同样具体：Typora 1.6.0 及以上可在图片设置里直接选择 PicList，Obsidian 配合 Image Auto Upload Plugin，并将 API Endpoint 设为 http://127.0.0.1:36677/upload。存储端覆盖 AWS S3 兼容服务、Aliyun OSS、Tencent COS、GitHub / Gitee、WebDAV / SFTP 与本地文件系统。
-
-#### 项目概况
-
-- 热度：近期活跃热门仓库；累计 3,736 个星标 / 156 次复刻
-- 主要语言：Vue；许可证：MIT
-- 主题标签：alioss、electron、github、imgur、imgur-uploader、picgo、qiniu、s3、smms、tencent-cos
-- 仓库创建：2023-01-03T07:10:02Z
-- 最近推送：2026-08-14T21:55:33Z
-- 项目主页：[https://piclist.cn](https://piclist.cn)
-
-#### 最新发布与安装
-
-- 最新版本：[v3.5.0](https://github.com/Kuingsmile/PicList/releases/tag/v3.5.0)；发布时间：2026-06-14T12:47:24Z
-- macOS 安装包：[PicList-3.5.0-arm64.dmg](https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-3.5.0-arm64.dmg)；[PicList-3.5.0-x64.dmg](https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-3.5.0-x64.dmg)
-- Windows 安装包：[PicList-Setup-3.5.0-arm64.exe](https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-Setup-3.5.0-arm64.exe)；[PicList-Setup-3.5.0-x64.exe](https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-Setup-3.5.0-x64.exe)
-
 <a id="project-detail-100"></a>
 
-### 100. [freeplane/freeplane](https://github.com/freeplane/freeplane)
+### 100. [SimonAKing/scrcpy-gui](https://github.com/SimonAKing/scrcpy-gui) 🟢
 
 [↖️ 返回表格中的 #100](#project-row-100)
 
 #### 中文分析
 
-从一张思维导图出发，Freeplane 把思考、信息分享和任务推进放在同一套可导航的映射结构中，既能用于 concept mapping 和 information mapping，也能承载学校、家庭及工作中的知识整理、项目规划与表达。它由 Java 编写，以 OSGi 组织模块并使用 Java Swing 构建界面，因此可运行在装有当前 Java 版本的多种操作系统上；除了常规安装，还能放入 USB drive 等可移动存储直接运行。README 将下载入口指向 Sourceforge，并把深入学习路径交给 documentation，其中包含 How-To Guides、FAQs、Examples 以及各项功能说明。参与方式也不局限于写代码：社区尤其需要编写逐步操作指南、翻译现有文字和迁移旧文档，也欢迎开发 add-on、分享预先配置的 mindmap，或在 Discussions 中先提出功能构想，让团队与社区在动手前讨论方向。
+连接 Android 设备后，Scrcpy GUI 会通过 USB 或无线调试自动发现设备，以可视化配置启动 scrcpy，并明确标出未授权或离线状态；Android 11 及以上版本可用 adb pair 完成无线配对，旧式环境也能直接通过 TCP/IP 连接。设置没有堆在一张长表单里，而是拆成 General、Video、Controls、Recording、Window 和 Advanced 等区域，可分别调整视频码率、尺寸、帧率、方向、编解码器、裁剪、窗口位置、音频、键鼠控制、触摸指示与录制。它保留 scrcpy 原生的画质和性能，同时提供多设备并行启动、重复进程保护、命名配置、按设备保存参数与别名、无线地址记忆及可选自动启动；还可点击 Android 控制键、截取电脑端画面、拖放内容，并录制后重放 ADB 操作。发布包内置经过校验且未经修改的官方 scrcpy 4.1 与 adb，无须配置 PATH；遇到回归问题时，README 要求一并提供 Logs 标签页输出、操作系统和 scrcpy 版本。
 
 #### 项目概况
 
-- 热度：近期活跃热门仓库；累计 4,293 个星标 / 496 次复刻
-- 主要语言：Java；许可证：GPL-2.0
-- 主题标签：groovy-scripts、java、knowledge-management、latex、markdown、mindmap、mindmap-editor、mindmapping、mindmaps、note-taking
-- 仓库创建：2012-09-13T08:55:51Z
-- 最近推送：2026-08-13T07:51:54Z
-- 项目主页：[https://www.freeplane.org](https://www.freeplane.org)
+- 热度：近期活跃热门仓库；累计 3,913 个星标 / 422 次复刻
+- 主要语言：TypeScript；许可证：GPL-3.0
+- 主题标签：adb、android、electron、gui、mirroring、recording、scrcpy、vuejs
+- 仓库创建：2019-08-26T05:35:50Z
+- 最近推送：2026-08-15T17:51:48Z
+- 项目主页：[http://simonaking.com/scrcpy-gui/](http://simonaking.com/scrcpy-gui/)
 
 #### 最新发布与安装
 
-- 最新版本：[release-1.13.3](https://github.com/freeplane/freeplane/releases/tag/release-1.13.3)；发布时间：2026-07-14T22:01:20Z
-- macOS 安装包：[Freeplane-1.13.3-apple.dmg](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-1.13.3-apple.dmg)；[Freeplane-1.13.3-intel.dmg](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-1.13.3-intel.dmg)
-- Windows 安装包：[Freeplane-Setup-1.13.3.exe](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-Setup-1.13.3.exe)；[Freeplane-Setup-touchscreen-1.13.3.exe](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/Freeplane-Setup-touchscreen-1.13.3.exe)；[FreeplanePortable-1.13.3.paf.exe](https://github.com/freeplane/freeplane/releases/download/release-1.13.3/FreeplanePortable-1.13.3.paf.exe)
+- 最新版本：[v2.4.0](https://github.com/SimonAKing/scrcpy-gui/releases/tag/v2.4.0)；发布时间：2026-08-15T14:40:40Z
+- macOS 安装包：[Scrcpy.GUI-2.4.0-mac-arm64.dmg](https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.4.0/Scrcpy.GUI-2.4.0-mac-arm64.dmg)；[Scrcpy.GUI-2.4.0-mac-x64.dmg](https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.4.0/Scrcpy.GUI-2.4.0-mac-x64.dmg)
+- Windows 安装包：[Scrcpy.GUI-2.4.0-win-ia32.exe](https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.4.0/Scrcpy.GUI-2.4.0-win-ia32.exe)；[Scrcpy.GUI-2.4.0-win-x64.exe](https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.4.0/Scrcpy.GUI-2.4.0-win-x64.exe)；[Scrcpy.GUI-2.4.0-win.exe](https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.4.0/Scrcpy.GUI-2.4.0-win.exe)
 
 ---
 
