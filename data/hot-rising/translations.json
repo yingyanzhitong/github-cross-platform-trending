@@ -13,11 +13,23 @@
       "analysis_source": "b7946a4c3d4e126d9499008502a780209f89b3ab52b8fb3c4e62e49ef60b114f",
       "analysis_zh": "精确、可编程的数学动画是 ManimGL 的主线：用户用 Python 定义场景、对象和动画，再通过命令行预览或渲染解释性视频。这里需要先分清两个版本——本仓库来自 3Blue1Brown 作者的个人工具，安装包名是 manimgl，而不是 manim 或 manimlib；2020 年分叉出的社区版本拥有不同的安装说明，混用会导致问题。环境要求 Python 3.10 或更高版本，并依赖 FFmpeg；需要渲染公式时再安装 LaTeX。完成 pip install manimgl 后，可运行示例场景弹出播放窗口，再从文档与 3Blue1Brown 视频源码了解语法、动画类型和对象类型。CLI 中，-w 将场景写入文件，-o 写入并打开结果，-s 跳到结尾显示最终帧，-n 可从第 n 段动画开始，-f 切换全屏。输出目录、素材搜索位置、默认样式和视频质量等选项，可以通过 customconfig.yml 统一配置。"
     },
+    "4lwayz/portwatch-vi": {
+      "source": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "zh": "每日更新 GTA VI 社区重编译与模拟进展的实时追踪器。",
+      "analysis_source": "c16febee458f8f1adbb11840cc4c93b43b69dae261a755edd39d440d3ecc84ef",
+      "analysis_zh": "PortWatch VI 把 GTA VI 泄露版在 PC 上的社区重编译、模拟与移植进展整理成一座统一计分的公开看板：页首进度条显示最接近目标的努力，各项目卡片则列出里程碑、基础工作、已实现内容和阻塞因素，旁边还有早期项目 watchlist、工具集、新候选收件箱及假下载警告。站点不托管或链接泄露的游戏文件、密钥与可执行文件。部署时将目录推到 GitHub 仓库的 main 分支，在 Settings → Pages 选择 GitHub Actions，然后手动运行一次 Scout；此后 Scout 每 3 小时刷新仓库的 stars、forks、issues、最近提交和 README 哈希，并记录项目消失、DMCA 屏蔽或新出现的运行声明。scripts/scout.mjs 还会从 GitHub、GitLab、Hacker News、Bluesky、Mastodon、Lemmy、4chan 等来源发现候选，通过名称复用与 README 相似度排除复制品，过滤下载诱饵和“PC installer”仓库，再依据代码语言、规模、技术深度、测试及提交活跃度评估实质内容。每次部署由 scripts/build-site.mjs 将 data/tracker.json 生成独立新闻页、新闻归档、RSS feed 和 sitemap.xml；配置 ANTHROPIC API KEY 后，Claude 还能复评变更项目、审核候选，并按频率限制撰写原创短讯。"
+    },
     "666ghj/MiroFish": {
       "source": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
       "zh": "简洁通用、可用于预测各类事物的群体智能引擎。",
       "analysis_source": "487b155c92b68a93cc41d9d340e0d2cf5ba658f3a77c686977113d76a53d1cec",
       "analysis_zh": "给 MiroFish 上传新闻、政策草案、金融信号、分析报告乃至小说文本，再用自然语言说明想预测的问题，它会以这些种子材料构造一个可持续演化的平行数字世界。流程先进行 Graph Building，从材料中抽取信息、注入个体与群体记忆并建立 GraphRAG；随后提取实体关系，生成人格和智能体配置，让大量具有独立性格、长期记忆与行为逻辑的智能体在双平台中互动。模拟期间可从“上帝视角”动态加入变量，系统同步更新时间记忆，最后由 ReportAgent 调用工具深入检查模拟后的环境并形成预测报告。结果并非只有静态结论：用户还能进入数字世界与任意智能体或 ReportAgent 对话，因此既能推演舆情和决策变化，也能探索《红楼梦》遗失结局一类虚构走向。源码部署要求 Node.js 18+、Python 3.11 至 3.12 和 uv；复制 .env.example 后需配置兼容 OpenAI SDK 格式的模型接口及 Zep Cloud，执行 npm run setup:all 安装前后端依赖，再以 npm run dev 同时启动 3000 端口的前端和 5001 端口的 API。也可在相同环境变量配置下运行 docker compose up -d，README 同时提醒模型调用消耗较高，首次尝试可把模拟控制在 40 轮以内。"
+    },
+    "AFK-surf/xnulinux": {
+      "source": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+      "zh": "将 XNU 作为可加载内核模块运行于 arm64 Linux。",
+      "analysis_source": "4768852d66da416687c0ee4209bf189386aa7e88d0bd7c1a4c0aa312264ecb44",
+      "analysis_zh": "xnulinux 选择了一条不同于虚拟机的路径：它从 Apple 公布的源码构建 XNU，再将其作为可加载内核模块 xnu.ko 放进未经修改的 arm64 Linux 内核。XNU 直接驱动 CPU 和 MMU，macOS 进程因而能与 Linux 进程运行在同一组处理器上，中间没有 hypervisor；Linux 侧的 fki.ko 则向它提供内存、计时器、文件、网络和 GPU 接口。每个托管 CPU 对应一个绑定到 Linux CPU 的内核线程，设备能力由 kexts/ 补齐，包括磁盘文件、帧缓冲显示、键盘指针、以太网、密钥存储和 GPU bridge。两侧还可通过 /dev/xnu-chan0 与另一条双向字节通道交换控制台输入或进程数据。图形路径把 Metal 经 metal2vulkan 转为 Vulkan，再通过 DRM bridge 使用宿主 GPU；缺少受支持后端时则回退到 Mesa lavapipe 的 CPU 渲染。实际构建从 scripts/vm-xnu-build.sh 开始，随后用 scripts/vm-xnu-rebuild.sh 应用补丁、编译内核与 kext，并链接 kernel collection。运行条件较严格：宿主必须是带 PAC、使用 4K 页的 arm64 Linux，至少配备 16 GB 内存，并需自行准备 Mac、Xcode 与 macOS 27 安装；仓库不分发 Apple binaries。README 展示的结果已经能启动 loginwindow、WindowServer、Dock、Finder、Safari 和 Chrome，也能作为 systemd service 随宿主启动、停止并在托管内核崩溃后重启，但系统卷、AMFI、SIP 与内存性能仍存在明确的临时处理。"
     },
     "ARahim3/DigUp": {
       "source": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
@@ -202,8 +214,8 @@
     "EL4CTEO/fast-anything": {
       "source": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
       "zh": "分析应用性能并移植性能瓶颈函数，验证多语言实现行为一致",
-      "analysis_source": "b8b21d3247235b13a08ac484d1fb90fd63822b94df3365028e73c52f65e75db1",
-      "analysis_zh": "与其把整个应用重写成 Rust，fast anything 选择只处理真正拖慢运行的少数函数，并把过程拆成可逆、可验证的流水线。先用 scan 按耗时和可移植性排列函数，再执行 port [id]：工具会记录真实调用，为目标函数创建独立的 Rust crate 和 TASK.md，交给 claude、codex 或其他能从标准输入读取提示词的代理完成移植。随后 verify 构建移植版本，把最多 500 次真实调用及 NaN、无穷值、空数据、非 ASCII 等边界情况逐一回放对比；每五次调用还会留出一次不展示给代理，防止针对样本硬编码。只有结果全部一致且单次调用没有变慢，才允许 enable 切入 Rust，disable 则可随时恢复原实现，FAST ANYTHING DISABLE=1 也能强制走原函数。bench 比较整个应用在原版与 Rust 版下的耗时，并加入 A/A 噪声控制，report 生成适合放进 PR 的 Markdown 与 SVG 报告。它支持 Python、JavaScript/TypeScript、Ruby、Java、Kotlin、Go、PHP、C/C++、C 和 R，倾向移植接收普通数据、确定性且位于外层循环的顶层函数，从而避免数百万次跨语言调用；Android 目前只通过 simpleperf 和 adb 排名应用方法，不负责移植。"
+      "analysis_source": "141dd5229cb3ce85979d3e7f2e05fa5c6366ce44a641be2f3412c5144b511b2c",
+      "analysis_zh": "与其把整套应用重写成 Rust，fast anything 先找出真正拖慢运行时间的少数函数，再让编码 Agent 一次移植一个。工作流从 scan 开始：用原本启动应用的命令进行分析，并按耗时与可移植性排序；port [id] 会记录真实调用，创建只含一个函数的 Rust crate 和 TASK.md；verify 构建移植结果并重放记录，全部一致后才允许 enable，disable 则可随时切回原实现，最后用 bench 比较整套应用的原版与 Rust 版。验证并非只看几个示例，它会重放最多 500 次真实调用，补充 NaN、无穷值、空值、非 ASCII 和更大输入等边界，并把每第五次调用留给最终检验；单次调用若反而更慢，也不会启用。FAST_ANYTHING_DISABLE=1 还能在任何时候强制走原函数。它主要处理接收普通数据的顶层确定性函数，Python 与 JS/TS 使用原生绑定，其余支持语言通过单一 C 入口调用；Android 目前只借助 simpleperf 在设备上排名，不执行 Rust 移植。"
     },
     "Ebony-Vinyl/dsh-our-free-model": {
       "source": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
@@ -280,8 +292,8 @@
     "GoogleChrome/modern-web-guidance-src": {
       "source": "Keep your coding agent up to date with the latest web best practices",
       "zh": "让编码智能体及时掌握最新的 Web 最佳实践",
-      "analysis_source": "c18cc0285e4a96ac93dac874d597fc5245a905aafb0286d4c33fc6ffe526108c",
-      "analysis_zh": "当编码智能体习惯性生成旧式 JavaScript、沉重 polyfill 或过时库方案时，Modern Web Guidance 会把经过专家整理的现代 Web 指南直接送入上下文，引导它优先采用浏览器原生能力。仓库本身保存内容的编写、校准与评估代码，安装向导要求 Node.js 22 or later，也支持不安装直接试用。指南覆盖 269 modern web features 与 206 real world developer use cases，并通过评测删去模型本来就知道的低价值内容，以控制 token 消耗。内容并非简单罗列 API：View Transitions、container queries、subgrid、Popover API、scheduler.yield 等条目会给出生产场景中的结构方式，同时讨论 Performance & Accessibility 和 Responsible Fallbacks，例如让 aria-invalid 与 :user-invalid 的交互状态同步，或在系统文字缩放下保持布局可用。范围还延伸到浏览器内置 AI，包括 Prompt API、Summarizer API、Translator API 与语言检测。其内容由 Google Chrome、Microsoft Edge、Mozilla Firefox、MDN 团队及社区共同维护，重点是让智能体拿到及时、紧凑且能直接用于实现的浏览器平台知识。"
+      "analysis_source": "ffe8324145d7e272a414016fe731f30465e52b6ef5349c2cdd1b5985d452b66c",
+      "analysis_zh": "当编码智能体因训练语料中的旧代码而倾向于堆叠 JavaScript、polyfill 或传统库时，Modern Web Guidance 会把经过专家整理的现代 Web 实践直接送入其上下文，引导它优先采用浏览器原生方案。仓库保存这些技能的编写、校准和评测材料，安装入口是一个需要 Node.js 22 或更高版本的交互式向导，也支持不安装先试用。内容追踪近几年直至前沿的 Web 平台特性，并通过 evals 删除模型通常已经掌握的常识，以控制 token 消耗；当前覆盖 277 项现代特性和 209 个真实开发用例。指南横跨 CSS 布局、性能、表单、无障碍与浏览器内置 AI，例如用 container queries、subgrid 和 oklch 构建布局与颜色体系，用 scheduler.yield 改善任务调度，以 Popover API 和 Anchor Positioning 实现原生浮层，并关注 Interaction to Next Paint (INP)、键盘操作和屏幕阅读器反馈。其回退策略强调轻量且负责任：既利用新 API 的性能与可访问性优势，也避免为了兼容而重新引入沉重的旧式实现。"
     },
     "Graphify-Labs/graphify": {
       "source": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
@@ -518,8 +530,8 @@
     "Marvisak/VIctory": {
       "source": "An attempt at running GTA VI on PC",
       "zh": "尝试在 PC 上运行 GTA VI",
-      "analysis_source": "6ed2e671bc707c97cdf54797d33bfb27d51953b23472a5b8c564b39d1232ddee",
-      "analysis_zh": "VIctory 正在尝试把用户自行提供的 Grand Theft Auto VI（Xbox Series X|S）文件直接带到 Windows：游戏原有的 x86-64 代码不经改写地运行在同一进程中，底层平台服务、数据转换和主机图形接口适配则由它补齐。当前成果离可玩仍很远，但已经能以 30 fps 走过首次启动、菜单、个人资料和存档界面，播放带声音的开场视频，并在约 50 秒后载入世界；首个任务中的街道、建筑、车辆与角色可以显示，只是每帧需要 1–2 秒，表面没有光照，远处几何体和部分角色画面也存在缺陷。其 Loader 负责装载程序与 DLL，Runtime services 提供离线用户、许可、软件包和持久化存档，网络则刻意保持离线；资源流可并行解码 zlib 与 BCPack，主机端通过 D3D12 执行绘制、计算和呈现。控制台着色器会预先或首次使用时重编译为 DXIL，并连同管线缓存到磁盘。实际启动前可运行 translate --cache，生成约 1.3 GB 的着色器缓存，再预建约 27,000 条管线，避免游玩过程中临时编译。运行环境要求 Windows 10/11 x64、AVX2、支持 shader model 6.6 的 Direct3D 12 GPU；进入世界还需要 mesh shaders。它目前只在 Windows 11 与 AMD RX 6700 XT 上测试过，真实 GPU 运行仍可能触发 GPU fault 或显示驱动重置；VICTORY_D3D12_WARP=1 可改用软件适配器进行诊断，但速度极慢。"
+      "analysis_source": "cf2bce625362a0f6da88c92398957f281865ace4d4ca38d7347539e2e0a9845d",
+      "analysis_zh": "VIctory 试图让用户提供的 Grand Theft Auto VI Xbox Series X|S 文件直接在 Windows 上运行：游戏的 x86-64 代码不经改写地进入同一进程，兼容层补齐底层平台服务，并尽可能预先转换 shaders 和 pipelines，其余内容在首次使用时处理。当前成果已经越过概念验证阶段：首启设置、菜单、档案与存档可按原生 30 fps 工作，能够加载世界、播放开场过场并到达 prologue，角色材质、头发、建筑、天空、景深和界面均有显示；但世界与过场约为 1 frame per second，因此仍不可正常游玩。图形路径把主机 GPU 程序重新编译为 DXIL，在 translate cache 中保存结果，并将约 27,000 条管线预建到宿主 pipeline library；未翻译 shader 的 draw 会被丢弃，ray traced shadows、indirect light、HDR 和 scaling 仍缺失。运行条件也相当明确：Windows 10/11 x64、AVX2、支持 shader model 6.6 与 mesh shaders 的 Direct3D 12 GPU，以及固定版本 Rust 和 MSVC C++ 工具链。进入世界约需 33 GB Windows commit 和 10 GB video memory，早期版本还曾导致显卡驱动重置；可设置 VICTORY_D3D12_WARP=1 改用软件适配器做诊断，但速度不足以快速进入世界。"
     },
     "MemPalace/mempalace": {
       "source": "The best-benchmarked open-source AI memory system. And it's free.",
@@ -1028,8 +1040,8 @@
     "anefzaoui/misterdownloadmanager": {
       "source": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
       "zh": "使用纯 Rust 从零开发的开源下载管理器，支持 Windows、Mac 和 Linux。",
-      "analysis_source": "898c16f650761e3f43f3cacad3f94b04b00fa6d27f3b91a4d00a43912e64bc40",
-      "analysis_zh": "沿用 IDM 用户熟悉的工具栏、分类、下载列表、进度窗口和浏览器按钮，Mister Download Manager 将普通文件、视频与 Torrent 下载整合进一个无广告、无需注册的桌面程序。浏览器扩展能捕获链接，用户也可以手动粘贴地址；YouTube 页面会出现 Download video 按钮，Torrent 则支持 magnet links、.torrent files 和 seeding，并能在标签页中查看文件、peers、trackers 与 pieces。多连接下载时，进度窗口会实时显示每条连接负责的文件区段、速度和剩余时间，运行进度还会同步到 Windows 任务栏、Linux dock 或 macOS Dock。Windows 提供 setup.exe、portable.zip 及纯程序压缩包，并分别覆盖 x64、ARM64 和 32 位；Linux 可选 .deb、.rpm、.AppImage 或 tar.gz，macOS 构建仍标为 experimental。界面内置 87 languages，首次启动可选择语言，Arabic、Hebrew、Persian、Urdu 和 Uyghur 会使用完整的从右到左布局。Android 版本已有适合触控的独立界面、后台下载和通知，但尚未进入 releases，需要从源码构建。"
+      "analysis_source": "9fb1a5adceabf1c78d972ee09c8db3ac4c4d009aa66ff144313b8b7ef5bc7d33",
+      "analysis_zh": "Mister Download Manager 延续 IDM 用户熟悉的工具栏、分类、下载列表、进度窗口和浏览器按钮，同时以 Rust 从头实现免费、无广告、无试用期的跨平台下载体验。添加任务时既可粘贴链接，也可让 Browser extension 捕获浏览器下载；视频页面会出现 Download video 按钮，Torrent 则支持 magnet links、.torrent files、文件选择与 seeding。下载进度窗口会展示每条连接承担的文件区段、实时速度和剩余时间，断续网络下也能继续工作。Windows 提供 setup.exe、portable.zip 和普通压缩包，并覆盖 x64、ARM64 与 32 位系统；Linux 有 deb、rpm、AppImage、tar.gz 以及 ARM64 构建，macOS 的 Apple Silicon 和 Intel 版本仍标为 experimental。界面可在首次启动时选择语言，总计覆盖 87 languages，阿拉伯语、希伯来语、波斯语等还会完整镜像为从右到左布局。Android 端目前需要从源码构建，采用适合触控的独立界面，支持后台下载和通知，也内置带标签页、隐私标签页及广告追踪拦截器的浏览器。Linux 已测试多种桌面与 X11、Wayland，但 Flatpak 浏览器尚无法接入，屏幕阅读器支持也仍未完成。"
     },
     "angular/angular": {
       "source": "Deliver web apps with confidence 🚀",
@@ -1228,8 +1240,8 @@
     "bilawalsidhu/gods-eye-view": {
       "source": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
       "zh": "在逼真 3D 地球上展示实时开源空间情报的浏览器间谍卫星模拟器",
-      "analysis_source": "5ef8008c31ee5cd978a9157bd746aaea2c8ed20bfa45cc30663289ee8acde872",
-      "analysis_zh": "打开浏览器便能在同一座 3D globe 上查看卫星、航班、船只、天气、公共摄像头、地震与其他公开信号，并从全球态势一路缩放到某架飞机、某艘船或一条街道。点击目标后，镜头会锁定并绘制轨迹、显示元数据；Cockpit view 可进入受跟踪航班的渲染驾驶舱，FLIR/thermal、CRT、NVG 与 Noir 等 GLSL 效果则把普通地球切换成不同传感器视角。自然语言和 Voice whiteboard 可以查询世界、绘制边界、多边形、标记与路线，MCP server 也允许代理查询相同画面并把发现加入共享画布。天气层能在统一时间线上播放 GFS 或 ECMWF 风场、雷达、云图、闪电和气旋路径；框选火点还能调取 Sentinel 2 影像覆盖到三维地形。系统在浏览器本地运行，各数据层是独立模块，便于加入自己的来源；README 也清楚区分真实或定期刷新的信号与估算内容，例如道路交通来自聚合数据模拟，摄像机姿态和火箭轨迹只是粗略估计。Share Links 会把相机、样式、图层乃至跟踪目标编码进 URL，便于交接同一实时视图。"
+      "analysis_source": "ff29ef428fd22f83d95e250bf80981d45e33e1946d88d113692303fc52207bf6",
+      "analysis_zh": "打开 God's Eye View，看到的不是静态地图，而是把公开信号汇入同一幅 3D globe 的可探索世界：卫星、航班、船舶、公交、火灾、地震、天气和公共摄像头可以按图层显示，点中目标后，相机会持续跟踪、绘制轨迹并展示元数据，还能从飞机卡片进入 Cockpit view。它也允许用自然语言向地球提问，把答案、边界、标记和路线直接写到场景中；MCP server 则让智能体查询同一份空间画面，并把发现加入共享画布。天气部分可在统一时间线上播放雷达、云层、闪电与气旋路径，近期影像功能还能框选火灾区域，调取 Sentinel 2 影像覆盖到三维地形。视觉上可切换 CRT、NVG、FLIR/thermal 和 Noir 等传感器效果，配合检测框、Military HUD 与 Scene director 制作近似情报座舱的观察体验。数据可信度并未被包装成绝对精确：多数数据源实时或定期刷新，但道路交通来自聚合数据模拟，摄像头姿态和火箭轨迹只是粗略估计。整个应用在本地浏览器运行，各图层保持独立模块，既能从全球视角缩放到单个目标，也便于检查源码并接入自己的数据源。"
     },
     "blader/humanizer": {
       "source": "Agent skill that removes signs of AI-generated writing from text",
@@ -1332,8 +1344,8 @@
     "cheaper-inference/OmniRoute": {
       "source": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors",
       "zh": "免费 MIT AI 网关，以单一端点接入 375 家提供商和 1,400 多个模型。",
-      "analysis_source": "94c7d959cc62488cde36c125bd621f6acbf1d0921e24ad5f217443ad70459751",
-      "analysis_zh": "把分散在大量第三方免费额度中的模型统一到一个端点，是 OmniRoute 试图解决的主要问题。用户先自行注册提供商、取得所需凭据，再把可用账户接入网关；系统据此整理额度、可用性和条款，并在 /dashboard/free-tiers 展示剩余情况。自动路由只会选择符合条件的目标，标记为 TOS avoid 的提供商默认排除，接入账户也不会改变这一规则。目录不把各行额度简单相加，而是按共享池去重计算，并将需要区域身份验证的额度单列；免费层结束或新增时，统计也会随之下降或上升。运行方式覆盖 npm、Docker 和快速脚本，Python、Node.js、PHP 与 cURL 都可通过同一入口调用。除常规聊天模型外，网关还衔接 Claude Code、Codex 等编码工具，并提供多种路由策略，让用户不必分别处理几十套 SDK 和限流规则。"
+      "analysis_source": "499f76de0da448315b0da80fbe34ac9a3c26240e2dda327323c99688bd237685",
+      "analysis_zh": "OmniRoute 试图把散落在大量第三方服务中的模型和免费额度收拢到一个入口：用户自行注册提供商、取得凭据并连接账户，之后通过统一网关选择模型或交给 auto 路由，而不必分别维护数十套 SDK 和限额逻辑。它不仅罗列提供商，还会区分独立额度与共享额度，在 /dashboard/free-tiers 展示剩余额度，并把需要区域身份验证的配额单独计算，避免用简单相加制造虚高数字。自动路由默认排除标记为 tos: avoid 的提供商，刚安装且没有合格凭据时也可能找不到可用目标。服务兼顾常见编码工具和协议，既能接入 Kimi K3 等模型，也提供 OpenAI compatible endpoint、原生 /v1/responses、视觉与工具调用支持。整体设计最有辨识度之处，是把实时目录、额度核算、路由策略和统一调用端点放在同一层，同时明确免费额度来自第三方账户，并非 OmniRoute 自己发放令牌。"
     },
     "checkstyle/checkstyle": {
       "source": "Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program.",
@@ -1624,14 +1636,14 @@
     "erkamyaman/rust-anything": {
       "source": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
       "zh": "逐步将多种语言编写的应用改写为 Rust，并在每一步与原实现核对",
-      "analysis_source": "b2a87233485c7b16bb0beb4274c8433d1dcca6cce2396b1c5cf521a626eaf10a",
-      "analysis_zh": "Rust Anything 把迁移是否完成定义为“行为一致”，而不是仅让原项目测试通过。rust-anything record 会用生成输入、指定输入或原测试套件运行原实现，保存每次调用的返回值、异常和输出；Rust 版本随后由 rust-anything diff 重放这些案例，最终只有 gate 在全部记录匹配的同时通过 fmt、clippy、cargo test、unsafe、stub 和硬编码答案检查，才算合格。对于完整 CLI 或服务器，rust-anything app record 还记录退出码、stdout、stderr、写入文件及 HTTP 响应；rust-anything app front-door 创建掌管入口的 Rust binary，把尚未迁移的部分交还原实现，rust-anything app wire 再逐个接入单元，要求 rust-anything app replay 始终保持 100%，直到 fallback 归零并由 rust-anything app lift 得到纯 Rust 应用。HTTP、SMTP、webhook 和数据库变化也能作为 side effects 一并录制与复核。自动流程 rust-anything go 会先 rust-anything profile 找出热点，创建 bridge，录制行为，把移植任务交给指定 coding agent，然后构建、比较、gate，全部匹配后才启用；一次只迁移一个单元，因此可随时停下。所有生成内容放在 /rust/，原仓库只由 enable 加入可移除的接入块。由于记录阶段会真实执行旧代码，README 明确要求在副本和测试数据库上操作，也可用 rust-anything record --sandbox 限制网络、仓库写入和 CPU。"
+      "analysis_source": "29b5a28631346b97464868ff06fc1228bd08c3d543a0e68286e46504db87299c",
+      "analysis_zh": "Rust Anything 把迁移是否完成定义为“行为一致”，而不是“新代码通过了自己编写的测试”。record 会用生成输入和指定输入执行原实现，保存每次调用的返回值、异常与打印内容；gate 随后比较 Rust 版本的全部记录，并同时检查 fmt、clippy、cargo test、unsafe、残留 stub，以及是否有人把记录答案硬编码进移植代码。原测试套件也可通过 record from tests 转化为案例，pin clock 则固定时钟和随机数，使 TypeScript、JavaScript 与 Python 中依赖日期的行为能够复现。整套应用采用渐进式替换：app record 记录 CLI 的退出码、stdout、stderr 和写入文件，或保存 HTTP 服务的响应；app front door 建立由 Rust 掌管入口、未迁移部分回退原程序的二进制，app wire 逐个迁移单元，要求 app replay 始终维持 100%，直到 fallback rate 归零后由 app lift 得到纯 Rust 应用。外发 HTTP、SMTP 邮件和数据库变化也能作为 effects 录制并回放。自动路径 rust anything go 会依据 profile 找出热点，建立 bridge、录制行为、交给编码智能体改写，再执行 diff、gate 与切换；每次只迁移一个单元，失败时按轮次让智能体修正。由于录制会真实执行旧代码，README 明确要求使用副本和测试数据库，并可借助 record sandbox 限制网络、仓库写入与 CPU。"
     },
     "ersinkoc/phonebox": {
       "source": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
       "zh": "将旧 Android 手机变成跨平台可定制桌面面板和触控台。",
-      "analysis_source": "d1af140e73e76760d20f4973c1d1097ad4de1b4d30dd2ac7ad440912454c457d",
-      "analysis_zh": "一台闲置的 Android 手机装上全屏应用，再与电脑上的小型桌面代理配对，就能成为常驻桌面的信息面板和触控台。PhoneBox 支持 Windows、Linux 和 macOS，不要求 root、PhoneBox 账号或云服务；USB 方式使用数据线与 USB debugging，Wi Fi 则通过设置页生成二维码和校验码完成配对。面板在浏览器里的可视化编辑器中制作，提供 141 widgets、30 templates、多页面、12 × 6 网格和 Live preview，可拖放调整 CPU、GPU、内存、磁盘、网络、进程、音乐、天气、日历、清单、计时器、Home Assistant 与宏控制等内容。AI 工作流也被放进手机：它能展示 Claude、Codex、Antigravity 配额和消耗预测，查看本机及 WSL 中的会话详情，并在用户主动启用后从手机回应 Allow 或 Deny 权限提示。Smart Stack 可在一个位置叠放最多 12 个组件，页面可通过滑动、圆点或音量键切换；多部手机能够使用各自布局，一部手机也可在多台已配对电脑间切换。快速安装脚本会下载最新版、校验 SHA 256、处理缺失依赖和开机启动，还可经 USB 安装手机端；再次运行能够更新或修复，同时保留设置与配对。组件最终能显示什么仍取决于主机硬件、已安装工具和权限，Android 应用只从仓库发布页提供。"
+      "analysis_source": "ac554914dc294e3874718dfb4e4f37d7d517359e968129f7aaf47c6273b4abdc",
+      "analysis_zh": "一部闲置 Android 手机装上 PhoneBox 后，可以常驻桌面显示电脑状态，也能像触控控制台一样执行操作。它由全屏手机应用和小型 desktop agent 配合工作，不要求 root、PhoneBox 账号或云服务，Windows、Linux 与 macOS 均可连接。浏览器里的可视化编辑器提供 142 widgets、30 templates、多页面和 Live preview；用户可在 12 × 6 网格中拖放、缩放组件，用页面圆点、滑动或音量键切页，Smart Stack 还能在一个位置叠放最多 12 个组件。显示内容涵盖 CPU、GPU、内存、磁盘、网络、音乐、天气、日历和计时器，也能呈现 Claude、Codex、Antigravity 的额度与重置时间、WSL 内外的本地编码会话、GitHub 审查和 CI 状态；授权后，还可直接在手机上回应 AI 会话的 Allow 或 Deny 提示。控制侧支持快捷键、宏、应用音量、麦克风、媒体、OBS、Webhook 与 Home Assistant。连接可选 USB debugging 数据线，或在 http://127.0.0.1:8765 开启 Wi Fi 后扫描配对二维码；后者不需要 adb 或开发者选项。多部手机可各用不同布局，一部手机也能在已配对电脑之间切换，整个过程保持本地运行。"
     },
     "esengine/DeepSeek-Reasonix": {
       "source": "DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — leave it running.",
@@ -1680,10 +1692,10 @@
       "analysis_zh": "混杂的 Word、PowerPoint、Excel、OpenDocument、RTF、EPUB、CSV 和 PDF 文件，都可以由 anydoc 转换为统一的 GitHub Flavored Markdown。它先把各类格式解析进共享文档模型，再交给同一个 Markdown serializer，因此标题锚点、表格、转义、脚注、列表和交叉引用不会因输入格式不同而产生另一套规则；公式会从 OMML 或 MathML 等表示转成 LaTeX，嵌入资源的字节与媒体类型则保留在文档模型中。内容识别依据文件字节而非扩展名，文件名标错也能判断真实格式。调用方式覆盖 CLI、Node.js、Python、Rust 和 WebAssembly，浏览器演示会在本机完成转换，不上传文件；Node.js 工作放入 libuv 线程池，Python 会释放 GIL。文本型 PDF 可完全本地处理，但扫描件会返回 NeedsOcr；显式选择 hosted OCR 后，只有确实需要识别的完整文档才会发送到托管 Parse 服务，Rust crate 则始终不发起网络请求。README 的基准测试覆盖十四种格式和一百份真实文档，强调纯 Rust 路径的低延迟以及跨格式输出一致性。"
     },
     "firecrawl/firecrawl": {
-      "source": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "zh": "通过一个 API 搜索、抓取并访问 550 多个数据源，增强智能体知识能力。",
-      "analysis_source": "ca863012ad96db2ca2781094d5383df40e93face59ea3506aac6102fa40ad214",
-      "analysis_zh": "Firecrawl 把网页知识获取分成三种运行形态：Firecrawl Local 是装在个人电脑上的单个二进制，可执行 scrape、crawl、map 和 batch scrape，把页面转成干净 Markdown，并以 MCP server 接入 Claude Code、Cursor、Gemini CLI、Codex 等工具；Firecrawl Cloud 承担无需自管基础设施的规模化抓取、搜索、Interact、Agent 与 Alexandria；若要完全掌控队列、worker 和数据库，则可部署 apps/api 下的完整服务。Local 不要求数据库、队列或容器，静态页直接处理，需要 JavaScript 的页面调用本机 Chrome 或 Chromium，PDF 与 Office 文档也在本地解析；serve 会在 3002 端口提供兼容 Firecrawl v2 API 的 localhost 服务，现有 SDK 只需改 API URL。默认情况下，本地无法加载的单页可回退到 Cloud，并在结果中标记来源；设置 FIRECRAWL_CLOUD=off 可保持全程本地。Cloud 除 Markdown 外还能返回 structured JSON、screenshots 和 browser actions，而 Alexandria 通过同一套 API、MCP 或 CLI 暴露 550+ data providers，智能体可以先发现工具、查看输入与价格，再按需调用结构化数据。"
+      "source": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "zh": "连接智能体与网络及 Alexandria 知识库的知识基础设施。",
+      "analysis_source": "e659faa36607ac8e3ed9026c780751a738ac1eeaa23ea7a2c8c4085359ea9510",
+      "analysis_zh": "Firecrawl 把智能体获取外部知识的路径分成三种形态：Firecrawl Local 是运行在个人机器上的单一二进制，可将网页整理为 Clean Markdown，并提供本地 MCP server 与兼容 Firecrawl v2 API 的服务；Firecrawl Cloud 承担规模化运行，额外开放 Search、Interact、Agent 和 Alexandria；也可以从 apps/api 自行部署完整服务。常用工作流不止抓取单页：Scrape 可返回 Markdown、structured JSON 和 screenshots，Crawl 会遍历整站并轮询异步任务，Map 用于立即发现站点 URL，Batch Scrape 则批量处理多个地址。动态页面会调用本机 Chrome 或 Chromium，PDF 与 Office 文档也能在本地解析；没有浏览器时仍可处理静态页，并对需要渲染的页面给出警告。运行 init 后，工具会发现 Claude Code、Cursor、Gemini CLI、Codex 等客户端，备份配置并注册 MCP server；serve 则在 3002 端口启动本地 API，SDK 只需把地址改为 http://localhost:3002。Alexandria 的特点是直接调用公司申报、法院判决、论文等数据提供方，让答案附带来源，而非只抓取转述这些资料的网页。"
     },
     "firecrawl/pdf-inspector": {
       "source": "Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing decisions.",
@@ -1852,8 +1864,8 @@
     "harry0703/MoneyPrinterTurbo": {
       "source": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "zh": "通过 AI 大模型和自动化工作流，根据主题或关键词生成高清短视频",
-      "analysis_source": "cbc079f51bf3c4e93eb2de562375447254ea7af041673d0fbc15c9593dd37961",
-      "analysis_zh": "只需输入视频主题或关键词，MoneyPrinterTurbo 就能把短视频制作拆成一条自动运转的流水线：先生成或改写多语言视频脚本，再完成配音、素材匹配、字幕、配乐和剪辑，最终输出高清成片；每个环节也允许换成自定义脚本、本地图片和视频、上传配音或本地音乐。创作者可从 AI Agent、WebUI、API 和 CLI 四种入口启动任务，批量生成多条成片，并查看脚本、配音、素材下载、片段处理到最终渲染的阶段进度。素材既可取自高清库存，也能通过多种文生视频和图片服务生成原创画面；片段支持调整时长、速度、转场、裁剪方式及匹配顺序。配音侧集成 Edge TTS、Azure Speech、ElevenLabs 等服务，其中 Edge TTS 免费且无需 API Key，还能用 [pause: 2s] 控制停顿；字幕可依据 TTS 时间戳或本地 Whisper 生成，并提供整句、逐词显示和动画样式。成片覆盖 9:16、16:9 与 1:1 三种画幅，完成后还可跨平台发布至 TikTok、Instagram 和 YouTube Shorts，由 LLM 补充标题、文案和话题标签。另有独立 CLI 支持场景修改、版本比较，并复用未变化的渲染产物，适合反复调整内容而不必每次全量重做。"
+      "analysis_source": "b802abbbcbf3adf27b4eb91e162e7027b0cbf3a26f09a183ef6ab7e37e0ef04e",
+      "analysis_zh": "输入一个主题或关键词后，MoneyPrinterTurbo 可以依次完成视频脚本、配音、素材匹配、字幕、背景音乐和最终剪辑，也允许在每个环节替换成自定义内容。操作入口覆盖 AI Agent、WebUI、API 和 CLI，既能直接生成单条作品，也能批量处理多条成片，并在界面中显示脚本、配音、素材下载、片段处理和渲染进度。素材既可上传本地图片和视频，也可接入库存资源、文生视频或图片服务；片段能够调整时长、速度、转场及裁剪方式，并按随机或顺序规则匹配。声音部分提供 Edge TTS 等多种服务，也支持上传配音或完全关闭配音；字幕可依据 TTS 时间戳或本地 Whisper 生成，支持整句、逐词与动画样式。输出覆盖 9:16、16:9 和 1:1 三种画幅，完成后还能一键跨平台发布到 TikTok、Instagram 和 YouTube Shorts，由 LLM 补充标题、文案和话题标签。任务历史、生成设置与 API Key 可以导入、导出和恢复，独立 CLI 还支持场景修改、版本比较以及复用未变化的渲染产物。"
     },
     "harveyai/harvey-labs": {
       "source": "A benchmark built to evaluate and improve agent capabilities for supporting legal work.",
@@ -2112,8 +2124,8 @@
     "kingcharleslzy-ai/dsh-purge": {
       "source": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
       "zh": "DeepSeek Harness 社区维护版，支持宿主兼容、状态诊断、提示词管理、更新及本机备份回滚。",
-      "analysis_source": "1e4f81c079dde9ff9bcdabbf3d20dc901d4d6cbe0688226121376b2048810cd7",
-      "analysis_zh": "dsh purge Community 将 DeepSeek Harness 的补丁状态、提示词配置、诊断、更新和恢复集中到本机面板与命令行中。左侧栏整页设置先给出当前结论和“应用”主操作，其余配置折叠展示；安装、注入与锚点是否就绪，可用 purge community selfcheck 逐层查看证据，也能通过 purge community diagnose 找出锚点漂移的文件、行号和候选位置。每次安装、应用或回滚前会建立快照，purge community backup / rollback 可在没有界面时完成备份与恢复，最近动作和占用情况也有记录。首次安装可走 DSH 插件市场或官方 CLI；需要保留旧版设置、迁移和校验 Release SHA256 时，则使用社区安装器并先执行 dry run。安装过程不会自动应用宿主补丁、重启 DSH、修改代理或全局 npm 源。excludePresets 还能让 roleplay、minimal 等指定预设跳过提示词注入，同时保留命令、面板和工具，便于并行会话与子 Agent 分别采用自己的规则。"
+      "analysis_source": "ea6919eac96aac02fc7b8b6fa595592e7b29fc8b66f1189c40892a1b79a4d484",
+      "analysis_zh": "在 DeepSeek Harness 中，dsh purge Community 把补丁状态、提示词规则、更新和恢复集中进左侧栏整页面板，目标是减少 Agent 连续工作时反复确认和中断的摩擦，但不会修改模型本身。安装可以走 DSH 官方界面、官方 CLI，或带校验和迁移能力的社区安装器；后者会在操作前建立快照、保留既有设置，并核对版本与入口，不过不会自动应用宿主补丁、重启 DSH、修改代理或清理缓存。日常排查可先运行 purge community selfcheck 查看逐层状态与证据，用 purge community diagnose 定位锚点漂移，再通过运行时探针确认注入是否真正到达模型；备份占用、最近动作和更新偏好也能在维护区查看。excludePresets 可让 roleplay、minimal 等预设跳过 Purge 提示词注入，同时保留面板、命令和工具。回退时既可在“Purge → 状态 → 本机备份”选择快照，也可使用 purge community backup / rollback，形成从检查、变更到撤销都有记录的本机工作流。"
     },
     "koala73/worldmonitor": {
       "source": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
@@ -2428,8 +2440,8 @@
     "morluto/rea": {
       "source": "Reverse engineer anything with agents, from app behavior down to native binaries.",
       "zh": "借助智能体逆向分析一切，从应用行为深入到原生二进制文件。",
-      "analysis_source": "80c7150101a4fc92147a5bdef64ae9d7642933b4c1694872d6ccfe3c255f65d1",
-      "analysis_zh": "REA: Reverse Engineer Anything 把二进制、应用与运行时行为的逆向工具统一到一个 MCP 中，让智能体可以围绕具体功能追踪代码、返回证据与限制，再据此解释实现或重建功能；同一套工作流也能从 CLI 使用。执行 npx rea-agents setup 后，安装程序会备份既有配置、注册 MCP 连接并加入调查技能，用户审核方案并重启智能体即可开始。它能检查 native binaries、JavaScript 和 Electron 应用、网站、.NET assemblies、Android 应用、固件以及录制的运行时和网络活动。深层原生分析可连接已有 Hopper、Ghidra、IDA 或 Kuna，静态 JavaScript 与 .NET 检查则不依赖原生分析引擎。针对 Electron 目录或 ASAR，结果会呈现模块、导入关系和 Electron 边界；原生分析则返回伪代码与汇编。分析在本地完成，REA 不上传目标应用，但智能体模型提供方仍有自己的数据政策。README 展示的案例还包括从 x86 指令恢复声像计算、追踪 Notion 剪贴板的 preload 与 IPC 链路，以及重建 PC‑98 游戏的角度算法，突出了从观察功能到验证重构的完整证据链。"
+      "analysis_source": "fe4f3bb8ab1783a73e5c080dd6cb1b8cf66873103ae38a0ff9d25c378017d9d8",
+      "analysis_zh": "看到某个应用功能却拿不到源码时，可以让智能体通过 REA 沿着实际实现逐层追踪：从网站、JavaScript 和 Electron 模块，到 .NET assemblies、Android 应用、固件及 native binaries，最终用返回的证据解释行为并协助重建功能。执行 npx rea agents setup 会让用户选择智能体、审阅安装计划，随后备份原配置，注册 MCP 连接并安装调查指令；重启客户端后即可围绕目标应用和具体功能提问。同一套工作流也能从 CLI 使用，例如检查解包后的 Electron 目录或 ASAR，结果会列出 modules、imports、Electron boundaries 及对应证据。深度原生分析可接入已有的 Hopper、Ghidra、IDA 或 Kuna，而静态 JavaScript 与 .NET 检查不依赖原生分析引擎。分析在本机运行，每项结论会同时说明证据和局限；智能体还能据此继续追问、编写实现并测试。仓库给出的案例包括从 x86 指令还原 DX Ball 声像计算、追踪 Notion 的 Electron clipboard bridge，以及从 16 位指令恢复 PC-98 游戏的弹幕角度算法，突出了可验证的追踪过程，而不只是生成一段猜测性的反编译说明。"
     },
     "msitarzewski/agency-agents": {
       "source": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
@@ -3096,8 +3108,8 @@
     "thedotmack/claude-mem": {
       "source": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "zh": "记录并压缩智能体会话，将相关上下文注入后续会话的持久记忆工具。",
-      "analysis_source": "109eb6134f131e9875dd73a061424d0de17281ad6383fc0d7035691612311bff",
-      "analysis_zh": "编码智能体跨会话遗忘时，Claude Mem 会在主智能体旁运行第二个智能体，持续记录工作中的 observations，并将其压缩成分层索引；新会话先获得简短概要，只在需要时再打开完整细节，从而避免反复读文件、重问问题或重踩已经修复的错误。安装可运行 npx claude-mem install，交互式流程会准备本地运行时并打开浏览器，让用户选择智能体、集成、skills、模型和用量分析；无人值守时则可用 npx claude-mem install --setup defer，把配置入口留到用户下次访问。记忆默认保存在本机，Cloud sync 需要主动开启；若不想发送匿名统计，可执行 npx claude-mem telemetry disable。除了自动召回，mem-search 还按 index、timeline、details 三步检索项目历史，控制上下文消耗；My Work 用于查看实时请求、进度、人工交接和待复核队列，TeamBrain 则提供可选的团队共享工作区。Claude Code、Codex、Cursor、OpenCode 等宿主可以记录并使用记忆，而部分仅支持搜索的宿主不会把自身会话写入记忆。"
+      "analysis_source": "4bb2bf75458c5bd741fd4258091e4d96a35b74ccce359d261749863a2f8998fd",
+      "analysis_zh": "Claude Mem 在编码 Agent 旁边运行一个负责记笔记的第二 Agent，把工作过程转成观察记录；下一次会话不会塞入全部历史，而是先给出紧凑索引，等需要时再逐层打开时间线和细节。安装入口是 npx claude-mem install：交互式设置会启动本地运行时并在浏览器中让用户选择 Agent、集成、技能、模型和统计选项；若用户暂时不在，可以使用 npx claude-mem install --setup defer 预先准备环境，把选择留到首次访问。记忆默认保存在 ~/.claude-mem，本地运行，Cloud sync 需要主动开启；匿名使用统计默认开启，可用 npx claude-mem telemetry disable 关闭。检索功能按索引、时间线、详情三个阶段逐层查找项目历史，避免为了找一条信息加载整段记录；My Work 则在 worker 页面展示实时请求、进度、人工交接与待复核队列。需要区分的是，Copilot CLI、Goose、Roo Code、Warp 和 Zed 只能搜索已有记忆，其会话本身不会被记录，而 npm install -g claude-mem 仅安装 SDK，不会注册插件钩子或工作服务。"
     },
     "tinyhumansai/openhuman": {
       "source": "Your Personal AI super intelligence. A brain that builds a local-first memory of your life, a fantastic orchestrator of agent fleets and workflows, and a deep researcher.",
@@ -3150,8 +3162,8 @@
     "tt-a1i/archify": {
       "source": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "zh": "将想法、计划或代码库转为交互式图表或单页答案的智能体技能",
-      "analysis_source": "8576f173e49954bba2e7f403e3af49704060d424edea0d60a28bf16d0fcac8a9",
-      "analysis_zh": "给 AI 智能体一句想法、问题或计划，Archify 会把回答整理成可探索、修改和分享的交互式 HTML；也可以让智能体读取代码仓库，生成有源码依据的架构图。它可用于 Cursor、Claude Code、Codex CLI 和 OpenCode，安装后继续用自然语言提出“加入认证”“高亮缓存未命中路径”或“切换浅色主题”等修改即可。表达形式不局限于图：10 diagram types 用于架构、流程和关系呈现，one page answer 则把结论放在前面，再按问题拆成包含表格、步骤、图表、代码与可验证图形的面板。图中的步骤会随阅读点亮对应部分，节点可打开完整交互视图；引用仓库内容时，源码片段会固定到具体 commit，并在 source card 中打开。最终产物是单个 HTML 文件，可切换四种样式与明暗主题，也能导出 PNG、WebP、JPG 长图或打印为 PDF。Architecture Diagnosis、Story walkthroughs 和 PR/MR walkthroughs 进一步把系统诊断、仓库导览及变更讲解串成可演示内容，并支持导出 1080p video。"
+      "analysis_source": "ab4dca3f0207233cc570547cad28e202da5846ca3117c3a8709990ac2f7f2f80",
+      "analysis_zh": "给 AI 智能体一句想法、一个问题或一份计划，Archify 会产出可探索、修改和分享的 interactive HTML；输入也可以是一整个代码仓库，让智能体阅读源码后绘制有依据的架构图。安装后可在 Cursor、Claude Code、Codex CLI 或 OpenCode 中直接描述需求，再用“Add authentication”“Highlight the cache miss path”之类的后续指令局部调整内容。它提供 10 diagram types，不只表现系统组件关系，也能呈现工作流、时序路径、旅行计划或学习地图；Architecture Diagnosis 用来诊断架构，PR/MR walkthroughs 可讲解代码变更，Story walkthroughs 则能把演示导出为 1080p video。遇到复杂流程、比较、诊断或测试报告时，Archify 还能生成 one page answer：先给结论，再以每个面板回答一个问题，组合表格、步骤、图表、代码与经过校验的图，并让阅读步骤同步点亮相关节点。仓库证据会固定到具体 commit，声明可关联编号来源；点击节点可进入完整交互视图，针对某个面板追问后，智能体只需修订那一部分。最终结果是单个 HTML 文件，可切换四种风格和明暗主题，也可导出 PNG、WebP、JPG 长图或打印成 PDF；通过全局规则还能将自动生成解释页设为按需或始终开启。"
     },
     "tw93/Mole": {
       "source": "🐹 Keep your Mac and PC clean, light, and running like new. Fast open-source CLI, plus native Mac and Windows apps.",
@@ -3406,8 +3418,8 @@
     "yetone/magpie": {
       "source": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "zh": "汇集 Claude、ChatGPT、Copilot 等订阅额度，供各类智能体自动接续使用",
-      "analysis_source": "abe02d8ff033ba5819956f01768956f8da663c1f5a49b963c58999475110f174",
-      "analysis_zh": "同时订阅 Claude、ChatGPT、Copilot、Gemini、GLM 或 Kimi Code，却发现额度与客户端彼此割裂时，magpie 可以把这些订阅账号、按量付费密钥和本地模型收进同一个资源池。它在本机启动 127.0.0.1:3425 网关，同时兼容 OpenAI Chat、OpenAI Responses、Anthropic Messages 和 Gemini 协议，并负责转换流式输出、工具调用与推理内容；Claude Code、Codex 等智能体仍使用自己的配置文件，magpie 只原子改写其中关键配置，保留原有注释、顺序和格式。安装后先到 Providers → Add provider 添加密钥或登录订阅，再在 Agents 页面为每个已安装智能体选模型，新会话便会采用新设置。多个账号可在额度耗尽时依次接替，routing group 还能继续切换模型或供应商；如果只有单账号且没有分组，错误仍会传给智能体。Profiles 可把整套智能体配置保存成 Budget、Focus 等方案并一次切换。隐私遮罩默认关闭，启用 Settings → Privacy 后，提示词中的密钥、密码和邮箱会先在本机替换为占位符，响应返回后再还原。终端用户还可用 magpie accounts discovery off 禁止读取 Claude Code、Codex 文件及 Keychain 中的登录信息。"
+      "analysis_source": "1feaab08f13f0c4f2f8745f3ce95cad8e58c5531193fdc4ea46623422d2dc23c",
+      "analysis_zh": "当 Claude、ChatGPT、Copilot、GLM 或 Kimi 等订阅分散在不同工具里时，magpie 用一个桌面应用和本地 gateway 把账号、API key 与本地模型汇入同一模型列表，再把选中的配置写回各智能体原有文件。用户先在 Providers → Add provider 添加预设、密钥或订阅登录，再到 Agents 页面为 Claude Code、Codex、Claude Desktop 等工具挑选模型；新会话随即采用新配置，原文件的注释、顺序和格式仍会保留。gateway 监听 127.0.0.1:3425，可处理 OpenAI Chat、OpenAI Responses、Anthropic Messages 和 Gemini 协议，并连同流式输出、工具调用及推理内容一起转换。多账号可在额度耗尽后自动接替，routing group 还能继续切换模型或供应商；若只有单一账号且没有分组，错误仍会传给智能体。Profiles 可保存整套智能体配置并一键切换“Budget”或“Focus”等工作状态。Privacy masking 默认关闭，启用后会先在本机把提示词中的密钥、密码和邮箱替换为占位符，收到回复后再还原，使真实值不离开电脑。它同时提供菜单栏应用、窗口、TUI、Web UI 和 CLI，并支持 macOS、Windows、Linux、Docker 与 Termux。"
     },
     "yihui-dev/awesome-opus5-5-videos": {
       "source": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
