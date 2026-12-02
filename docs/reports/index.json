@@ -10419,8 +10419,329 @@
     {
       "id": "hot-rising",
       "name": "GitHub 热门增长仓库",
-      "latest": "2026-12-01",
+      "latest": "2026-12-02",
       "reports": [
+        {
+          "report_type": "hot-rising",
+          "date": "2026-12-02",
+          "generated_at": "2026-12-02T09:04:47+08:00",
+          "discovered_count": 987,
+          "candidate_count": 100,
+          "item_count": 100,
+          "analysis_count": 100,
+          "daily_trending": [
+            {
+              "rank": 1,
+              "name": "mvanhorn/last30days-skill",
+              "trending_rank": 10,
+              "stars_today": 757
+            },
+            {
+              "rank": 2,
+              "name": "google-labs-code/stitch-skills",
+              "trending_rank": 11,
+              "stars_today": 465
+            },
+            {
+              "rank": 3,
+              "name": "elementalsouls/Claude-BugHunter",
+              "trending_rank": 1,
+              "stars_today": 1587
+            },
+            {
+              "rank": 4,
+              "name": "cathrynlavery/diagram-design",
+              "trending_rank": 9,
+              "stars_today": 897
+            },
+            {
+              "rank": 5,
+              "name": "firecrawl/firecrawl",
+              "trending_rank": 6,
+              "stars_today": 814
+            },
+            {
+              "rank": 6,
+              "name": "HKUDS/CLI-Anything",
+              "trending_rank": 3,
+              "stars_today": 618
+            },
+            {
+              "rank": 7,
+              "name": "jingyaogong/minimind",
+              "trending_rank": 4,
+              "stars_today": 699
+            },
+            {
+              "rank": 8,
+              "name": "zhouxiaoka/autoclip",
+              "trending_rank": 16,
+              "stars_today": 799
+            },
+            {
+              "rank": 9,
+              "name": "mjmirza/app-store-compliance",
+              "trending_rank": 12,
+              "stars_today": 571
+            },
+            {
+              "rank": 10,
+              "name": "XiaoYouChR/Ghost-Downloader-3",
+              "trending_rank": 15,
+              "stars_today": 821
+            },
+            {
+              "rank": 11,
+              "name": "toeverything/AFFiNE",
+              "trending_rank": 14,
+              "stars_today": 485
+            },
+            {
+              "rank": 12,
+              "name": "Tracer-Cloud/opensre",
+              "trending_rank": 13,
+              "stars_today": 314
+            },
+            {
+              "rank": 13,
+              "name": "cursor/plugins",
+              "trending_rank": 5,
+              "stars_today": 228
+            },
+            {
+              "rank": 15,
+              "name": "obra/superpowers",
+              "trending_rank": 2,
+              "stars_today": 1022
+            },
+            {
+              "rank": 21,
+              "name": "nginx/nginx",
+              "trending_rank": 7,
+              "stars_today": 145
+            },
+            {
+              "rank": 22,
+              "name": "openvinotoolkit/openvino",
+              "trending_rank": 8,
+              "stars_today": 164
+            }
+          ],
+          "weekly_trending": [
+            {
+              "rank": 1,
+              "name": "mvanhorn/last30days-skill",
+              "trending_rank": 6,
+              "stars_today": 4939
+            },
+            {
+              "rank": 2,
+              "name": "google-labs-code/stitch-skills",
+              "trending_rank": 2,
+              "stars_today": 2622
+            },
+            {
+              "rank": 14,
+              "name": "alibaba/open-code-review",
+              "trending_rank": 5,
+              "stars_today": 1761
+            },
+            {
+              "rank": 16,
+              "name": "kajisho5/ffmpeg-skill",
+              "trending_rank": 15,
+              "stars_today": 2804
+            },
+            {
+              "rank": 17,
+              "name": "meta/astryx",
+              "trending_rank": 10,
+              "stars_today": 1529
+            },
+            {
+              "rank": 18,
+              "name": "GoogleChrome/modern-web-guidance-src",
+              "trending_rank": 3,
+              "stars_today": 1487
+            },
+            {
+              "rank": 19,
+              "name": "ChromeDevTools/chrome-devtools-mcp",
+              "trending_rank": 7,
+              "stars_today": 969
+            },
+            {
+              "rank": 20,
+              "name": "backnotprop/plannotator",
+              "trending_rank": 1,
+              "stars_today": 1222
+            },
+            {
+              "rank": 23,
+              "name": "we-promise/sure",
+              "trending_rank": 12,
+              "stars_today": 1015
+            },
+            {
+              "rank": 24,
+              "name": "tradermonty/claude-trading-skills",
+              "trending_rank": 8,
+              "stars_today": 1116
+            },
+            {
+              "rank": 25,
+              "name": "ag-ui-protocol/ag-ui",
+              "trending_rank": 9,
+              "stars_today": 883
+            },
+            {
+              "rank": 27,
+              "name": "dream-num/univer",
+              "trending_rank": 14,
+              "stars_today": 826
+            },
+            {
+              "rank": 31,
+              "name": "n8n-io/nod",
+              "trending_rank": 4,
+              "stars_today": 2504
+            },
+            {
+              "rank": 34,
+              "name": "obsidianmd/obsidian-skills",
+              "trending_rank": 13,
+              "stars_today": 1935
+            },
+            {
+              "rank": 74,
+              "name": "pookjw/HermesEnabler",
+              "trending_rank": 11,
+              "stars_today": 253
+            }
+          ],
+          "new_projects": [
+            {
+              "rank": 72,
+              "name": "deepseek-ai/DeepInfer"
+            },
+            {
+              "rank": 85,
+              "name": "l0ng-ai/openidea"
+            },
+            {
+              "rank": 97,
+              "name": "havenicec/google-qr-sms-helper"
+            },
+            {
+              "rank": 98,
+              "name": "DuarteSantos8/openGym"
+            }
+          ],
+          "warnings_count": 0,
+          "item_names": [
+            "mvanhorn/last30days-skill",
+            "google-labs-code/stitch-skills",
+            "elementalsouls/Claude-BugHunter",
+            "cathrynlavery/diagram-design",
+            "firecrawl/firecrawl",
+            "HKUDS/CLI-Anything",
+            "jingyaogong/minimind",
+            "zhouxiaoka/autoclip",
+            "mjmirza/app-store-compliance",
+            "XiaoYouChR/Ghost-Downloader-3",
+            "toeverything/AFFiNE",
+            "Tracer-Cloud/opensre",
+            "cursor/plugins",
+            "alibaba/open-code-review",
+            "obra/superpowers",
+            "kajisho5/ffmpeg-skill",
+            "meta/astryx",
+            "GoogleChrome/modern-web-guidance-src",
+            "ChromeDevTools/chrome-devtools-mcp",
+            "backnotprop/plannotator",
+            "nginx/nginx",
+            "openvinotoolkit/openvino",
+            "we-promise/sure",
+            "tradermonty/claude-trading-skills",
+            "ag-ui-protocol/ag-ui",
+            "morluto/rea",
+            "dream-num/univer",
+            "stablyai/orca",
+            "BaaRai/ARTEX",
+            "Ebony-Vinyl/dsh-our-free-model",
+            "n8n-io/nod",
+            "affaan-m/ECC",
+            "mattpocock/skills",
+            "obsidianmd/obsidian-skills",
+            "ccch1mneyyy/dsh-Go",
+            "deepseek-ai/deepseek-harness",
+            "storytold/craft-anything",
+            "pingdotgg/t3code",
+            "DietrichGebert/ponytail",
+            "erkamyaman/rust-anything",
+            "yetone/magpie",
+            "heygen-com/hyperframes",
+            "debpalash/VoiceStudio",
+            "janestreet/agent_skills",
+            "pbakaus/impeccable",
+            "nextlevelbuilder/ui-ux-pro-max-skill",
+            "Graphify-Labs/graphify",
+            "ersinkoc/phonebox",
+            "anthropics/skills",
+            "Alishahryar1/free-claude-code",
+            "anefzaoui/misterdownloadmanager",
+            "Leonxlnx/taste-skill",
+            "heydamir/unslop",
+            "Gathin23/cleanyourtv",
+            "tt-a1i/archify",
+            "cloudflare/security-audit-skill",
+            "libracoder/kiri",
+            "Niko1221/Strata",
+            "storytold/photocraft",
+            "4lwayz/portwatch-vi",
+            "JuneYaooo/rea-video",
+            "KnifeLemon/Filee",
+            "lemomo-ai/lemo-opuscar",
+            "NousResearch/hermes-agent",
+            "JuliusBrussee/caveman",
+            "paperclipai/paperclip",
+            "amosblomqvist/learnharness",
+            "milind-soni/OpenMausBot",
+            "OpenMontageInc/OpenMontage",
+            "jub0t/Concat",
+            "farion1231/cc-switch",
+            "deepseek-ai/DeepInfer",
+            "anomalyco/opencode",
+            "pookjw/HermesEnabler",
+            "blader/humanizer",
+            "nexu-io/open-design",
+            "Panniantong/Agent-Reach",
+            "kingcharleslzy-ai/dsh-purge",
+            "github/spec-kit",
+            "thedotmack/claude-mem",
+            "boykopovar/AnyPS5",
+            "hugohe3/ppt-master",
+            "EL4CTEO/fast-anything",
+            "addyosmani/agent-skills",
+            "l0ng-ai/openidea",
+            "msitarzewski/agency-agents",
+            "nightly-labs/openbot",
+            "cheaper-inference/OmniRoute",
+            "career-ops-hq/career-ops",
+            "eternity4719/HowToLiveBetter",
+            "togg53192-cmd/jailbreaks",
+            "RoutineMiku/apkstart",
+            "google/elephant-goldfish-model",
+            "Lee-xeo/Claude-Cage",
+            "Eynnzerr/TelemetryCleaner",
+            "earendil-works/pi",
+            "havenicec/google-qr-sms-helper",
+            "DuarteSantos8/openGym",
+            "tangency-labs/solidcraft",
+            "bilawalsidhu/gods-eye-view"
+          ],
+          "report_path": "reports/hot-rising/2026-12-02.md"
+        },
         {
           "report_type": "hot-rising",
           "date": "2026-12-01",
