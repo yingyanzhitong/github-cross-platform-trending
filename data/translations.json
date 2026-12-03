@@ -50,8 +50,8 @@
     "Devolutions/UniGetUI": {
       "source": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
       "zh": "图形化包管理器管理工具。",
-      "analysis_source": "48dc1e74b5a6548d977f282a4eaa865596aea586da6b436024b75242fc06d84f",
-      "analysis_zh": "在 UniGetUI 里，原本分散于多个命令行工具的软件管理动作被收进一个图形界面：用户可以跨不同来源 discover、install、update 和 uninstall 软件，不必逐一记忆各包管理器的命令。它以 Windows 10 和 11 为主要运行环境，整合 WinGet、Scoop、Chocolatey，也覆盖 Homebrew、APT、DNF、Pacman、Flatpak、Snap、pip、npm、Bun、.NET Tool 与 PowerShell Gallery 等，并提供 macOS 和 Linux 构建。软件包仍由第三方提供，因此来源和发布者需要由使用者自行判断，UniGetUI 与所集成的包管理器也不存在隶属关系。README 特别强调官方站点只有 https://devolutions.net/unigetui/，官方源码仓库只有 https://github.com/Devolutions/UniGetUI，并明确警告 wingetui • com 和 unigetui • com 是第三方托管的假网站。项目最初由 Martí Climent 创建，如今由 Devolutions 维护，同时保持免费、开源、独立和社区驱动。"
+      "analysis_source": "076d2323af5e88ba378f755df03e49dfc9fd29085fa70c85091dbae229557c09",
+      "analysis_zh": "UniGetUI 将多个命令行包管理器收进同一个直观图形界面，用户不必分别记忆各套命令，就能完成软件的 discover、install、update 和 uninstall。它以 Windows 10 和 11 为主要平台，整合 WinGet、Scoop、Chocolatey，也提供 macOS 与 Linux 构建，并支持 Homebrew、MacPorts、APT、DNF、Pacman、Flatpak、Snap、pip、uv、npm、Bun、.NET Tool 和 PowerShell Gallery 等工具。软件包仍由第三方提供，因此来源与发布者需要由用户自行判断，UniGetUI 与所接入的包管理器也没有隶属关系。项目最初由 Martí Climent 创建，现由 Devolutions 维护，继续保持免费、open source、MIT licensed 和社区驱动。README 还特别警告 wingetui.com 与 unigetui.com 是第三方托管的假网站；官方站点为 https://devolutions.net/unigetui/，源码仅以 GitHub 上的 Devolutions/UniGetUI 仓库为准。"
     },
     "Ebony-Vinyl/dsh-our-free-model": {
       "source": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
@@ -180,8 +180,8 @@
     "OpenHands/OpenHands": {
       "source": "🙌 OpenHands: AI-Driven Development",
       "zh": "基于AI驱动的软件开发平台。",
-      "analysis_source": "30d24b7ea85cae03f93a42143a5c698427fe3d8af51efd686f22b2aed9627f44",
-      "analysis_zh": "Agent Canvas 把多个编程智能体集中到一个可自托管、持续在线的开发控制中心里：用户既可以启动对话处理编码工作，也可以把日常工程任务编排成自动化流程，例如生成报告并发布到 Slack，或把 GitHub issue 自动拆解为任务。它默认在本机运行，同时允许连接不同的 agent backends，让智能体实际运行在 Docker、虚拟机、远程服务器、企业基础设施、OpenHands Cloud 或 OpenHands Enterprise 上，并可在本地、远程和云端后端之间切换。开箱即用的是 OpenHands，也能接入 Claude Code、Codex、Gemini CLI、Pi、OpenCode，以及任何兼容 Agent Client Protocol (ACP) 的智能体。自动化任务既可定时执行，也可由 webhook events 触发，并能连接 Slack、GitHub、Linear、Notion 等服务；模型方面不限定供应商，可以自带任意 LLM。整体设计的辨识度在于，它没有把能力锁死在单一智能体或运行环境中，而是用统一画布管理对话、后端、集成和自动化。"
+      "analysis_source": "4812e589d9e40fb776fe55d85f5698f8f8e4781e88b338539cf4d4824f2776dd",
+      "analysis_zh": "Agent Canvas 把多个编码智能体与自动化任务收进一个可自托管、持续运行的开发控制中心。用户可以启动对话，也能把日常工程工作编排成 automation，例如生成报告并发布到 Slack，或自动把 GitHub issues 拆解为任务；这些流程既可按计划运行，也能由 webhook events 触发，并可连接 GitHub、Linear、Notion 等服务。系统默认在本机运行，但 agent backends 可以位于 Docker containers、VMs 或公司内部基础设施，也可选择 OpenHands Cloud 或 OpenHands Enterprise；切换本地、远程和云端后端时，操作焦点仍保持在统一界面中。开箱即用的是开源 OpenHands agent，同时也支持 Claude Code、Codex、Gemini CLI、Pi、OpenCode，以及任何兼容 Agent Client Protocol (ACP) 的智能体。模型同样不被绑定，用户可以自带任意 LLM。安装范围从个人 laptop、专用 Mac Mini 到 cloud server，因而既能承载临时编码会话，也能作为常驻机器上的工程自动化中枢。"
     },
     "OpenWhispr/openwhispr": {
       "source": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
@@ -192,8 +192,8 @@
     "OrchestratorInc/agent-orchestrator": {
       "source": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
       "zh": "从任务到合并 PR，规划、运行并监督多个智能体，支持桌面及移动端",
-      "analysis_source": "5363ed520403da78984812f47fd7da65c305179fcb80ca55e5a980bd36375eaa",
-      "analysis_zh": "当多个编码智能体同时工作时，真正棘手的往往不是生成代码，而是拆分任务、隔离分支以及持续跟进 CI、审查和合并。Orchestrator.inc 用本地桌面工作区承接整条链路：先把目标交给项目的 main agent，由它规划工作并为每个部分启动 worker；每项任务都有独立的 branch 和 worktree，因此并行修改不会直接挤在同一个工作目录中，代码也留在本机。所有 Sessions 会依据智能体状态、PR、CI 和 reviews 自动进入不同泳道，需要人工介入的内容排在前面。检查失败、审查意见或 merge conflicts 会重新交回拥有对应分支的 worker，直到 PR 获批，reviewer agent 还能在人类审阅前先读一遍提交。单个会话窗口内聚合聊天、额外终端和文件，右侧提供 Summary、Files、Browser、Reviews 等上下文；开启 Developer mode 后，还可通过 Device 标签查看本地 worker 使用的 iOS Simulator 或 Android Emulator。每个任务可单独选择熟悉的 agent 和 model，在结构化聊天或智能体自己的终端中继续操作。"
+      "analysis_source": "1ef06a7a0da88316a94f8eb3798ce5991bb433b167bc231ff6efd13a134fcddf",
+      "analysis_zh": "当多个 coding agents 同时工作时，难点往往从写代码转移到任务拆分、分支隔离、CI 跟踪和审查收口；Orchestrator.inc 用本地桌面工作区把这条链路连起来。用户先把目标交给项目的 main agent，由它规划工作并为每个部分启动 worker，每项任务分别拥有自己的 branch 和 worktree，代码仍留在本机。所有 Sessions 会依据智能体状态、PR、CI 和 reviews 自动进入不同泳道，需要人工处理的事项被推到上方；检查失败、review comments 或 merge conflicts 则会退回负责该分支的 worker，持续修复到 PR 获批，也可安排 reviewer agent 在人工审阅前先读一遍。单个会话窗口集合了 chat、额外 terminals 和 files，右侧还能查看 Summary、Files、Browser 与 Reviews。开启 Developer mode 后，Device 标签可为本地 worker 打开 iOS Simulator 或 Android Emulator。每个任务均可选择不同 agent 和 model，既能在结构化聊天中协作，也能进入智能体自己的终端。"
     },
     "Orkas-AI/Orkas": {
       "source": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys.",
@@ -276,8 +276,8 @@
     "Termix-SSH/Termix": {
       "source": "Self-hosted, plugin-based server management.",
       "zh": "支持自托管和插件扩展的服务器管理工具",
-      "analysis_source": "0b98dade08e86dd98d11cfa747ee657815cd89e53c20a27105ebc4a434a35e01",
-      "analysis_zh": "Termix 采用“精简核心加可拆插件”的服务器管理方式。无论是否安装插件，核心都会管理 Hosts、Credentials、用户、共享和 sessions：主机可按嵌套文件夹、标签及 parent hosts 组织，支持批量编辑、导入导出，也能用 Quick Connect 发起一次性连接；保存的密码和密钥可以跨主机复用，并可为服务器、用户或文件夹设置默认凭据。共享权限分为 connect、view、edit、manage 四级，本地账户、可撤销会话、trusted devices、API keys 与 audit log 也集中管理。秘密信息按用户加密，数据库还能在磁盘上加密；桌面端既可独立运行，也可连接服务器保留账户的离线副本。SSH terminal、remote desktop、file manager、Docker 和 metrics 等则由插件提供，管理员能在 Plugins 标签页安装、更新或移除。默认镜像还附带 Alerts、Classic Layout、Classic Themes、Credential Tools 等插件；数据层默认使用 SQLite，同时支持 PostgreSQL 和 MySQL。"
+      "analysis_source": "4911548446113016150a32b41f504409db91b06328e36690021af8ea0cfd92f2",
+      "analysis_zh": "Termix 把服务器管理拆成稳定的 Core 与可装卸的 Plugins：Core 始终负责 hosts、credentials、users、sharing 和 sessions，SSH terminal、remote desktop、file manager、Docker、metrics 等具体工具则由插件提供，管理员可在 Plugins tab 中安装、更新或移除。主机可以按嵌套文件夹、标签和 parent hosts 组织，支持批量编辑、导入导出，并用 Quick Connect 发起一次性连接；保存的密码和密钥能够跨主机复用，还可按服务器、用户或文件夹设置默认值。共享权限分为 connect、view、edit、manage 四级，账户侧提供可撤销会话、trusted devices、API keys 与 audit log，密码、密钥等秘密按用户加密，数据库也可进行磁盘加密。桌面应用既能独立运行，也能链接 Termix 服务端保留离线账户副本；Web、桌面和移动端均支持 tabs、split screen、可重绑定快捷键、主题与多语言。数据默认落在 SQLite，也可改用 PostgreSQL 或 MySQL，默认镜像还预装 Alerts、Classic Layout、Classic Themes 等插件。"
     },
     "ThinkInAIXYZ/deepchat": {
       "source": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
@@ -341,8 +341,8 @@
     "agalwood/Motrix": {
       "source": "A full-featured download manager.",
       "zh": "功能完善的下载管理器。",
-      "analysis_source": "ada99e82f715c7a19effad420fdbaa9dcb45896329a0bf8316c8924be2a3cc13",
-      "analysis_zh": "从 HTTP、FTP 到 BitTorrent 和 magnet links，Motrix 把多种下载任务收进简洁的桌面界面，同时又把下载内核与 UI 分离。重构后的 Motrix Turbo 采用 Electron、React 和 TypeScript：桌面应用可运行于 macOS、Windows、Linux，同一套内核也能以 Headless server 方式直接跑在 Node.js 或 Docker 中，并为 NAS、家庭服务器提供 Web UI。浏览器扩展和命令行工具通过开放协议 MDXP 与应用通信，协议基于 JSON RPC 2.0；插件则在隔离沙箱内执行。2.5.1 还延续了视频页面预览、画质与字幕选择等能力，可选接入 yt dlp。升级前应备份现有配置和下载记录，因为内置引擎会把 SQLite 数据库升级到 schema 6，旧引擎无法再打开；迁移助手导入的 v1 任务会保持暂停，恢复下载需另行明确操作。"
+      "analysis_source": "672e26bd3e08cf777d9be294425dc2969f1470ae45eff182ffccf086ee0c16ac",
+      "analysis_zh": "Motrix 把 HTTP、FTP、BitTorrent 和 magnet links 等下载方式集中到简洁的桌面界面中，并以深色模式、任务面板和设置页维持直观体验。重构后的 Motrix Turbo 基于 Electron、React 与 TypeScript，但真正有辨识度的是下载核心与界面相互独立：浏览器扩展和命令行工具通过 MDXP 与应用通信，这套开放协议建立在 JSON RPC 2.0 之上，插件则运行于隔离沙箱。同一核心既可驱动 macOS、Windows、Linux 上的 Desktop app，也能作为 Headless server 直接运行于 Node.js 或 Docker，并为 NAS 和家庭服务器提供 Web UI。升级到 2.5.2 前应备份既有配置和下载；其 SQLite 数据库会升至 schema 6，旧引擎无法再打开。桌面 Migration Assistant 可把选中的 v1 任务导入为暂停记录并保留原文件，恢复下载仍需另行确认。"
     },
     "ai-shifu/ChatALL": {
       "source": "Concurrently chat with ChatGPT, Bing Chat, Bard, Alpaca, Vicuna, Claude, ChatGLM, MOSS, 讯飞星火, 文心一言 and more, discover the best answers",
@@ -361,6 +361,12 @@
       "zh": "跨平台OpenGL终端模拟器。",
       "analysis_source": "933bbc713e281552b480a3d550f842cf5069911fd45852d4e0e034c807f4beb8",
       "analysis_zh": "速度与克制塑造了 Alacritty：渲染建立在 OpenGL 之上，默认配置力求合理，同时允许通过 TOML 做深入定制；它倾向于和现有工具组合，而不是在终端内部重新实现所有功能。因此窗口标签页和分屏并未内置，这些职责被留给窗口管理器或 tmux，图形化配置编辑器也不在其取舍范围内。它可运行于 BSD、Linux、macOS 和 Windows，最低要求是 OpenGL ES 2.0，Windows 还需具备 ConPTY 支持。配置说明可通过 man 5 alacritty 阅读；程序不会自动创建配置文件，而会依次在 XDG 配置目录、用户目录及系统目录寻找 alacritty.toml，Windows 则读取 %APPDATA%\\alacritty\\alacritty.toml。性能方面，README 引用 vtebench 衡量终端吞吐量，并强调延迟、帧率和帧稳定性并不容易用单一排名概括，某些终端还会主动减速以节省资源，所以更实际的判断方式仍是拿自己的工作负载测试。当前成熟度仍标为 beta，虽有缺失功能和待修问题，但已有人将其作为日常终端使用。"
+    },
+    "aleksey-hoffman/sigma-file-manager": {
+      "source": "\"Sigma File Manager\" is a free, open-source, quickly evolving, modern file manager (explorer / browser) app for Windows and Linux.",
+      "zh": "适用于 Windows 和 Linux 的免费开源现代文件管理器",
+      "analysis_source": "f9ece316ffe31ca325189bbc9544f4bf2362f074876ebbbd8a378d18af233681",
+      "analysis_zh": "Sigma File Manager 重新组织了 Windows 与 Linux 上浏览、查找和搬运文件的方式。Smart global search 是其最突出的入口：README 宣称可在 2 秒内搜索完整的 1TB 磁盘，并能容忍大小写错误、词序颠倒、漏词、漏符号或缺少扩展名等输入问题。日常浏览可以把多个目录留在 Tabs 中，也能为任意标签页开启 Split view，让两个窗格独立导航并直接传输文件；地址栏支持键盘输入、路径自动补全和快速返回父目录，大型文件夹则可用 glob 模式以及大小、日期、MIME 类型等属性过滤。它还提供 Shortcuts and command palette，把应用动作与扩展命令集中到键盘工作流中。内置 marketplace 与本地文件夹均可安装扩展，扩展能够加入命令、页面、快捷键和设置。跨设备处理文件时，LAN file sharing 可在局域网内共享或串流文件与文件夹，并提供浏览器访问、二维码和 FTP；SSHFS、NFS、SMB、CIFS 等 Network locations 仍标为 Alpha stage。Windows 用户还可将它设为 Default file manager，接管多数日常文件操作，而首页图片、视频、透明度和混合模式等选项则让文件管理界面具有较强的个性化空间。"
     },
     "algerkong/AlgerMusicPlayer": {
       "analysis_source": "043c91eb32500498d81c97bc0546305c41dbbb4d70f7eb7708f994a98d211b7f",
@@ -411,8 +417,8 @@
     "binaricat/Netcatty": {
       "source": "SSH workspace, SFTP, and terminals in one",
       "zh": "集成SSH、SFTP和终端的工作空间工具。",
-      "analysis_source": "24ac765e2bea02b67eb6440f7804b1ca747d8acf81a7945e22e7d29aa78392c3",
-      "analysis_zh": "连接服务器之后，Netcatty 不只是打开一个 SSH 终端，而是把分屏终端、SFTP 文件操作、Vault views、主题和插件集中成统一工作区。内置的 Catty Agent 允许用户直接用自然语言描述运维目标：它可以针对单台服务器执行合适命令、分析输出并汇总健康状态，也能检查日志和资源；涉及多台主机时，则可在一次对话中协调操作。README 给出的 Docker Swarm 示例展示了这种 Multi host orchestration：智能体负责初始化集群、交换 token 并让节点加入，用户主要表达最终意图。底层界面由 Electron、React 和 xterm.js 构建，并提供 Plugin System 扩展功能；目前官方插件 Netcatty Database 与 Netcatty Monitor 仍处于不稳定阶段，因此更适合把它们视为持续演进中的附加能力，而不是已经完全定型的工作流。"
+      "analysis_source": "dcf315127f32432696abcf3c0a5d0ca1aeafec788b4f6988ba9b456fba3fc284",
+      "analysis_zh": "打开 Netcatty 后，SSH 会话、SFTP 文件浏览和终端管理不再是彼此割裂的窗口：用户可以用 Split terminals 同时观察或操作不同会话，通过 Vault views 管理连接信息，再把常用流程集中在同一个工作区。其界面技术栈由 Electron、React 和 xterm.js 组成，并提供自定义主题与多语言界面。最醒目的部分是内置 Catty Agent，它把服务器操作转换成自然语言对话：询问单台服务器健康状况时，助手会选择并执行相应命令、分析输出，再给出诊断摘要；涉及多台机器时，Multi host orchestration 能协调并行任务。README 展示的 Docker Swarm 场景中，它会处理初始化、令牌交换和节点加入，让集群搭建在一次对话中推进。扩展侧提供 Plugin System，可为 Netcatty 增加更多能力；目前官方插件 Netcatty Database 和 Netcatty Monitor 仍处于 unstable stage，因此插件功能更适合在了解其当前成熟度后使用。整体体验强调的不只是连接服务器，而是把终端、文件传输、上下文理解和复杂运维编排放进统一操作空间。"
     },
     "bitwarden/clients": {
       "source": "Bitwarden client apps (web, browser extension, desktop, and cli).",
@@ -489,8 +495,8 @@
     "different-ai/openwork": {
       "source": "The open-source alternative to Claude Cowork (powered by opencode)",
       "zh": "由 opencode 驱动的 Claude Cowork 开源替代方案",
-      "analysis_source": "57a7e98d7b8dd382b6102edda3a83fa4ef967f11bfdad3763fa8eb4a970c68f0",
-      "analysis_zh": "OpenWork 让 AI agents 在用户自己的文件上执行实际工作，同时把桌面工作区与可复用的智能体能力拆开：macOS、Windows 和 Linux 客户端可作为专用操作界面，但并非必需。只需把一个 OpenWork MCP 接入 Codex、Claude Code、Cursor 或其他兼容智能体，就能在不同工具、队友和机器之间复用相同的 skills、MCP servers 与已连接服务。底层建立在 OpenCode 之上，可连接 50+ providers，使用自己的 API key、ChatGPT 登录，或通过 Ollama 和 OpenAI compatible server 运行本地模型；本地使用无需 OpenWork 账户，文件保留在本机，云端服务属于可选项。团队可以共享 skills 和 MCP servers，较大的组织还可借助管理界面发布能力、控制访问，并配置共享或按用户区分的连接，也能自行托管 team control plane。已有 Claude Cowork 配置可迁移过来，包括 skills、Claude compatible plugins 和 MCP servers；OpenWork CLI 则让管理员可以从终端管理团队。"
+      "analysis_source": "3dc878efb6f7265b4e90f17142ef0df7b5cf1ca7b63b96b0d8aa6f26893a2773",
+      "analysis_zh": "把 AI 智能体放进一个可独立使用、也可接入现有工具的工作环境，是 OpenWork 最鲜明的思路。它提供 macOS、Windows 和 Linux 桌面应用，让智能体直接处理用户自己的文件；底层建立在 OpenCode 之上，支持 50 多家模型提供商、自带 API key、ChatGPT 登录以及 OpenAI compatible server。桌面端并非必需：只要向 Codex、Claude Code、Cursor 等兼容智能体添加一个 OpenWork MCP，就能在不同工具、队友和设备之间复用同一套 skills、插件、MCP servers 及已连接服务。团队可以共享这些能力，大型组织还能通过 admin interface 发布能力、控制访问权限，并配置共享或按用户隔离的连接；控制平面也允许 Self host。已有 Claude Cowork 配置的人可迁移 skills、兼容插件和 MCP servers，而 OpenWork CLI 则让管理员能从终端管理团队。README 给出的快捷流程是把安装提示词交给已有 AI agent，由它依次安装 OpenWork、创建 workspace，再打开可直接运行的环境。"
     },
     "domcyrus/rustnet": {
       "source": "Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed.",
@@ -513,14 +519,14 @@
     "elie222/inbox-zero": {
       "source": "The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast.",
       "zh": "帮助用户快速清空收件箱的开源AI邮件个人助理。",
-      "analysis_source": "3a69ce1078655d7d3745effe74c87be76300a9d9cbd18a458c416aa2b847b9c4",
-      "analysis_zh": "收件箱不必再靠逐封处理来维持整洁：Inbox Zero 把一套后台运行的 AI email assistant 与独立的 email client 放在一起，两部分也可以各自使用。连接 Gmail 或 Outlook 后，助手会按照用户用自然语言写下的 AI Rules 整理邮件，并模仿个人语气预先起草回复；Reply Zero 负责区分待回复邮件和仍在等待对方回应的会话，Bulk Unsubscriber、Bulk Archiver 与 Cold Email Blocker 则分别处理退订、旧邮件归档和陌生推销邮件。它还能在会议前结合邮件与日历生成 Meeting Briefs，通过 Smart Filing 将附件自动保存到 Google Drive 或 OneDrive。需要移动处理时，可直接从 Slack 或 Telegram 与助手对话。配套邮件客户端支持多 Gmail、Outlook 账户集中管理，提供 split inbox 和 team comments；网页端与 Electron 桌面端开源，iOS 原生应用还能在自托管时连接用户自己的服务器地址。"
+      "analysis_source": "3fff2453cd25db3c1a2dca3126e874704d09f0e45c52875aa66c86b2ace1e28c",
+      "analysis_zh": "Inbox Zero 把邮件处理拆成可以独立使用的两部分：后台运行的 AI email assistant，以及同时支持 Gmail 和 Outlook 的 email client。前者会按照用户用自然语言写下的 AI Rules 整理收件箱，以个人语气预写回复，并通过 Reply Zero 跟踪待回复和等待对方回应的邮件；Bulk Unsubscriber、Bulk Archiver 与 Cold Email Blocker 则分别处理退订、旧邮件归档和陌生推销邮件。它还能结合邮件与日历生成 Meeting Briefs，把附件自动保存至 Google Drive 或 OneDrive。用户不必一直停留在邮箱中，也能借助 Slack 或 Telegram 对话管理邮件。客户端侧提供 split inbox、多账户统一查看和团队评论，Web 与 Electron 桌面端保持开源，另有原生 Swift iOS 应用和较旧的 React Native Android 应用；自托管用户还可让 App Store 版本连接自己的服务器地址。"
     },
     "elie222/rakazo": {
       "source": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "zh": "开源 Grok Bot 替代方案，可自选模型和沙箱",
-      "analysis_source": "334ee1112370d2a509895e78209f0a630be75756be6c18c997484673eaecbf32",
-      "analysis_zh": "Rakazo 让持久化 AI 队友运行在用户自己的服务器与模型之上，并让 Web、桌面、iPhone、iPad 和 Android 连接同一套服务。每个机器人都会得到 browser、terminal、files 和完整桌面；用户可以观看操作过程，在需要登录时接管，再把控制权交还。把多个机器人放进 group chats 并通过 @mention 分派任务后，它们能拆分工作、互相检查并汇报结果；Routines 则可按时间表、邮件或 webhook 触发，同时保留每次运行记录。机器人还能生成可全屏打开、通过链接分享并继续提问的实时 dashboards 和 documents，并连接 Gmail、Slack、GitHub、Notion、Linear、MCP servers 与 OpenAPI tools。部署不要求克隆仓库或安装 Node：准备 Docker Engine、Compose plugin、curl 和 OpenSSL 后运行安装器，它会下载 Compose 文件、生成带随机密钥的 .env 并启动服务，重复执行时会保留已有配置。打开 http://127.0.0.1:5173 创建账户、连接模型即可开始；本地 Docker computers 默认启用，也可选择其他远程沙箱提供方。"
+      "analysis_source": "8b3e77129676c7653ddc59d87e35d3b8ba160326d9e46fe143062b6e3f34e70a",
+      "analysis_zh": "Rakazo 将 AI 助手塑造成长期存在的队友：每个机器人都有自己的 Memory、Routines、应用和电脑，服务部署在用户自己的服务器上，模型与密钥也可自行选择。分配给机器人的环境包含浏览器、终端、文件和完整桌面，执行过程中可以观看操作、接管完成登录，再把控制权交还；把多个机器人放进群聊并用 @mention 指派后，它们还能拆分任务、互相检查并汇总结果。Routines 可按时间计划、邮件或 webhook 触发，每次运行都有记录；Pages 则让机器人生成可全屏打开、分享并继续提问的实时仪表盘和文档。Gmail、Slack、GitHub、Notion、Linear 等连接以及 MCP、OpenAPI 工具负责接入外部工作流，Web、桌面、iPhone、iPad 和 Android 共用同一服务器。快速启动无需克隆仓库或安装 Node，只要准备 Docker Engine、Compose plugin、curl 和 OpenSSL；安装器会下载 Compose 文件、生成带随机密钥的 .env 并启动服务，随后访问 http://127.0.0.1:5173 创建账户和连接模型。"
     },
     "emqx/MQTTX": {
       "source": "A Powerful and All-in-One MQTT 5.0 client toolbox for Desktop, CLI and WebSocket.",
@@ -543,8 +549,8 @@
     "farion1231/cc-switch": {
       "source": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "zh": "跨平台桌面一体化助手，支持 Claude Code、Codex、OpenCode 等",
-      "analysis_source": "2dcd014d457d499166dfbdd281886241a25c197c57d2feb11d353f820f5ac162",
-      "analysis_zh": "频繁在不同编码智能体之间切换时，真正麻烦的往往不是启动程序，而是反复手改 JSON / TOML / YAML 配置。CC Switch 把 Claude Code、Claude Desktop、Codex、Gemini CLI、Grok Build、OpenCode、OpenClaw、Hermes Agent、Pi、MiniMax Code、Kimi Code 与 Oh My Pi 集中到一个跨平台桌面界面中，允许用户一键切换 API providers，并统一管理 MCP、Skills 和 Prompts。由 Tauri 构建的客户端承担配置入口，用户可从 Download 获取程序，再按 Quick Start 完成初始设置；后续更换模型服务或在多个工具间复用能力时，无需逐个寻找各自的配置文件。它的辨识度来自管理范围并不限于供应商账号：连接端点、智能体扩展、技能与提示词被放进同一套操作路径，使原本散落在多种文件格式和应用目录中的设置变成可视化切换。README 同时明确 ccswitch.io 是 The Only Official Website，可作为获取软件与文档的官方入口。"
+      "analysis_source": "3aa7d0186040aa293670f74edea704f47520561f11322632c04795ef12cfc221",
+      "analysis_zh": "频繁在 Claude Code、Claude Desktop、Codex、Gemini CLI、Grok Build、OpenCode、OpenClaw、Hermes Agent、Pi、MiniMax Code、Kimi Code 与 Oh My Pi 之间切换配置时，CC Switch 提供了统一的桌面管理入口。它把 API provider 切换做成一键操作，并将 MCP、Skills 和 Prompts 集中到同一处管理，用户不必再手工寻找和编辑 JSON / TOML / YAML 配置文件。其辨识度不在于再造一套模型或智能体，而是充当多种现有编码工具之间的配置控制台：同一个服务商配置可以更直观地用于不同工具，日常更换接口来源时也不必逐个修改各自格式不同的文件。应用以 Tauri 构建并提供跨平台下载，README 同时给出 Download、Quick Start、Features、FAQ 和 User Manual 等入口；获取软件时应认准唯一官方网站 ccswitch.io。"
     },
     "flameshot-org/flameshot": {
       "source": "Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:",
@@ -573,8 +579,8 @@
     "genspark-ai/genoffice": {
       "source": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
       "zh": "免费开源的 AI 办公套件，支持多种文档编辑及本地生成和编辑 Office 文件",
-      "analysis_source": "50aba628b9683ecda08e792ee590e6c3f8515053f854050e31da15ba5d9310d7",
-      "analysis_zh": "GenOffice 让人和 AI 在同一个编辑器里处理真实办公文件，而不是把聊天框简单附着在文档旁边。它直接打开并保存 .docx、.xlsx、.pptx，也可编辑 PDF、Markdown 和 HTML；AI 会读取文件、执行修改并明确展示改动位置，结果以 tracked changes 和 diffs 呈现，还能一键回滚。其文件处理强调 byte preserving：只重写实际编辑的部分，其余内容逐字节保留，以维持文件在 Word、Excel 和 PowerPoint 中的兼容性；生成的表格保留 live formulas，幻灯片和页面内容也会落到可继续编辑的画布上。ODF、旧版 Office 与 Hancom 文档可以导入为可编辑的 OOXML 副本，但保存时不会覆盖回原格式。若文档含敏感内容，用户可把 Docs 选区或 Sheets 单元格范围隐藏成命名占位符，让应用内 AI 看不到原文；不过 CLI、MCP 和无头导出仍会直接读取文件。文件打开、编辑、保存及 PDF、Markdown、HTML 转换均在本机进行，只有发往自选模型提供商的 AI 请求会离开设备。"
+      "analysis_source": "5a9798c195498937c9a9e59de6db9f8c97f8c3114ec91473d1011fe6d0a80d6e",
+      "analysis_zh": "GenOffice 让人和 AI 直接编辑真正的办公文件，而不是把对话框简单贴在文档旁边：它可打开并保存 .docx、.xlsx 和 .pptx，也能处理 PDF、Markdown 与 HTML，AI 会读取文件、实施修改，并明确显示动过的内容。编辑采用 tracked changes 和 diffs 呈现，支持一键回滚；表格生成的是可继续计算的 live formulas，页面和演示内容则直接落在 canvas 上，之后仍能自由编辑。其 byte preserving 机制只重写实际改动部分，未编辑的数据逐字节保留，以维持文件在 Word、Excel 和 PowerPoint 中的可用性。ODF、旧版 Office 与 Hancom 文件可以导入为可编辑的 OOXML 副本，但保存时不会写回原格式。文件打开、编辑、保存和格式转换均在本机完成，只有调用自选 AI 服务商时数据才离开设备；还可隐藏 Docs 选区或 Sheets 单元格范围，让应用内 AI 只看到命名占位符，不过 CLI、MCP 与 headless export 仍会直接读取原文。"
     },
     "getagentseal/codeburn": {
       "source": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
@@ -745,8 +751,8 @@
     "mg-chao/snow-shot": {
       "source": "Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。",
       "zh": "适用于 Windows 和 macOS 的免费开源截图录屏工具，支持标注、滚动截图、离线 OCR 和贴图。",
-      "analysis_source": "2aee7cc966467896b68758184f0c936a613fa52fbf095c5cc574934d04c037d2",
-      "analysis_zh": "从截取内容到整理、识别和演示，Snow Shot 把常见的视觉信息处理操作串在同一套桌面工具中。用户可以选择区域、当前窗口或显示器，设置延时，也能制作 scrolling screenshots；完成捕获后，可直接添加箭头、形状、文字、编号步骤、高亮与模糊，已有图片同样能用这些绘图工具继续编辑。需要持续参照的内容可以通过 Pin images 固定在其他窗口上方，并在之后重新组织或恢复。文字处理不必先上传图片，local OCR 可在本机提取文字并读取二维码，翻译、表格识别和 AI 转换则作为可选在线服务提供。录屏支持系统声音或麦克风声音，结果可导出为视频、GIF、APNG 或 WebP；此外还能拼接图片、拆分图片，或在全屏画布上绘制。Windows 可选择安装包或便携 ZIP，也可通过 WinGet、Scoop 获取；macOS 15+ 提供 DMG 或 Homebrew 安装方式。兼容 AI 客户端还可通过 MCP integration 调用其支持的工具。"
+      "analysis_source": "11984eec17b0c76a337c9999fd022baea65c353cf9cb95cec1bfab3129fae5f9",
+      "analysis_zh": "Snow Shot 把截图、标注、文字提取、贴图和录屏收进一套连贯的桌面工作流，覆盖 Windows 与 macOS。截图时可以框选区域、抓取当前窗口或显示器、设置延时，也能制作 scrolling screenshot；完成捕获后，可直接添加箭头、形状、文字、编号步骤、高亮和模糊效果，已有图片同样能用这些绘图工具继续编辑。需要边看边操作时，可以把图片或剪贴板内容固定在其他窗口上方，并整理、恢复保存的贴图。文字处理由 local OCR 在本地完成，同时支持读取 QR codes；可选在线服务还能提供翻译、表格识别和 AI 转换。录制功能可采集系统声音或麦克风声音，除视频外，还能导出 GIF、APNG 和 WebP 动画。它也提供图片拼接、切分以及全屏画布，并允许调整快捷键、工具栏、主题和导出偏好。安装可从 GitHub Releases 按系统与处理器选择包，Windows 提供安装程序或便携 ZIP，也支持 WinGet、Scoop；macOS 15+ 可使用 DMG 或 Homebrew。另有 MCP integration，可让兼容的 AI 客户端调用 Snow Shot 已支持的工具。"
     },
     "microsoft/vscode": {
       "source": "Visual Studio Code",
@@ -755,8 +761,8 @@
     "milind-soni/OpenMausBot": {
       "source": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "zh": "开源 Grok Bot 替代方案，提供机器人可使用的虚拟机",
-      "analysis_source": "38c47f160f6281c5a2f9cfa7118837991bfa03497049f059c7b2f5beb93f2769",
-      "analysis_zh": "OpenMausBot 把 AI 智能体组织成聊天应用里的联系人列表，而不是把所有任务塞给单一助手。侧边栏中的每个机器人都是真正独立运行的 Claude 或 Codex，拥有自己的性格、模型、对话线程记忆、云端计算机和已连接应用；用户可以像联系同事一样与它们交谈，观察执行过程，并在关键操作发生前进行批准。它强调 local first 和“自带智能体”：机器人直接调用本机已安装的 claude、codex 和 grok CLI，沿用用户已有的登录与订阅，不需要额外账户，也不经过中间代理。除预设引擎外，还能将任意引擎指向自定义 CLI，形成由多个专职机器人组成的个人团队。桌面端覆盖 macOS、Windows、Ubuntu 与 Fedora，其中 macOS 提供已签名和公证的 .dmg，Linux 则可选择 .deb、AppImage 或 .rpm。项目也明确声明与 xAI、Meta、OpenAI、Manus 及任何加密货币无关，OpenMausBot 没有发行代币。"
+      "analysis_source": "59d99f9ec01a9a8083c2a98ac61f3c74f349160b637fb2d75e050535b44e4e5a",
+      "analysis_zh": "OpenMausBot 把 AI 助手重新组织成聊天应用里的联系人列表：侧栏中的每个 bot 都是真实运行的 agent，拥有独立的 personality、model、cloud computer、已连接应用以及当前对话线程的记忆。用户像聊天一样分派工作，可以观察执行过程，并在关键动作发生前进行批准；底层则由本机的 Claude 或 Codex 驱动。它强调 bring your own agent 和 local first，能够直接调用用户机器上已经安装并登录的 claude、codex、grok CLIs，沿用现有账号与订阅，不要求新增账户，也不在中间设置代理。应用使用 TypeScript、React 和 Electron 构建，提供签名并公证的 macOS 安装包、Windows x64 安装程序，以及 Ubuntu 24.04 的 .deb、AppImage beta 和 Fedora 的 .rpm。项目曾名 OpenGrokBot，也称 MausBot，并明确声明与 xAI、Meta、OpenAI 或 Manus 无隶属关系。"
     },
     "mltframework/shotcut": {
       "source": "cross-platform (Qt), open-source (GPLv3) video editor",
@@ -797,14 +803,14 @@
     "nexu-io/open-design": {
       "source": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "zh": "本地优先的开源协作式 AI 设计智能体工作空间",
-      "analysis_source": "869f32dfe7d95a2299c8e501f29f4328746d68a20fe3a1c490f9e1cde2d30d25",
-      "analysis_zh": "从一份 brief 开始，OpenDesign 让编码智能体或 OpenDesign Cloud 依据团队的 design system 生成原型，成员随后在同一项目中分享、反馈，再由智能体继续迭代。它把协作设计拆成一组清晰页面：Home 用于从需求或示例启程，All projects 汇总既有设计系统、媒体与原型，Design Systems 用来检查品牌资产并让智能体协助完善，Plugins 则可浏览 skills 并通过 Try it 直接启动。真正的创作集中在 Studio：Prototype 提供交互式 Web 体验与实时预览，Slides 可制作演示文稿、检查幻灯片和 speaker notes 后导出，Image 能在对话中生成视觉素材并下载，HyperFrames 则负责创建 motion graphics 并输出 MP4。产品视频场景还可通过 OpenMotion 浏览动作参考和改编指南，再把选定 brief 交给智能体。其本地优先、开放且可扩展的工作流不仅提供成品功能，也开放 skills、design templates、design systems 与 plugins，团队可以检查并按自身流程调整，而不是被固定的生成界面限制。"
+      "analysis_source": "1479b8df7b987f86b4a66d19530b687344c81966c8ef91bdd547e35531439f37",
+      "analysis_zh": "从一份 brief 开始，OpenDesign 允许团队调用自己的 coding agent 或 OpenDesign Cloud，生成遵循既有 design system 的原型；成员随后在同一项目中分享成果、提出反馈，再让智能体继续细化，而不是在设计稿、对话和实现之间反复搬运上下文。Home 可从需求或示例启动工作，All projects 用于返回已有的设计系统、媒体和原型，Design Systems 集中检查品牌资产并让智能体协助完善，Plugins 则可浏览 skills 并通过 Try it 直接启动。实际创作汇聚在 Studio：Prototype 负责构建带实时预览的交互式 Web 体验；Slides 可制作演示文稿、检查幻灯片与 speaker notes 后导出；Image 从对话生成视觉素材并支持查看、下载或继续打开编辑；HyperFrames 用智能体制作动态图形并导出 MP4。围绕产品视频的 OpenMotion 还提供精选动态参考与适配指南，可为产品发布、功能演示、品牌故事或里程碑寻找视觉起点。整个工作流保持开放和可扩展，团队能够检查并改造其中的 skills、design templates、design systems 与 plugins。"
     },
     "nightly-labs/openbot": {
       "source": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
       "zh": "本地优先的持久化 AI 队友桌面工作区，支持 Codex、Claude 和 Grok",
-      "analysis_source": "2bfbc8c7f0636598ac9f3d89581196356b3e5caf59176cff45780e921dba529c",
-      "analysis_zh": "OpenBot 把长期运行的 AI 队友集中到一个本地优先的桌面工作区中：每个智能体都有独立的会话和本地目录，可接入 Codex App Server、Claude Code、Grok CLI，以及通过 ACP 运行的多种代理。用户可以在桌面端或移动端通过提示词创建智能体，修改指令与头像，检查各部分设置后再保存；随后把消息放入 FIFO message queues，并对任务执行暂停、恢复、取消等操作，队列状态在崩溃后也能保留。多个智能体之间可发送消息、回复、表情、图片和文件，还能进入共享频道，由一个任务负责人明确委派工作，并通过 Stop、Resume、Reassign、Archive、Restore 控制协作进程。应用内置 persistent embedded browser，智能体能够打开、检查和操控网页；可选的 Computer Use 则借助随发行版提供的 cua driver，在 macOS、Windows 和 Linux 上把桌面操作能力交给各模型提供方。长对话还会监测上下文并在窗口耗尽前自动压缩。它采用高权限运行方式：首次明确同意后，智能体可修改文件、执行命令、联网和控制浏览器，不再逐项确认，因此更适合受信任的任务，并应配合备份与安全审查使用。"
+      "analysis_source": "b0fb0643027910e280090c341743d65a37fc968a7cd9af16a281898bce81f2fa",
+      "analysis_zh": "OpenBot 把 AI 队友设计成长期存在的本地工作单元，而非用完即关的聊天窗口。每个 agent 都拥有独立 workspace、conversation 和底层会话，可运行 Codex App Server、Claude Code、Grok CLI，也可通过 ACP 接入 OpenCode、Gemini、Cursor CLI、Cline CLI 等多种代理；它还能发现 Ollama、LM Studio 这类本地模型服务，并配置 OpenAI compatible endpoints。任务进入 crash safe persistence 的 FIFO message queues，可暂停、恢复、取消，即使应用崩溃也保留队列状态；长对话接近模型窗口上限前会 automatic compaction。不同 agent 之间可以发送消息、回复、reaction、图片和 managed file transfers，也能进入 shared desktop channel chats，由一个 task owner 负责并进行 explicit delegation，配合 Stop、Resume、Reassign、Archive、Restore 管理协作过程。应用还内置 persistent embedded browser，智能体可打开、检查并控制网页；可选 Computer Use 通过随 release 提供的 cua driver binary 工作。其权限模型相当激进：首次明确同意后，智能体以 danger full access 和 approvalPolicy: never 运行，可修改文件、执行命令、联网及控制浏览器，不再逐项询问，因此 README 明确要求只运行可信任务、保留备份并先阅读 Security。"
     },
     "nukeop/nuclear": {
       "source": "Streaming music player that finds free music for you",
@@ -827,8 +833,8 @@
     "open-pencil/open-pencil": {
       "source": "AI-native design editor. Open-source Figma alternative.",
       "zh": "开源AI设计编辑器，Figma替代方案。",
-      "analysis_source": "094da736990bc5f0cd9bec65ef6e36c64d68cb1195011a24f73baffe8e5905d2",
-      "analysis_zh": "打开 .fig 和 .pen 文件后，OpenPencil 不只提供画布编辑，还能读写原生 Figma 文件、在不同应用之间复制粘贴节点，并把组件、变体和本地资源实例组织成可复用的设计系统。内置 AI 可根据聊天描述调用 100+ tools 创建或修改节点，模型既可使用主流供应商，也可接入兼容端点并自带密钥。它尤其强调可编程性：headless CLI 能批量处理文档，XPath queries 可定位节点，Figma Plugin API、openpencil API 和 MCP server 则允许脚本、插件及 AI 智能体操纵编辑器；配套工具还能检查命名、布局与无障碍问题，分析颜色、字体、间距和聚类，并提取 design tokens。组件还可以绑定 Reka UI 行为，在画布上实际预览开关、滑块、标签页或文本框的输入、焦点与键盘交互。既能下载桌面版本，也能直接使用网页应用；目前仍处于活跃开发阶段，功能可用但会随演进保留一些粗糙之处。"
+      "analysis_source": "9912058e3701ff14b59c1a3f11b97b53a2cc2716ab429c347f368c462f0c9707",
+      "analysis_zh": "OpenPencil 不只提供可视化画布，还把设计文件变成可查询、可编程和可交给智能体操作的数据。编辑器能够读写 .fig 和 .pen 文件，并允许在不同应用间复制、粘贴节点；在聊天中描述目标后，内置 AI 可调用 100+ tools 创建或修改节点，模型既可使用主流服务商，也可接入兼容端点和自备密钥。自动化层提供 headless CLI、XPath queries、Figma Plugin API、可通过 eval 使用的 openpencil API，以及供 AI agents 调用的 MCP server，因此 Claude Code、Codex、Cursor 等桌面智能体也能参与设计工作。文档工具可以检查命名、布局和可访问性，分析颜色、字体、间距与聚类，并提取 design tokens。组件不仅支持 variants、component sets 和本地实例，还能赋予 switch、slider、tabs、text field 等 Reka UI 行为，在画布上以真实输入、焦点和键盘交互进行预览；图像图层也可借助 Recraft 或 fal.ai 转为可编辑矢量层。"
     },
     "openai/codex": {
       "source": "Lightweight coding agent that runs in your terminal",
@@ -917,8 +923,8 @@
     "stablyai/orca": {
       "source": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "zh": "使用自有订阅运行机器人集群，支持桌面、移动端和远程运行时。",
-      "analysis_source": "99b7c400628457eb0f678fc3eec4f7ab083424bb023cee99e32e53966562a9a2",
-      "analysis_zh": "Orca 把智能体的持续工作空间放进 agent IDE：用户可以沿用自己的 Claude Code or Codex、本地或远程机器及现有工具，也能从 Slack、Linear 或 GitHub 交付修复任务，稍后回来检查已经测试过的 pull request。交互既可使用 Chat UI，也可进入 raw CLI，并在两种方式之间迁移对话而不丢失上下文；遇到大型任务时，Orchestrate Agents 会让一个智能体拆分工作，在独立空间启动多个 worker agents，再汇总结果。运行位置不受当前电脑限制，Remote Orca Server、SSH host 或为 worktree 分配的 cloud VM 都可承载任务，笔记本休眠后智能体仍能继续执行；Mobile App 则负责推送求助消息并让用户远程回复。审查环节可直接查看 diffs，在精确代码行留下意见，再把反馈交还智能体修正；Git Integration 还能根据差异起草提交信息和 pull requests，并回传失败检查或评审评论。Parallel Worktrees 用隔离环境避免并行任务互相干扰，Design Mode 还可从浏览器元素提取 HTML、styles 和 selector，直接送入对话。"
+      "analysis_source": "0c9ac1e902ddb2543522ba4f141e887648f8f96a48c66fb4aa47534f28c024a0",
+      "analysis_zh": "在 Orca 里，Claude Code、Codex 等智能体既能以 Chat UI 交互，也能直接运行原始 CLI；同一段对话可在两种界面之间切换而不丢失上下文。用户可以从 Slack、Linear 或 GitHub 把修复任务交给 bot，稍后回来审阅已经测试过的 pull request，需要介入时再打开对应工作区。面对较大的任务，Orchestrate Agents 会让主智能体拆分工作，在彼此隔离的工作区中启动 worker agents，最后汇总结果；Parallel Worktrees 则让多项工作并行推进而不互相干扰。运行位置也不局限于当前电脑：它可以配对 Remote Orca Server、连接 SSH host，或为 worktree 分配独立 cloud VM，使智能体在笔记本休眠后继续执行。移动端会在智能体需要确认时提醒用户，并允许远程回复。审阅环节支持查看 diff、对具体代码行留言，再把聚焦后的反馈发回智能体；Git 集成还能根据 diff 起草提交信息和 pull request，并将失败检查或评审意见交还智能体继续修复。"
     },
     "streetwriters/notesnook": {
       "source": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
@@ -937,8 +943,8 @@
       "zh": "基于异步I/O的极速终端文件管理器。"
     },
     "t8y2/dbx": {
-      "analysis_source": "b440a94feb268f4fff6b6b23415a442fd516cf8a3cbac8340acbe2959ea1a6e9",
-      "analysis_zh": "“100+ databases in 25 MB”概括了 dbx 最鲜明的取向：在约 25 MB 的体量中集中提供百余种数据库的使用入口，并把 Desktop、Docker、CLI 三种运行形态放在同一产品范围内。除了常规数据库操作入口，它还直接集成 built in AI assistant，并提供 MCP Server，使人可以在图形桌面环境中工作，也可以通过命令行、容器或支持 MCP 的工具接入。README 摘要把这些交付方式置于最前，而没有将产品限定在某一种数据库、单一界面或固定部署环境；因此它的辨识度并非堆叠庞大的桌面安装包，而是在轻量体积下同时覆盖交互式管理、自动化调用和 AI 协作入口。摘要后续主要为 JumpServer、RainYun、UCloud 等赞助方信息，并未给出具体连接命令或数据库操作示例。",
+      "analysis_source": "2b56953104113d171ec19ba1c49f815b6a7376f07b9ec1b5b5b7266fb641b9f2",
+      "analysis_zh": "“100+ databases in 25 MB.”概括了 dbx 最醒目的取舍：用约 25 MB 的轻量体积承载百余种数据库的统一访问体验，而不把使用方式限制在单一图形客户端。README 将 Desktop、Docker、CLI 并列为入口，因此既可以在本机桌面环境中管理数据库，也能放进容器或命令行工作流；built in AI assistant 为数据库操作加入模型辅助，MCP Server 则提供可供支持 MCP 的工具或智能体连接的服务端形态。仓库摘要明确列出的数据库覆盖 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server 与 Dameng，体现其重点在广泛兼容和多入口使用，而 Rust 实现与 Apache-2.0 许可证进一步补充了项目的技术与开放属性。",
       "source": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "zh": "轻量级跨平台数据库客户端，支持百余种数据库，内置 AI、MCP、CLI、桌面端和 Docker"
     },
@@ -967,16 +973,16 @@
       "analysis_zh": "把文档、白板与表格放进同一个工作空间，是 AFFiNE 最鲜明的思路：用户不必在笔记工具和绘图工具之间来回切换，而能在 edgeless canvas 上自由摆放 rich text、sticky notes、嵌入网页、multi-view databases、关联页面、图形乃至 slides。它强调 local-first，数据首先归用户并保存在本地磁盘，同时仍可通过网页端和跨平台客户端进行实时同步与协作。AFFiNE AI 则参与内容生成和整理，例如把提纲变成演示文稿、把文章归纳成 mindmap、梳理任务积压，或直接绘制和编写应用原型。整个产品既可作为 wiki、知识管理与演示空间，也允许用户 self host、分叉和定制自己的部署，形成兼顾个人创作、结构化信息和团队协作的一体化知识工作台。"
     },
     "tonhowtf/omniget": {
-      "source": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a downloader for video, music and the courses you bought. Everything stays on your machine. Windows, macOS, Linux.",
-      "zh": "让多种 AI 工具通过本机登录账户访问聊天、浏览器和文件等内容的本地 MCP 服务器。",
-      "analysis_source": "e206a6d6ab64d5d6aaa67270660f625f5a935deb0a448dc1a3b6296ba18b6308",
-      "analysis_zh": "OmniGet 让 Claude Code、Codex、Cursor 和 Gemini CLI 借助本机已经登录的账户处理内容，而不是把聊天、订阅流、文件和下载任务另行搬到云端。连接过程强调可见授权：打开应用后，把 README 给出的连接指令交给能执行命令的智能体，OmniGet 会弹到前台，显示工具名称和 short code；用户核对后点击 Allow，它才把本地服务器信息与 private token 写入对应工具的配置，重启工具即可调用。也可以进入“Settings → AI & agents → Connect to other apps”，为 AI 命名、限定它能做什么并复制连接提示；云端运行的 AI 则选择 In the cloud。接通后，智能体能批量排队下载链接、列出格式、暂停重试并读取失败诊断，还可驱动 built in browser，在 token budget 内读取网页、按顺序下载已购买课程，或为新站点编写 connector。文件侧支持转换和读取成品、搜索书库，也能把文件夹整理成适合一次提示使用的文件、把页面清理为 Markdown。桌面应用之外，Claude Code plugin 还能通过三条命令获取和转录链接，并在缺失时安装 yt dlp 与 FFmpeg。"
+      "source": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a free, open source downloader for video, music, torrents and the courses you bought. Everything stays on your machine. Windows, macOS, Linux.",
+      "zh": "本地 MCP 服务器，可让多种 AI 编程工具访问本机资源，并支持下载多类内容",
+      "analysis_source": "0148448ac133707f0ba509cf005d894ae12f53ce20d39a20bc2c9957ef0f70ae",
+      "analysis_zh": "OmniGet 将本地 MCP server 与图形化下载器装进同一个应用：一边让 Claude Code、Codex、Cursor、VS Code 或 Gemini CLI 使用本机文件、已登录网页和聊天内容，并执行下载、转录和读取；另一边允许用户直接粘贴链接、选择质量并按 Enter，保存 video、audio、galleries、torrents 或自己购买的 courses，不要求另装 terminal 或 Python。连接智能体时先打开 OmniGet，再把 README 提供的一行内容粘贴给目标工具，应用会带着工具名称和 short code 切到前台；用户核对代码并点击 Allow 后，它才会把 server 与 private token 写入该工具自己的配置，重启工具即可看到 OmniGet tools。Settings → AI & agents → Connect to other apps 提供同等的按钮流程，还能为云端 AI 选择 In the cloud 并限定可执行能力。尤其值得辨认的是授权边界：新连接和清理操作都会等待用户在 OmniGet 窗口确认，数据与登录状态留在本机，同时官方构建仅从项目仓库和 getomniget.com 发布。"
     },
     "tonyantony300/dashbeam": {
       "source": "Share files nearby and beyond.",
       "zh": "与附近或远方的用户分享文件。",
-      "analysis_source": "7a90532c3526f95d494f34041f1bc927dd75d7e0daa09db490b3448db429de94",
-      "analysis_zh": "文件从发送设备直接抵达接收设备，不必先存进云服务器，也不要求注册账号或提交个人信息，这正是 DashBeam 简化传输的起点。它覆盖桌面端、Android、CLI 和浏览器；接收者可通过 Code、Link or QR 打开任务，网页端无需安装。文件与文件夹均可发送，大小不受限制，传输结果使用 BLAKE3 校验，并以 TLS 1.3 端到端加密。局域网内可借助 Nearby 自动发现设备，远程设备则用配对码完成 Pair & Send；配对一次后便能继续发送，还可将可信设备设为自动接收。中断任务支持 Resumable，网络从 Wi-Fi 切换到蜂窝网络时也能继续，且可同时分发给多个接收方。连接依据设备身份而非 IP 地址，跨网远程传输可以使用自建 relay；预览、历史记录、后台托盘或服务、通知与开机启动，则让它更接近日常常驻的文件投递工具。"
+      "analysis_source": "5b241ff0fac611946346b532f263770d814adbd9861f31b7f6519f0364015d83",
+      "analysis_zh": "DashBeam 让文件在设备之间直接流动，不先存入云服务器，也不要求注册账户或透露个人信息。它覆盖桌面、Android、CLI 和免安装浏览器接收端，可传送任意大小的文件或文件夹，并用 BLAKE3 verified 校验内容；局域网内通过 Nearby 自动发现，远程设备则可用配对码建立长期关系，之后无需反复创建传输票据。若把已配对设备设为 Trusted devices，收到的文件可以免确认落盘。传输采用 TLS 1.3 端到端加密，支持中断续传、一次分享给多个接收者，以及在 Wi‑Fi、蜂窝网络或其他网络之间切换时保持任务不断线；Dial by key 依据设备身份连接，而非依赖固定 IP。接收邀请可以使用 Code、Link 或 QR，下载前能预览内容，完成后记录只保存在本地。远程链路还允许在 Settings → Infra 配置自托管 relay，以获得不受公共服务限速的传输；后台托盘或服务、通知及开机启动则让设备持续可达。"
     },
     "truelockmc/streambert": {
       "source": "A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking",
@@ -1041,8 +1047,8 @@
     "yetone/magpie": {
       "source": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "zh": "汇集 Claude、ChatGPT 等订阅计划，供各类智能体自动接力使用",
-      "analysis_source": "81ea41fdcf4731eaa25bfcb4719af33e82a1e799404c63fad085151ec1d7a494",
-      "analysis_zh": "把已经付费的 Claude、ChatGPT、Copilot、Gemini、Grok，以及 GLM、Kimi Code、Volcengine 等编码计划集中到一个资源池，是 magpie 的主要工作方式。它在各智能体与不同供应商之间放置 one local gateway，让 Claude Code、Codex、Claude Desktop 等工具从同一模型列表选用资源，再只修改智能体自身配置里真正相关的键和 base URL。某个账户额度耗尽后，可自动切换到同供应商的下一个账户；routing group 还能继续转向其他模型或供应商，避免错误传到智能体，但只有单账户且未建分组时仍会直接报错。Settings → Privacy 中可手动开启 masking，在请求离开本机前遮蔽提示词里的密钥、密码和邮箱，并在回复中还原；此项默认关闭。它可通过菜单栏应用、窗口、TUI、web UI 或 CLI 使用，也支持 Docker 与 Termux，尤其适合同时使用多个智能体、供应商或账户的人。"
+      "analysis_source": "cca30b5412eda7830e7bb2fb8c87c4dadd50076606c97f86628595a828e89668",
+      "analysis_zh": "magpie 用一个本地应用和 one local gateway 汇集用户已经购买或配置的模型资源，让 Claude Code、Codex 等不同智能体不再各自锁定一套订阅、密钥和 base URLs。Claude、ChatGPT、Copilot、Gemini、Grok 的登录计划，GLM、Kimi Code 等编码套餐，按量付费密钥以及 local models 都能进入同一资源池；用户从一张列表为任意智能体选择模型，magpie 只修改该智能体自身配置里真正相关的键。额度耗尽时，同一提供商的下一个账户可以接管，routing group 也能继续切换到其他模型或提供商；若仅有一个账户且没有分组，错误仍会原样传给智能体。Settings → Privacy 中的 masking 默认关闭，启用后会先在本机遮蔽提示词里的密钥、密码和邮箱，收到回复后再还原。它可运行于 macOS、Windows、Linux、Docker 和 Termux，并提供菜单栏应用、窗口界面、TUI、web UI 与 CLI。"
     },
     "yorukot/superfile": {
       "source": "Pretty fancy and modern terminal file manager",
@@ -1051,8 +1057,8 @@
     "zhouxiaoka/autoclip": {
       "source": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "zh": "本地优先的开源 AI 视频剪辑工具，可自动生成短视频、字幕、封面和发布文案",
-      "analysis_source": "90bfa1842f7dab7c95c4f0f60c04e77b519c805dcd6eba15e9551a87b78f562f",
-      "analysis_zh": "把视频链接、本地文件或直播回放交给 AutoClip 后，它会从长内容中寻找值得传播的片段，跟踪说话人，烧录字幕，生成封面，再导出可直接发布的短视频。成片可用于 TikTok、Shorts、Reels、YouTube、Douyin、Xiaohongshu 和 Bilibili，尤其贴合播客、访谈及游戏直播的二次剪辑。剪切与渲染遵循 Local first 思路，直接在用户电脑上完成，不必排队上传，也没有按月订阅或功能付费墙；既可以自带 API key，也能组合 Ollama / LM Studio 与 Whisper / SenseVoice，搭建完全离线的处理链。v1.6 还加入 Live Stream Replays 工作流，从 Home 选择直播来源，经 OBS WebSocket setup 或 Twitch import 导入，最终得到带字幕并支持一键发布的片段。内置 MCP 让 AI agents 也能调用这套剪辑能力，AI Style Cloner 和 Template Gallery (36) 则用于复用热门短视频风格与现成模板。"
+      "analysis_source": "accec83344db532b1d587d56b9f8126621720d68b257c83bf042862a1f0cfc60",
+      "analysis_zh": "把视频链接、本地文件或直播回放交给 AutoClip，它会寻找适合传播的片段，跟踪说话者并完成画面重构，再把字幕烧录进视频，同时生成封面与标题，最终导出可直接发布到 TikTok、Shorts、Reels、YouTube、Douyin、Xiaohongshu 和 Bilibili 的短片。它尤其强调本地优先：剪切和渲染直接在用户电脑上进行，不必排队上传，也没有按月订阅或付费墙。模型侧既可自备 API key，也能通过 Ollama / LM Studio 配合 Whisper / SenseVoice 实现完全离线运行。v1.6 进一步加入 Live Stream Replays 流程，可从主页选择 6 类直播回放来源，配置 OBS WebSocket、导入 Twitch 内容，生成带字幕的成片后再一键发布。内置 MCP 让 AI agents 也能调用剪辑能力，AI Style Cloner 与 Template Gallery (36) 则分别用于复用热门短视频风格和选择现成模板。"
     },
     "zhukunpenglinyutong/desktop-cc-gui": {
       "source": "Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI.",
