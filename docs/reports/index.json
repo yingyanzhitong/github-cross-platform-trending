@@ -4,8 +4,142 @@
     {
       "id": "cross-platform",
       "name": "跨平台热门软件",
-      "latest": "2026-12-07",
+      "latest": "2026-12-08",
       "reports": [
+        {
+          "report_type": "cross-platform",
+          "date": "2026-12-08",
+          "generated_at": "2026-12-08T09:09:43+08:00",
+          "discovered_count": 1000,
+          "candidate_count": 600,
+          "item_count": 100,
+          "analysis_count": 100,
+          "daily_trending": [
+            {
+              "rank": 1,
+              "name": "unslothai/unsloth",
+              "trending_rank": 8,
+              "stars_today": 483
+            },
+            {
+              "rank": 2,
+              "name": "flectar/mail",
+              "trending_rank": 11,
+              "stars_today": 270
+            }
+          ],
+          "weekly_trending": [],
+          "new_projects": [
+            {
+              "rank": 2,
+              "name": "flectar/mail"
+            }
+          ],
+          "warnings_count": 0,
+          "item_names": [
+            "unslothai/unsloth",
+            "flectar/mail",
+            "stablyai/orca",
+            "farion1231/cc-switch",
+            "rustdesk/rustdesk",
+            "nexu-io/open-design",
+            "OpenHands/OpenHands",
+            "toeverything/AFFiNE",
+            "Eugeny/tabby",
+            "tw93/Pake",
+            "alacritty/alacritty",
+            "laurent22/joplin",
+            "WerWolv/ImHex",
+            "team-spotube/spotube",
+            "usebruno/bruno",
+            "siyuan-note/siyuan",
+            "yetone/magpie",
+            "cli/cli",
+            "agalwood/Motrix",
+            "SunshineStream/Sunshine",
+            "marktext/marktext",
+            "cjpais/Handy",
+            "TriliumNext/Trilium",
+            "DayuanJiang/next-ai-draw-io",
+            "GyulyVGC/sniffnet",
+            "pear-devs/pear-desktop",
+            "t8y2/dbx",
+            "milind-soni/OpenMausBot",
+            "lyswhut/lx-music-desktop",
+            "keepassxreboot/keepassxc",
+            "flameshot-org/flameshot",
+            "qier222/YesPlayMusic",
+            "GopeedLab/gopeed",
+            "VSCodium/vscodium",
+            "Wox-launcher/Wox",
+            "getpaseo/paseo",
+            "Devolutions/UniGetUI",
+            "different-ai/openwork",
+            "super-productivity/super-productivity",
+            "beekeeper-studio/beekeeper-studio",
+            "tinyhumansai/openhuman",
+            "komi-store/komi-store",
+            "XiaoYouChR/Ghost-Downloader-3",
+            "wavetermdev/waveterm",
+            "zhouxiaoka/autoclip",
+            "anefzaoui/misterdownloadmanager",
+            "nukeop/nuclear",
+            "audacity/audacity",
+            "rowboatlabs/rowboat",
+            "mountain-loop/yaak",
+            "Automattic/harper",
+            "algerkong/AlgerMusicPlayer",
+            "lapce/lapce",
+            "Termix-SSH/Termix",
+            "MetrolistGroup/Metrolist",
+            "MODSetter/SurfSense",
+            "mltframework/shotcut",
+            "OrchestratorInc/agent-orchestrator",
+            "NanmiCoder/cc-haha",
+            "nightly-labs/openbot",
+            "electerm/electerm",
+            "streetwriters/notesnook",
+            "chthollyphile/folia-major",
+            "l0ng-ai/openidea",
+            "ActivityWatch/activitywatch",
+            "tonhowtf/omniget",
+            "elie222/inbox-zero",
+            "genspark-ai/genoffice",
+            "OpenWhispr/openwhispr",
+            "espanso/espanso",
+            "kunkundi/crossdesk",
+            "Zettlr/Zettlr",
+            "amir1376/ab-download-manager",
+            "janhq/jan",
+            "elie222/rakazo",
+            "CyberTimon/RapidRAW",
+            "hluk/CopyQ",
+            "vicinaehq/vicinae",
+            "open-pencil/open-pencil",
+            "mdiri-ai/SoduWork",
+            "HarnessMD/munder-difflin",
+            "webtorrent/webtorrent-desktop",
+            "tonyantony300/dashbeam",
+            "crynta/terax-ai",
+            "mediago-dev/mediago",
+            "getagentseal/codeburn",
+            "maotoumao/MusicFreeDesktop",
+            "lightningpixel/modly",
+            "vastsa/PI-Desktop",
+            "mg-chao/snow-shot",
+            "OpenCoworkAI/open-codesign",
+            "4gray/iptvnator",
+            "HuLaSpark/HuLa",
+            "dail8859/NotepadNext",
+            "EcoPasteHub/EcoPaste",
+            "rancher-sandbox/rancher-desktop",
+            "binaricat/Netcatty",
+            "aandrew-me/ytDownloader",
+            "n8n-io/nod",
+            "mockoon/mockoon"
+          ],
+          "report_path": "reports/2026-12-08.md"
+        },
         {
           "report_type": "cross-platform",
           "date": "2026-12-07",
@@ -10839,8 +10973,317 @@
     {
       "id": "hot-rising",
       "name": "GitHub 热门增长仓库",
-      "latest": "2026-12-07",
+      "latest": "2026-12-08",
       "reports": [
+        {
+          "report_type": "hot-rising",
+          "date": "2026-12-08",
+          "generated_at": "2026-12-08T09:09:41+08:00",
+          "discovered_count": 983,
+          "candidate_count": 100,
+          "item_count": 100,
+          "analysis_count": 100,
+          "daily_trending": [
+            {
+              "rank": 1,
+              "name": "Niko1221/Strata",
+              "trending_rank": 2,
+              "stars_today": 2852
+            },
+            {
+              "rank": 2,
+              "name": "thesysdev/openui",
+              "trending_rank": 4,
+              "stars_today": 1306
+            },
+            {
+              "rank": 3,
+              "name": "jesdga95/basalt",
+              "trending_rank": 6,
+              "stars_today": 523
+            },
+            {
+              "rank": 5,
+              "name": "tt-a1i/archify",
+              "trending_rank": 15,
+              "stars_today": 712
+            },
+            {
+              "rank": 6,
+              "name": "ChromeDevTools/chrome-devtools-mcp",
+              "trending_rank": 13,
+              "stars_today": 432
+            },
+            {
+              "rank": 12,
+              "name": "RinDig/icm-architect",
+              "trending_rank": 1,
+              "stars_today": 1293
+            },
+            {
+              "rank": 16,
+              "name": "unslothai/unsloth",
+              "trending_rank": 8,
+              "stars_today": 483
+            },
+            {
+              "rank": 17,
+              "name": "Infisical/infisical",
+              "trending_rank": 5,
+              "stars_today": 582
+            },
+            {
+              "rank": 18,
+              "name": "jundot/omlx",
+              "trending_rank": 9,
+              "stars_today": 305
+            },
+            {
+              "rank": 19,
+              "name": "bitcoin/bitcoin",
+              "trending_rank": 3,
+              "stars_today": 573
+            },
+            {
+              "rank": 20,
+              "name": "BitterSecurity/Decepticon",
+              "trending_rank": 16,
+              "stars_today": 684
+            },
+            {
+              "rank": 49,
+              "name": "magnitudedev/magnitude",
+              "trending_rank": 7,
+              "stars_today": 1026
+            },
+            {
+              "rank": 80,
+              "name": "jackwener/OpenCLI",
+              "trending_rank": 12,
+              "stars_today": 124
+            }
+          ],
+          "weekly_trending": [
+            {
+              "rank": 2,
+              "name": "thesysdev/openui",
+              "trending_rank": 3,
+              "stars_today": 4419
+            },
+            {
+              "rank": 3,
+              "name": "jesdga95/basalt",
+              "trending_rank": 10,
+              "stars_today": 1296
+            },
+            {
+              "rank": 4,
+              "name": "stablyai/orca",
+              "trending_rank": 4,
+              "stars_today": 15894
+            },
+            {
+              "rank": 7,
+              "name": "obra/superpowers",
+              "trending_rank": 14,
+              "stars_today": 5405
+            },
+            {
+              "rank": 8,
+              "name": "cathrynlavery/diagram-design",
+              "trending_rank": 9,
+              "stars_today": 4403
+            },
+            {
+              "rank": 9,
+              "name": "mvanhorn/last30days-skill",
+              "trending_rank": 8,
+              "stars_today": 3959
+            },
+            {
+              "rank": 10,
+              "name": "elementalsouls/Claude-BugHunter",
+              "trending_rank": 11,
+              "stars_today": 6959
+            },
+            {
+              "rank": 11,
+              "name": "zhouxiaoka/autoclip",
+              "trending_rank": 7,
+              "stars_today": 3834
+            },
+            {
+              "rank": 13,
+              "name": "google-labs-code/stitch-skills",
+              "trending_rank": 13,
+              "stars_today": 2534
+            },
+            {
+              "rank": 14,
+              "name": "cursor/plugins",
+              "trending_rank": 12,
+              "stars_today": 1750
+            },
+            {
+              "rank": 15,
+              "name": "VoltAgent/awesome-design-md",
+              "trending_rank": 2,
+              "stars_today": 6680
+            },
+            {
+              "rank": 33,
+              "name": "kunkundi/crossdesk",
+              "trending_rank": 6,
+              "stars_today": 2738
+            }
+          ],
+          "new_projects": [
+            {
+              "rank": 49,
+              "name": "magnitudedev/magnitude"
+            },
+            {
+              "rank": 73,
+              "name": "Nwflower/Reims-Go"
+            },
+            {
+              "rank": 77,
+              "name": "rohitg00/ai-engineering-from-scratch"
+            },
+            {
+              "rank": 80,
+              "name": "jackwener/OpenCLI"
+            },
+            {
+              "rank": 82,
+              "name": "INK-Q/agy-fast"
+            },
+            {
+              "rank": 83,
+              "name": "larpcity/larp"
+            },
+            {
+              "rank": 87,
+              "name": "ZhuLinsen/daily_stock_analysis"
+            },
+            {
+              "rank": 94,
+              "name": "ZiChuanLan/freebie-radar"
+            },
+            {
+              "rank": 99,
+              "name": "datawhalechina/hello-agents"
+            },
+            {
+              "rank": 100,
+              "name": "ai-job-search-dev/ai-job-search"
+            }
+          ],
+          "warnings_count": 0,
+          "item_names": [
+            "Niko1221/Strata",
+            "thesysdev/openui",
+            "jesdga95/basalt",
+            "stablyai/orca",
+            "tt-a1i/archify",
+            "ChromeDevTools/chrome-devtools-mcp",
+            "obra/superpowers",
+            "cathrynlavery/diagram-design",
+            "mvanhorn/last30days-skill",
+            "elementalsouls/Claude-BugHunter",
+            "zhouxiaoka/autoclip",
+            "RinDig/icm-architect",
+            "google-labs-code/stitch-skills",
+            "cursor/plugins",
+            "VoltAgent/awesome-design-md",
+            "unslothai/unsloth",
+            "Infisical/infisical",
+            "jundot/omlx",
+            "bitcoin/bitcoin",
+            "BitterSecurity/Decepticon",
+            "morluto/rea",
+            "mattpocock/skills",
+            "affaan-m/ECC",
+            "pingdotgg/t3code",
+            "deepseek-ai/deepseek-harness",
+            "ccch1mneyyy/dsh-Go",
+            "BaaRai/ARTEX",
+            "storytold/craft-anything",
+            "Ebony-Vinyl/dsh-our-free-model",
+            "DietrichGebert/ponytail",
+            "nextlevelbuilder/ui-ux-pro-max-skill",
+            "ersinkoc/phonebox",
+            "kunkundi/crossdesk",
+            "Graphify-Labs/graphify",
+            "heydamir/unslop",
+            "pbakaus/impeccable",
+            "yetone/magpie",
+            "Panniantong/Agent-Reach",
+            "heygen-com/hyperframes",
+            "Leonxlnx/taste-skill",
+            "anthropics/skills",
+            "erkamyaman/rust-anything",
+            "firecrawl/firecrawl",
+            "janestreet/agent_skills",
+            "Gathin23/cleanyourtv",
+            "storytold/photocraft",
+            "NousResearch/hermes-agent",
+            "DeadInternetStudios/100x-engineer-skill",
+            "magnitudedev/magnitude",
+            "anefzaoui/misterdownloadmanager",
+            "paperclipai/paperclip",
+            "career-ops-hq/career-ops",
+            "xerj-org/xerj",
+            "lemomo-ai/lemo-opuscar",
+            "JuneYaooo/rea-video",
+            "KnifeLemon/Filee",
+            "JuliusBrussee/caveman",
+            "google/elephant-goldfish-model",
+            "anomalyco/opencode",
+            "Alishahryar1/free-claude-code",
+            "cloudflare/security-audit-skill",
+            "addyosmani/agent-skills",
+            "nexu-io/opengame",
+            "alesha-pro/llm.asm",
+            "togg53192-cmd/jailbreaks",
+            "libracoder/kiri",
+            "l0ng-ai/openidea",
+            "farion1231/cc-switch",
+            "amosblomqvist/learnharness",
+            "github/spec-kit",
+            "hugohe3/ppt-master",
+            "kingcharleslzy-ai/dsh-purge",
+            "Nwflower/Reims-Go",
+            "OpenMontageInc/OpenMontage",
+            "blader/humanizer",
+            "milind-soni/OpenMausBot",
+            "rohitg00/ai-engineering-from-scratch",
+            "cheaper-inference/OmniRoute",
+            "WhiteBr1ck/agy-powertools",
+            "jackwener/OpenCLI",
+            "HKUDS/CLI-Anything",
+            "INK-Q/agy-fast",
+            "larpcity/larp",
+            "nexu-io/open-design",
+            "EL4CTEO/fast-anything",
+            "earendil-works/pi",
+            "ZhuLinsen/daily_stock_analysis",
+            "tangency-labs/solidcraft",
+            "msitarzewski/agency-agents",
+            "JustVugg/colibri",
+            "jub0t/Concat",
+            "kajisho5/ffmpeg-skill",
+            "Vincentwei1021/video-shotcraft",
+            "ZiChuanLan/freebie-radar",
+            "4lwayz/portwatch-vi",
+            "gary23w/f-ck_data_brokers",
+            "harry0703/MoneyPrinterTurbo",
+            "pithings/unkernel",
+            "datawhalechina/hello-agents",
+            "ai-job-search-dev/ai-job-search"
+          ],
+          "report_path": "reports/hot-rising/2026-12-08.md"
+        },
         {
           "report_type": "hot-rising",
           "date": "2026-12-07",
@@ -35387,8 +35830,142 @@
       ]
     }
   ],
-  "latest": "2026-12-07",
+  "latest": "2026-12-08",
   "reports": [
+    {
+      "report_type": "cross-platform",
+      "date": "2026-12-08",
+      "generated_at": "2026-12-08T09:09:43+08:00",
+      "discovered_count": 1000,
+      "candidate_count": 600,
+      "item_count": 100,
+      "analysis_count": 100,
+      "daily_trending": [
+        {
+          "rank": 1,
+          "name": "unslothai/unsloth",
+          "trending_rank": 8,
+          "stars_today": 483
+        },
+        {
+          "rank": 2,
+          "name": "flectar/mail",
+          "trending_rank": 11,
+          "stars_today": 270
+        }
+      ],
+      "weekly_trending": [],
+      "new_projects": [
+        {
+          "rank": 2,
+          "name": "flectar/mail"
+        }
+      ],
+      "warnings_count": 0,
+      "item_names": [
+        "unslothai/unsloth",
+        "flectar/mail",
+        "stablyai/orca",
+        "farion1231/cc-switch",
+        "rustdesk/rustdesk",
+        "nexu-io/open-design",
+        "OpenHands/OpenHands",
+        "toeverything/AFFiNE",
+        "Eugeny/tabby",
+        "tw93/Pake",
+        "alacritty/alacritty",
+        "laurent22/joplin",
+        "WerWolv/ImHex",
+        "team-spotube/spotube",
+        "usebruno/bruno",
+        "siyuan-note/siyuan",
+        "yetone/magpie",
+        "cli/cli",
+        "agalwood/Motrix",
+        "SunshineStream/Sunshine",
+        "marktext/marktext",
+        "cjpais/Handy",
+        "TriliumNext/Trilium",
+        "DayuanJiang/next-ai-draw-io",
+        "GyulyVGC/sniffnet",
+        "pear-devs/pear-desktop",
+        "t8y2/dbx",
+        "milind-soni/OpenMausBot",
+        "lyswhut/lx-music-desktop",
+        "keepassxreboot/keepassxc",
+        "flameshot-org/flameshot",
+        "qier222/YesPlayMusic",
+        "GopeedLab/gopeed",
+        "VSCodium/vscodium",
+        "Wox-launcher/Wox",
+        "getpaseo/paseo",
+        "Devolutions/UniGetUI",
+        "different-ai/openwork",
+        "super-productivity/super-productivity",
+        "beekeeper-studio/beekeeper-studio",
+        "tinyhumansai/openhuman",
+        "komi-store/komi-store",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "wavetermdev/waveterm",
+        "zhouxiaoka/autoclip",
+        "anefzaoui/misterdownloadmanager",
+        "nukeop/nuclear",
+        "audacity/audacity",
+        "rowboatlabs/rowboat",
+        "mountain-loop/yaak",
+        "Automattic/harper",
+        "algerkong/AlgerMusicPlayer",
+        "lapce/lapce",
+        "Termix-SSH/Termix",
+        "MetrolistGroup/Metrolist",
+        "MODSetter/SurfSense",
+        "mltframework/shotcut",
+        "OrchestratorInc/agent-orchestrator",
+        "NanmiCoder/cc-haha",
+        "nightly-labs/openbot",
+        "electerm/electerm",
+        "streetwriters/notesnook",
+        "chthollyphile/folia-major",
+        "l0ng-ai/openidea",
+        "ActivityWatch/activitywatch",
+        "tonhowtf/omniget",
+        "elie222/inbox-zero",
+        "genspark-ai/genoffice",
+        "OpenWhispr/openwhispr",
+        "espanso/espanso",
+        "kunkundi/crossdesk",
+        "Zettlr/Zettlr",
+        "amir1376/ab-download-manager",
+        "janhq/jan",
+        "elie222/rakazo",
+        "CyberTimon/RapidRAW",
+        "hluk/CopyQ",
+        "vicinaehq/vicinae",
+        "open-pencil/open-pencil",
+        "mdiri-ai/SoduWork",
+        "HarnessMD/munder-difflin",
+        "webtorrent/webtorrent-desktop",
+        "tonyantony300/dashbeam",
+        "crynta/terax-ai",
+        "mediago-dev/mediago",
+        "getagentseal/codeburn",
+        "maotoumao/MusicFreeDesktop",
+        "lightningpixel/modly",
+        "vastsa/PI-Desktop",
+        "mg-chao/snow-shot",
+        "OpenCoworkAI/open-codesign",
+        "4gray/iptvnator",
+        "HuLaSpark/HuLa",
+        "dail8859/NotepadNext",
+        "EcoPasteHub/EcoPaste",
+        "rancher-sandbox/rancher-desktop",
+        "binaricat/Netcatty",
+        "aandrew-me/ytDownloader",
+        "n8n-io/nod",
+        "mockoon/mockoon"
+      ],
+      "report_path": "reports/2026-12-08.md"
+    },
     {
       "report_type": "cross-platform",
       "date": "2026-12-07",
